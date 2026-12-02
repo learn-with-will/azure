@@ -1,0 +1,108 @@
+[
+  {
+    "term": "region",
+    "aliases": [
+      "regions",
+      "Azure region"
+    ],
+    "definition": "A set of Azure datacenters in one area, connected by a high-capacity, low-latency network.",
+    "definedIn": "regions"
+  },
+  {
+    "term": "geography",
+    "aliases": [
+      "geographies"
+    ],
+    "definition": "An area such as Europe or the United States that holds one or more regions and acts as a data residency boundary.",
+    "definedIn": "regions"
+  },
+  {
+    "term": "data residency",
+    "aliases": [],
+    "definition": "Rules about the place where data is stored, often set by law or by a contract.",
+    "definedIn": "regions"
+  },
+  {
+    "term": "nonregional service",
+    "aliases": [
+      "nonregional services",
+      "global service"
+    ],
+    "definition": "A service not tied to one region, which Microsoft runs across two or more regions, such as Microsoft Entra ID.",
+    "definedIn": "regions"
+  },
+  {
+    "term": "region pair",
+    "aliases": [
+      "region pairs",
+      "paired region"
+    ],
+    "definition": "Two regions, usually in the same geography, that Microsoft has associated for recovery order, staggered updates and some replication.",
+    "definedIn": "regions"
+  },
+  {
+    "term": "sovereign cloud",
+    "aliases": [
+      "sovereign clouds",
+      "sovereign region"
+    ],
+    "definition": "An instance of Azure isolated from the main one for legal needs, such as Azure Government or Azure operated by 21Vianet.",
+    "definedIn": "regions"
+  },
+  {
+    "term": "Azure Government",
+    "aliases": [],
+    "definition": "A sovereign cloud with isolated datacenters in the US for US government agencies and their partners.",
+    "definedIn": "regions"
+  },
+  {
+    "term": "latency",
+    "aliases": [],
+    "definition": "The time a request takes to travel to a server and back. Closer regions mean lower latency.",
+    "definedIn": "regions"
+  },
+  {
+    "term": "availability zone",
+    "aliases": [
+      "availability zones",
+      "zone",
+      "zones",
+      "AZ"
+    ],
+    "definition": "A group of datacenters within a region with independent power, cooling and networking.",
+    "definedIn": "availability-zones"
+  },
+  {
+    "term": "zonal",
+    "aliases": [
+      "zonal resource"
+    ],
+    "definition": "Describes a resource placed in one availability zone that you choose.",
+    "definedIn": "availability-zones"
+  },
+  {
+    "term": "zone-redundant",
+    "aliases": [
+      "zone redundant",
+      "zone-redundant resource"
+    ],
+    "definition": "Describes a resource that the service spreads across several availability zones.",
+    "definedIn": "availability-zones"
+  },
+  {
+    "term": "nonzonal",
+    "aliases": [
+      "nonzonal resource"
+    ],
+    "definition": "Describes a resource not configured for zones; Azure places it in any zone. Also called regional.",
+    "definedIn": "availability-zones"
+  },
+  {
+    "term": "logical zone",
+    "aliases": [
+      "logical zones"
+    ],
+    "definition": "The zone number (1, 2, 3) your subscription sees, mapped to a physical zone separately for each subscription.",
+    "definedIn": "availability-zones"
+  }
+]

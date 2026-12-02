@@ -1,0 +1,322 @@
+[
+  {
+    "id": "gi-01",
+    "topic": "global-infrastructure",
+    "lesson": "regions",
+    "type": "single-choice",
+    "prompt": "What is an Azure region?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A single datacenter building"
+      },
+      {
+        "id": "b",
+        "text": "A set of datacenters in one area, connected by a low-latency network"
+      },
+      {
+        "id": "c",
+        "text": "A country's government cloud"
+      },
+      {
+        "id": "d",
+        "text": "A subscription's billing area"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A region is a set of datacenters in one area joined by a high-capacity, low-latency network. You pick regions, never individual datacenters."
+  },
+  {
+    "id": "gi-02",
+    "topic": "global-infrastructure",
+    "lesson": "regions",
+    "type": "single-choice",
+    "prompt": "A law says the café's customer data must stay in Europe. What do you choose to meet it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Any region with availability zones"
+      },
+      {
+        "id": "b",
+        "text": "A region in the Europe geography"
+      },
+      {
+        "id": "c",
+        "text": "The cheapest region"
+      },
+      {
+        "id": "d",
+        "text": "A sovereign cloud"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A geography is a data residency boundary that holds one or more regions. Picking a region in the required geography keeps the data there."
+  },
+  {
+    "id": "gi-03",
+    "topic": "global-infrastructure",
+    "lesson": "regions",
+    "type": "multiple-choice",
+    "prompt": "Which can differ from one region to another? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Which services are offered"
+      },
+      {
+        "id": "b",
+        "text": "Which VM sizes are available"
+      },
+      {
+        "id": "c",
+        "text": "Prices"
+      },
+      {
+        "id": "d",
+        "text": "The az commands you use"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Services, VM sizes and prices vary by region. The commands are the same everywhere; only the location value changes."
+  },
+  {
+    "id": "gi-04",
+    "topic": "global-infrastructure",
+    "lesson": "regions",
+    "type": "single-choice",
+    "prompt": "The café's app runs in a region that has a pair. What does the pairing give it automatically?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Automatic failover of the app to the paired region"
+      },
+      {
+        "id": "b",
+        "text": "A copy of every resource in the pair"
+      },
+      {
+        "id": "c",
+        "text": "Staggered planned updates and a recovery order across the pair"
+      },
+      {
+        "id": "d",
+        "text": "Free data transfer to any region"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Pairs give recovery priority, staggered updates and same-geography copies for some services. Microsoft says deploying to a pair doesn't make resources more resilient by itself."
+  },
+  {
+    "id": "gi-05",
+    "topic": "global-infrastructure",
+    "lesson": "regions",
+    "type": "single-choice",
+    "prompt": "Which statement about region pairs is true?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Every region has exactly one pair"
+      },
+      {
+        "id": "b",
+        "text": "You can choose any two regions as a pair"
+      },
+      {
+        "id": "c",
+        "text": "Many newer regions have no pair and rely on availability zones"
+      },
+      {
+        "id": "d",
+        "text": "Pairs are always in different geographies"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Microsoft sets pairs, most are in one geography, and newer regions such as Italy North, Poland Central and Spain Central have none."
+  },
+  {
+    "id": "gi-06",
+    "topic": "global-infrastructure",
+    "lesson": "regions",
+    "type": "ordering",
+    "prompt": "Order the café's region checks as the lesson recommends.",
+    "items": [
+      {
+        "id": "s2",
+        "text": "Latency to customers"
+      },
+      {
+        "id": "s4",
+        "text": "Services offered"
+      },
+      {
+        "id": "s1",
+        "text": "Data residency"
+      },
+      {
+        "id": "s3",
+        "text": "Availability zones"
+      },
+      {
+        "id": "s5",
+        "text": "Price"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "explanation": "Rules first, then closeness, then zones and services, then price among what's left."
+  },
+  {
+    "id": "gi-07",
+    "topic": "global-infrastructure",
+    "lesson": "regions",
+    "type": "fill-blank",
+    "prompt": "In the Azure CLI, the region shown as \"West Europe\" in the portal is written ____.",
+    "answer": [
+      "westeurope"
+    ],
+    "explanation": "Each region has a display name for people and a short name, such as westeurope, for commands and templates."
+  },
+  {
+    "id": "gi-08",
+    "topic": "global-infrastructure",
+    "lesson": "availability-zones",
+    "type": "single-choice",
+    "prompt": "What is an availability zone?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A copy of a region on another continent"
+      },
+      {
+        "id": "b",
+        "text": "A group of datacenters in a region with independent power, cooling and networking"
+      },
+      {
+        "id": "c",
+        "text": "A price tier for virtual machines"
+      },
+      {
+        "id": "d",
+        "text": "A folder for resources"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Zones are separate groups of datacenters inside one region, so a failure in one doesn't take down the others."
+  },
+  {
+    "id": "gi-09",
+    "topic": "global-infrastructure",
+    "lesson": "availability-zones",
+    "type": "match-pair",
+    "prompt": "Match each kind of resource to what happens when its zone fails.",
+    "pairs": [
+      {
+        "left": "Zone-redundant",
+        "right": "Keeps working from the other zones"
+      },
+      {
+        "left": "Zonal",
+        "right": "Goes down with the zone you put it in"
+      },
+      {
+        "left": "Nonzonal",
+        "right": "Might go down; you don't know which zone it was in"
+      }
+    ],
+    "explanation": "Only zone-redundant resources, or several zonal copies in different zones, survive a zone failure."
+  },
+  {
+    "id": "gi-10",
+    "topic": "global-infrastructure",
+    "lesson": "availability-zones",
+    "type": "multiple-choice",
+    "prompt": "Which statements about availability zones are true? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zone-enabled regions have at least three zones"
+      },
+      {
+        "id": "b",
+        "text": "Every region has zones"
+      },
+      {
+        "id": "c",
+        "text": "Zones protect against the loss of a whole region"
+      },
+      {
+        "id": "d",
+        "text": "Not every service tier supports zones"
+      }
+    ],
+    "answer": [
+      "a",
+      "d"
+    ],
+    "explanation": "Some regions have no zones, and zones don't help when the whole region is down. Zone support can depend on the tier."
+  },
+  {
+    "id": "gi-11",
+    "topic": "global-infrastructure",
+    "lesson": "availability-zones",
+    "type": "single-choice",
+    "prompt": "Two subscriptions each place a VM in \"zone 1\" of West Europe. Are they in the same physical zone?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Always"
+      },
+      {
+        "id": "b",
+        "text": "Never"
+      },
+      {
+        "id": "c",
+        "text": "Not necessarily: logical zone numbers are mapped separately for each subscription"
+      },
+      {
+        "id": "d",
+        "text": "Only if they are in the same resource group"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Azure maps logical zone numbers to physical zones per subscription when it's created."
+  },
+  {
+    "id": "gi-12",
+    "topic": "global-infrastructure",
+    "lesson": "availability-zones",
+    "type": "single-choice",
+    "prompt": "According to Microsoft's availability zone documentation, what does data transfer between zones in the same region cost?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing; Azure doesn't charge for it"
+      },
+      {
+        "id": "b",
+        "text": "The same as transfer to the internet"
+      },
+      {
+        "id": "c",
+        "text": "Double the normal rate"
+      },
+      {
+        "id": "d",
+        "text": "It isn't allowed"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Azure doesn't charge for data transfer between zones in the same region. Extra copies and zone-capable tiers are what can cost more."
+  }
+]

@@ -34,8 +34,8 @@ _Where Azure runs: regions, availability zones and region pairs._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 3.1 | **Regions** | `regions` | Concept | Datacenter, region, geography; not every service is in every region; region pairs and regions without a pair; sovereign clouds (Azure Government, Azure operated by 21Vianet) and data residency; choosing a region for the café (distance to customers, data rules, services, price). | `azure-regions-and-geographies`, `region-pairs-and-sovereignty`, `selecting-azure-regions` | L3 | ⬜ |
-| 3.2 | **Availability zones** | `availability-zones` | Concept | Separate datacenters inside a region; zonal vs. zone-redundant resources; not every region has zones; what happens when one zone fails (stepped diagram). | `availability-zones-and-datacenter-resilience` | L3 | ⬜ |
+| 3.1 | **Regions** | `regions` | Concept | Datacenter, region, geography; not every service is in every region; region pairs and regions without a pair; sovereign clouds (Azure Government, Azure operated by 21Vianet) and data residency; choosing a region for the café (distance to customers, data rules, services, price). | `azure-regions-and-geographies`, `region-pairs-and-sovereignty`, `selecting-azure-regions` | L3 | ✅ |
+| 3.2 | **Availability zones** | `availability-zones` | Concept | Separate datacenters inside a region; zonal vs. zone-redundant resources; not every region has zones; what happens when one zone fails (stepped diagram). | `availability-zones-and-datacenter-resilience` | L3 | ✅ |
 
 ### 4. Resources
 
@@ -289,4 +289,4 @@ _Reviewing the design, and the final project._
 | L23 | `reliability-and-scaling` | slas-and-composite-availability, autoscaling, backup-and-disaster-recovery |
 | L24 | `well-architected-and-capstone` | azure-well-architected-framework, cloud-adoption-framework, project-cafe-in-production |
 
-**23 chapters, 84 lessons**, 8 written.
+**23 chapters, 84 lessons**, 10 written.

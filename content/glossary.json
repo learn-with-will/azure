@@ -6,6 +6,17 @@
     "definedIn": "azure-cli"
   },
   {
+    "term": "availability zone",
+    "aliases": [
+      "availability zones",
+      "zone",
+      "zones",
+      "AZ"
+    ],
+    "definition": "A group of datacenters within a region with independent power, cooling and networking.",
+    "definedIn": "availability-zones"
+  },
+  {
     "term": "Azure Arc",
     "aliases": [],
     "definition": "A set of Microsoft technologies for managing servers and services outside Azure with Azure's tools.",
@@ -34,6 +45,12 @@
     ],
     "definition": "A starter offer with a credit for the first 30 days, some services free for 12 months and some always free.",
     "definedIn": "accounts-tenants-and-subscriptions"
+  },
+  {
+    "term": "Azure Government",
+    "aliases": [],
+    "definition": "A sovereign cloud with isolated datacenters in the US for US government agencies and their partners.",
+    "definedIn": "regions"
   },
   {
     "term": "Azure mobile app",
@@ -91,6 +108,12 @@
     "definedIn": "cloud-computing"
   },
   {
+    "term": "data residency",
+    "aliases": [],
+    "definition": "Rules about the place where data is stored, often set by law or by a contract.",
+    "definedIn": "regions"
+  },
+  {
     "term": "datacenter",
     "aliases": [
       "datacenters",
@@ -112,6 +135,14 @@
     "aliases": [],
     "definition": "A Cloud Shell session without a storage account; its files are deleted when it ends.",
     "definedIn": "azure-portal-and-cloud-shell"
+  },
+  {
+    "term": "geography",
+    "aliases": [
+      "geographies"
+    ],
+    "definition": "An area such as Europe or the United States that holds one or more regions and acts as a data residency boundary.",
+    "definedIn": "regions"
   },
   {
     "term": "horizontal scaling",
@@ -143,6 +174,20 @@
     "aliases": [],
     "definition": "A query language for JSON, used by the --query parameter of the Azure CLI.",
     "definedIn": "azure-cli"
+  },
+  {
+    "term": "latency",
+    "aliases": [],
+    "definition": "The time a request takes to travel to a server and back. Closer regions mean lower latency.",
+    "definedIn": "regions"
+  },
+  {
+    "term": "logical zone",
+    "aliases": [
+      "logical zones"
+    ],
+    "definition": "The zone number (1, 2, 3) your subscription sees, mapped to a physical zone separately for each subscription.",
+    "definedIn": "availability-zones"
   },
   {
     "term": "Microsoft 365",
@@ -181,6 +226,23 @@
     ],
     "definition": "Signing in with a password plus a second proof, such as an app approval or a passkey. Azure requires it.",
     "definedIn": "azure-portal-and-cloud-shell"
+  },
+  {
+    "term": "nonregional service",
+    "aliases": [
+      "nonregional services",
+      "global service"
+    ],
+    "definition": "A service not tied to one region, which Microsoft runs across two or more regions, such as Microsoft Entra ID.",
+    "definedIn": "regions"
+  },
+  {
+    "term": "nonzonal",
+    "aliases": [
+      "nonzonal resource"
+    ],
+    "definition": "Describes a resource not configured for zones; Azure places it in any zone. Also called regional.",
+    "definedIn": "availability-zones"
   },
   {
     "term": "on-premises",
@@ -225,6 +287,24 @@
     "definedIn": "cloud-deployment-models"
   },
   {
+    "term": "region",
+    "aliases": [
+      "regions",
+      "Azure region"
+    ],
+    "definition": "A set of Azure datacenters in one area, connected by a high-capacity, low-latency network.",
+    "definedIn": "regions"
+  },
+  {
+    "term": "region pair",
+    "aliases": [
+      "region pairs",
+      "paired region"
+    ],
+    "definition": "Two regions, usually in the same geography, that Microsoft has associated for recovery order, staggered updates and some replication.",
+    "definedIn": "regions"
+  },
+  {
     "term": "SaaS",
     "aliases": [
       "software as a service"
@@ -251,6 +331,15 @@
     ],
     "definition": "Microsoft's table of which layers you look after and which Microsoft looks after, for each service model.",
     "definedIn": "cloud-service-models"
+  },
+  {
+    "term": "sovereign cloud",
+    "aliases": [
+      "sovereign clouds",
+      "sovereign region"
+    ],
+    "definition": "An instance of Azure isolated from the main one for legal needs, such as Azure Government or Azure operated by 21Vianet.",
+    "definedIn": "regions"
   },
   {
     "term": "spending limit",
@@ -294,5 +383,22 @@
     ],
     "definition": "A computer made in software on a provider's hardware, used like your own server.",
     "definedIn": "cloud-service-models"
+  },
+  {
+    "term": "zonal",
+    "aliases": [
+      "zonal resource"
+    ],
+    "definition": "Describes a resource placed in one availability zone that you choose.",
+    "definedIn": "availability-zones"
+  },
+  {
+    "term": "zone-redundant",
+    "aliases": [
+      "zone redundant",
+      "zone-redundant resource"
+    ],
+    "definition": "Describes a resource that the service spreads across several availability zones.",
+    "definedIn": "availability-zones"
   }
 ]
