@@ -319,5 +319,343 @@
     ],
     "answer": "b",
     "explanation": "Azure Arc helps manage environments in Azure, in your datacenter, in hybrid setups and across other clouds. Azure VMware Solution is the one for VMware workloads."
+  },
+  {
+    "id": "az-01",
+    "topic": "azure",
+    "lesson": "microsoft-azure",
+    "type": "single-choice",
+    "prompt": "The café already pays for Microsoft 365. What does it still need before it can create a database in Azure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing, Microsoft 365 includes Azure"
+      },
+      {
+        "id": "b",
+        "text": "An Azure subscription"
+      },
+      {
+        "id": "c",
+        "text": "A new Microsoft 365 licence"
+      },
+      {
+        "id": "d",
+        "text": "A private cloud"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft 365 and Azure can share the same Entra tenant, but the tenant that comes with Microsoft 365 doesn't include Azure services. Azure needs a subscription."
+  },
+  {
+    "id": "az-02",
+    "topic": "azure",
+    "lesson": "microsoft-azure",
+    "type": "single-choice",
+    "prompt": "What is Microsoft Entra ID?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A new name for Microsoft 365"
+      },
+      {
+        "id": "b",
+        "text": "Microsoft's cloud service for accounts, sign-in and access, formerly Azure Active Directory"
+      },
+      {
+        "id": "c",
+        "text": "A region in Europe"
+      },
+      {
+        "id": "d",
+        "text": "Azure's command-line tool"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft renamed Azure Active Directory (Azure AD) to Microsoft Entra ID. It signs users in and controls access."
+  },
+  {
+    "id": "az-03",
+    "topic": "azure",
+    "lesson": "microsoft-azure",
+    "type": "match-pair",
+    "prompt": "Match each Azure service to its group.",
+    "pairs": [
+      {
+        "left": "Virtual Machines",
+        "right": "Compute"
+      },
+      {
+        "left": "Blob Storage",
+        "right": "Storage"
+      },
+      {
+        "left": "Azure Database for PostgreSQL",
+        "right": "Databases"
+      },
+      {
+        "left": "Azure Monitor",
+        "right": "Monitoring"
+      }
+    ],
+    "explanation": "Learn Azure's groups first, then the few services in each that your app needs."
+  },
+  {
+    "id": "az-04",
+    "topic": "azure",
+    "lesson": "accounts-tenants-and-subscriptions",
+    "type": "ordering",
+    "prompt": "Order these from the largest container to the smallest, for the café.",
+    "items": [
+      {
+        "id": "s2",
+        "text": "Subscription (cafe-dev)"
+      },
+      {
+        "id": "s1",
+        "text": "Tenant (cornercafe.onmicrosoft.com)"
+      },
+      {
+        "id": "s3",
+        "text": "A resource such as a database"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "explanation": "A tenant holds accounts and can hold many subscriptions; every resource belongs to one subscription."
+  },
+  {
+    "id": "az-05",
+    "topic": "azure",
+    "lesson": "accounts-tenants-and-subscriptions",
+    "type": "multiple-choice",
+    "prompt": "Which are good reasons to create a second subscription? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep development apart from production"
+      },
+      {
+        "id": "b",
+        "text": "Track one project's costs separately"
+      },
+      {
+        "id": "c",
+        "text": "Give everyone a faster sign-in"
+      },
+      {
+        "id": "d",
+        "text": "Set different access for different environments"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
+    "explanation": "Subscriptions are billing and access boundaries, so they separate environments, projects and costs. They don't change how sign-in works."
+  },
+  {
+    "id": "az-06",
+    "topic": "azure",
+    "lesson": "accounts-tenants-and-subscriptions",
+    "type": "single-choice",
+    "prompt": "On the Azure free account, the credit runs out. What happens?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Azure charges the credit card for whatever keeps running"
+      },
+      {
+        "id": "b",
+        "text": "The subscription and its services are disabled until you upgrade"
+      },
+      {
+        "id": "c",
+        "text": "Nothing changes for 12 months"
+      },
+      {
+        "id": "d",
+        "text": "All data is deleted at once"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The spending limit disables services: VMs are stopped and deallocated and storage becomes read-only. Upgrading to pay-as-you-go turns them back on."
+  },
+  {
+    "id": "az-07",
+    "topic": "azure",
+    "lesson": "accounts-tenants-and-subscriptions",
+    "type": "fill-blank",
+    "prompt": "A tenant is also called a ____ in the Azure portal, for example when you switch between them.",
+    "answer": [
+      "directory",
+      "directories"
+    ],
+    "explanation": "A tenant is a dedicated instance of Microsoft Entra ID; the portal's account menu lets you switch directories."
+  },
+  {
+    "id": "az-08",
+    "topic": "azure",
+    "lesson": "azure-portal-and-cloud-shell",
+    "type": "single-choice",
+    "prompt": "Since 1 October 2025, when does the Azure CLI require multifactor authentication?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Never; only the portal needs it"
+      },
+      {
+        "id": "b",
+        "text": "For signing in to create, change or delete resources"
+      },
+      {
+        "id": "c",
+        "text": "Only for reading resources"
+      },
+      {
+        "id": "d",
+        "text": "Only on Windows"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Phase 2 of Microsoft's enforcement covers the CLI, PowerShell, the mobile app and IaC tools for create, update and delete operations."
+  },
+  {
+    "id": "az-09",
+    "topic": "azure",
+    "lesson": "azure-portal-and-cloud-shell",
+    "type": "multiple-choice",
+    "prompt": "Which statements about Azure Cloud Shell are true? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "It comes with the Azure CLI already signed in"
+      },
+      {
+        "id": "b",
+        "text": "It offers Bash or PowerShell"
+      },
+      {
+        "id": "c",
+        "text": "It keeps running for days without input"
+      },
+      {
+        "id": "d",
+        "text": "Without a storage account, your files are deleted when the session ends"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
+    "explanation": "Cloud Shell times out after 20 minutes without input. Ephemeral sessions keep no files; a mounted storage account keeps $HOME."
+  },
+  {
+    "id": "az-10",
+    "topic": "azure",
+    "lesson": "azure-cli",
+    "type": "single-choice",
+    "prompt": "Which command changes the subscription that later az commands use?",
+    "options": [
+      {
+        "id": "a",
+        "text": "az login --subscription-only"
+      },
+      {
+        "id": "b",
+        "text": "az account set --subscription \"cafe-dev\""
+      },
+      {
+        "id": "c",
+        "text": "az group set cafe-dev"
+      },
+      {
+        "id": "d",
+        "text": "az config subscription cafe-dev"
+      }
+    ],
+    "answer": "b",
+    "explanation": "az account set makes a subscription the active one; az account show confirms which one is active."
+  },
+  {
+    "id": "az-11",
+    "topic": "azure",
+    "lesson": "azure-cli",
+    "type": "match-pair",
+    "prompt": "Match each part of `az group create --name rg-cafe-dev` to its role.",
+    "pairs": [
+      {
+        "left": "group",
+        "right": "The area of Azure"
+      },
+      {
+        "left": "create",
+        "right": "The action"
+      },
+      {
+        "left": "--name rg-cafe-dev",
+        "right": "A parameter and its value"
+      }
+    ],
+    "explanation": "Every az command reads as group, command, parameters."
+  },
+  {
+    "id": "az-12",
+    "topic": "azure",
+    "lesson": "azure-cli",
+    "type": "single-choice",
+    "prompt": "You want only the names of your resource groups, one per line, for a script. Which command?",
+    "options": [
+      {
+        "id": "a",
+        "text": "az group list --output table"
+      },
+      {
+        "id": "b",
+        "text": "az group list --query \"[].name\" --output tsv"
+      },
+      {
+        "id": "c",
+        "text": "az group list --help"
+      },
+      {
+        "id": "d",
+        "text": "az group show --output json"
+      }
+    ],
+    "answer": "b",
+    "explanation": "--query picks values with JMESPath; --output tsv prints bare values with no quotes or headings."
+  },
+  {
+    "id": "az-13",
+    "topic": "azure",
+    "lesson": "azure-cli",
+    "type": "single-choice",
+    "prompt": "A command copied from this course fails in PowerShell at the end of its first line. What is the likely cause?",
+    "options": [
+      {
+        "id": "a",
+        "text": "PowerShell can't run az"
+      },
+      {
+        "id": "b",
+        "text": "The Bash line break \\ must be a backtick in PowerShell"
+      },
+      {
+        "id": "c",
+        "text": "The subscription is wrong"
+      },
+      {
+        "id": "d",
+        "text": "MFA is missing"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Bash continues a line with a backslash; PowerShell uses a backtick."
   }
 ]

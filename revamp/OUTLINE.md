@@ -23,10 +23,10 @@ _Microsoft's cloud, your account and subscription, and the tools you use it with
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 2.1 | **Microsoft Azure** | `microsoft-azure` | Concept | What Azure is (Microsoft's public cloud: datacenters, a global network, hundreds of services); the main service groups; how Azure relates to Microsoft 365 and Entra ID (formerly Azure AD). | `what-is-azure` | L2 | ⬜ |
-| 2.2 | **Accounts, tenants and subscriptions** | `accounts-tenants-and-subscriptions` | Concept | Your sign-in, the Microsoft Entra tenant, the subscription (billing and access boundary), several subscriptions for dev and prod; the free account (credit, free services, spending limit, what happens when it ends). | `azure-subscriptions-and-accounts` | L2 | ⬜ |
-| 2.3 | **The Azure portal and Cloud Shell** | `azure-portal-and-cloud-shell` | How-to | Signing in (multifactor sign-in is required for Azure); a tour of the portal (search, resource groups, Cost Management); Cloud Shell with Bash; Azure PowerShell and the mobile app in brief; when to click and when to script. | `azure-management-tools-portal-cli-powershell` | L2 | ⬜ |
-| 2.4 | **The Azure CLI** | `azure-cli` | How-to | Install or use Cloud Shell; `az login` and choosing a subscription; the shape of a command (group, command, parameters); `--output table`, `--query`, `--help`, `az find`; line breaks in Bash vs. PowerShell. | `azure-cli-authentication-and-commands` | L2 | ⬜ |
+| 2.1 | **Microsoft Azure** | `microsoft-azure` | Concept | What Azure is (Microsoft's public cloud: datacenters, a global network, hundreds of services); the main service groups; how Azure relates to Microsoft 365 and Entra ID (formerly Azure AD). | `what-is-azure` | L2 | ✅ |
+| 2.2 | **Accounts, tenants and subscriptions** | `accounts-tenants-and-subscriptions` | Concept | Your sign-in, the Microsoft Entra tenant, the subscription (billing and access boundary), several subscriptions for dev and prod; the free account (credit, free services, spending limit, what happens when it ends). | `azure-subscriptions-and-accounts` | L2 | ✅ |
+| 2.3 | **The Azure portal and Cloud Shell** | `azure-portal-and-cloud-shell` | How-to | Signing in (multifactor sign-in is required for Azure); a tour of the portal (search, resource groups, Cost Management); Cloud Shell with Bash; Azure PowerShell and the mobile app in brief; when to click and when to script. | `azure-management-tools-portal-cli-powershell` | L2 | ✅ |
+| 2.4 | **The Azure CLI** | `azure-cli` | How-to | Install or use Cloud Shell; `az login` and choosing a subscription; the shape of a command (group, command, parameters); `--output table`, `--query`, `--help`, `az find`; line breaks in Bash vs. PowerShell. | `azure-cli-authentication-and-commands` | L2 | ✅ |
 
 ### 3. Global infrastructure
 
@@ -289,4 +289,4 @@ _Reviewing the design, and the final project._
 | L23 | `reliability-and-scaling` | slas-and-composite-availability, autoscaling, backup-and-disaster-recovery |
 | L24 | `well-architected-and-capstone` | azure-well-architected-framework, cloud-adoption-framework, project-cafe-in-production |
 
-**23 chapters, 84 lessons**, 4 written.
+**23 chapters, 84 lessons**, 8 written.

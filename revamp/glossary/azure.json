@@ -1,0 +1,129 @@
+[
+  {
+    "term": "Microsoft Azure",
+    "aliases": [
+      "Azure"
+    ],
+    "definition": "Microsoft's public cloud: hundreds of services run in Microsoft's datacenters around the world.",
+    "definedIn": "microsoft-azure"
+  },
+  {
+    "term": "Microsoft 365",
+    "aliases": [],
+    "definition": "Microsoft's software-as-a-service suite for email, documents and meetings. It isn't Azure, though it can share Azure's accounts.",
+    "definedIn": "microsoft-azure"
+  },
+  {
+    "term": "Microsoft Entra ID",
+    "aliases": [
+      "Entra ID",
+      "Azure Active Directory",
+      "Azure AD"
+    ],
+    "definition": "Microsoft's cloud-based identity and access management service, formerly called Azure Active Directory (Azure AD).",
+    "definedIn": "microsoft-azure"
+  },
+  {
+    "term": "tenant",
+    "aliases": [
+      "tenants",
+      "directory"
+    ],
+    "definition": "A dedicated instance of Microsoft Entra ID that holds one organization's accounts and groups. The portal also calls it a directory.",
+    "definedIn": "accounts-tenants-and-subscriptions"
+  },
+  {
+    "term": "subscription",
+    "aliases": [
+      "subscriptions",
+      "Azure subscription"
+    ],
+    "definition": "An agreement that gives access to Azure services; a billing and access boundary that every resource belongs to.",
+    "definedIn": "accounts-tenants-and-subscriptions"
+  },
+  {
+    "term": "Azure free account",
+    "aliases": [
+      "free account"
+    ],
+    "definition": "A starter offer with a credit for the first 30 days, some services free for 12 months and some always free.",
+    "definedIn": "accounts-tenants-and-subscriptions"
+  },
+  {
+    "term": "spending limit",
+    "aliases": [],
+    "definition": "A cap equal to a subscription's credit; when it is reached, services are disabled instead of charged.",
+    "definedIn": "accounts-tenants-and-subscriptions"
+  },
+  {
+    "term": "pay-as-you-go",
+    "aliases": [],
+    "definition": "Paying for Azure use as you go, with no credit and no spending limit. Upgrading the free account switches to it.",
+    "definedIn": "accounts-tenants-and-subscriptions"
+  },
+  {
+    "term": "multifactor authentication",
+    "aliases": [
+      "MFA"
+    ],
+    "definition": "Signing in with a password plus a second proof, such as an app approval or a passkey. Azure requires it.",
+    "definedIn": "azure-portal-and-cloud-shell"
+  },
+  {
+    "term": "Azure portal",
+    "aliases": [
+      "the portal",
+      "portal"
+    ],
+    "definition": "Microsoft's website for creating, managing and monitoring Azure resources, at portal.azure.com.",
+    "definedIn": "azure-portal-and-cloud-shell"
+  },
+  {
+    "term": "Azure Cloud Shell",
+    "aliases": [
+      "Cloud Shell"
+    ],
+    "definition": "A browser-based terminal in Bash or PowerShell, with Azure tools installed and already signed in.",
+    "definedIn": "azure-portal-and-cloud-shell"
+  },
+  {
+    "term": "ephemeral session",
+    "aliases": [],
+    "definition": "A Cloud Shell session without a storage account; its files are deleted when it ends.",
+    "definedIn": "azure-portal-and-cloud-shell"
+  },
+  {
+    "term": "Azure PowerShell",
+    "aliases": [
+      "Az module"
+    ],
+    "definition": "A set of PowerShell modules for managing Azure, with commands such as Get-AzSubscription.",
+    "definedIn": "azure-portal-and-cloud-shell"
+  },
+  {
+    "term": "Azure mobile app",
+    "aliases": [],
+    "definition": "An app for checking and managing Azure resources from a phone.",
+    "definedIn": "azure-portal-and-cloud-shell"
+  },
+  {
+    "term": "Azure CLI",
+    "aliases": [
+      "az"
+    ],
+    "definition": "Microsoft's cross-platform command-line tool for Azure, run as az.",
+    "definedIn": "azure-cli"
+  },
+  {
+    "term": "active subscription",
+    "aliases": [],
+    "definition": "The subscription that az commands use until you choose another with az account set.",
+    "definedIn": "azure-cli"
+  },
+  {
+    "term": "JMESPath",
+    "aliases": [],
+    "definition": "A query language for JSON, used by the --query parameter of the Azure CLI.",
+    "definedIn": "azure-cli"
+  }
+]
