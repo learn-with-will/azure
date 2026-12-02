@@ -36,6 +36,19 @@ and the local `azure/` checkout are untouched.
   `legacy.json` in `revamp/old/legacy-bites.json`. Two lessons keep their bite's slug
   (`cloud-deployment-models`, `virtual-machine-scale-sets`); the other 111 bites are aliases.
   `validate` fails only because no lesson or quiz exists yet.
+- **Step 2 (samples) written, waiting for your review** ("go on", 2026-12-02): 1.2 *Cloud service
+  models* (concept; Microsoft's shared responsibility matrix as a two-column table that fits 375 px,
+  the "you always retain" list, myth/fact) and 7.2 *Web apps* (how-to: Free Linux plan, `NODE:26`
+  web app, app setting, zip deploy, log stream, stepped request diagram). Sources read raw from
+  MicrosoftDocs/azure-docs: shared-responsibility (2026-08-24), quickstart-nodejs, configure-language-nodejs
+  (2026-11-06), overview-hosting-plans (2026-11-06), configure-common, deploy-zip; Oryx's Node.js
+  start order (`npm start` first). Every `az` option checked with `--help` of CLI 2.94.0. Findings:
+  `az appservice plan create` defaults to **P0V3** (paid), so the lesson passes `--sku F1`; zip deploy
+  runs no build unless `SCM_DO_BUILD_DURING_DEPLOYMENT=true`; changing an app setting restarts the app;
+  TLS ends at App Service's load balancers. The café API (`PORT`, `SHOP_NAME`, `/menu`, `/health`)
+  ran with local Node 24.22. Prose about 1,200 and 1,090 words; both pages pass the 375 px check
+  (light and dark; scratchpad `lab/check375.mjs` with Playwright + system Chrome); the sequence
+  diagram scrolls inside its box, as in Docker. `validate` now only misses the quizzes.
 
 ---
 

@@ -14,7 +14,7 @@ _What the cloud is, the ways to use it, and why a small business would._
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
 | 1.1 | **Cloud computing** | `cloud-computing` | Concept | The café's back-office server and what goes wrong (it dies at lunch, the holiday rush, buying hardware up front); renting computing over the internet; the five NIST characteristics in plain words; CapEx vs. OpEx and paying for what you use; scalability vs. elasticity; why the cloud isn't automatically cheaper. | `cloud-computing-principles`, `capex-vs-opex-economics` | L1 | ⬜ |
-| 1.2 | **Cloud service models** | `cloud-service-models` | Concept | IaaS, PaaS and SaaS through one question: who looks after what? The shared responsibility table (what moves to Microsoft, what is always yours: data, accounts, devices); serverless as PaaS taken further; where the café's ordering app could run. | `cloud-service-models-iaas-paas-saas`, `shared-responsibility-model` | L1 | ⬜ |
+| 1.2 | **Cloud service models** | `cloud-service-models` | Concept | IaaS, PaaS and SaaS through one question: who looks after what? The shared responsibility table (what moves to Microsoft, what is always yours: data, accounts, devices); serverless as PaaS taken further; where the café's ordering app could run. | `cloud-service-models-iaas-paas-saas`, `shared-responsibility-model` | L1 | ✅ |
 | 1.3 | **Cloud deployment models** | `cloud-deployment-models` | Concept | Public, private, hybrid and multicloud; when each makes sense; Azure Arc in one paragraph; which one the café is choosing. | `cloud-deployment-models` | L1 | ⬜ |
 
 ### 2. Azure
@@ -80,7 +80,7 @@ _Hosting the café's API as a managed web app._
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
 | 7.1 | **App Service** | `app-service` | Concept | A managed home for web apps and APIs; the App Service plan is what you pay for; tiers (Free to Premium, Isolated), Linux vs. Windows, supported Node.js versions. | `app-service-architecture-and-plans` | L10 | ⬜ |
-| 7.2 | **Web apps** | `web-apps` | How-to | Deploy the café API (Node.js): create the plan and the web app, zip deploy (or `az webapp up`); app settings become environment variables; the `PORT` the platform gives you; streaming logs. | `deploying-apps-to-app-service` | L10 | ⬜ |
+| 7.2 | **Web apps** | `web-apps` | How-to | Deploy the café API (Node.js): create the plan and the web app, zip deploy (or `az webapp up`); app settings become environment variables; the `PORT` the platform gives you; streaming logs. | `deploying-apps-to-app-service` | L10 | ✅ |
 | 7.3 | **Deployment slots** | `deployment-slots` | How-to | A staging slot, test it, swap into production, swap back; settings that stay with a slot; which tiers have slots. | `deployment-slots-and-zero-downtime` | L10 | ⬜ |
 | 7.4 | **A web app that won't start** | `web-app-that-wont-start` | Fix it | The café API shows "Application Error": reading the log stream and the deployment log; the app listening on the wrong port, a missing app setting, the wrong Node.js version or start command. | *(new)* |  | ⬜ |
 | 7.5 | **Custom domains and certificates** | `custom-domains-and-certificates` | How-to | `orders.cornercafe.example`: DNS records (CNAME, TXT verification), Azure DNS in brief, a free managed certificate and its limits, HTTPS only. | `custom-domains-and-managed-tls` | L10 | ⬜ |
@@ -289,4 +289,4 @@ _Reviewing the design, and the final project._
 | L23 | `reliability-and-scaling` | slas-and-composite-availability, autoscaling, backup-and-disaster-recovery |
 | L24 | `well-architected-and-capstone` | azure-well-architected-framework, cloud-adoption-framework, project-cafe-in-production |
 
-**23 chapters, 84 lessons**, 0 written.
+**23 chapters, 84 lessons**, 2 written.
