@@ -148,6 +148,14 @@
     "definedIn": "storage-accounts"
   },
   {
+    "term": "Azure Application Gateway",
+    "aliases": [
+      "Application Gateway"
+    ],
+    "definition": "Azure's regional HTTP load balancer, with path and host routing, TLS termination and an optional WAF.",
+    "definedIn": "load-balancing"
+  },
+  {
     "term": "Azure Arc",
     "aliases": [],
     "definition": "A set of Microsoft technologies for managing servers and services outside Azure with Azure's tools.",
@@ -214,6 +222,14 @@
     "definedIn": "custom-domains-and-certificates"
   },
   {
+    "term": "Azure ExpressRoute",
+    "aliases": [
+      "ExpressRoute"
+    ],
+    "definition": "A private connection from an on-premises network to Microsoft's cloud through a connectivity provider.",
+    "definedIn": "connecting-networks"
+  },
+  {
     "term": "Azure File Sync",
     "aliases": [
       "File Sync"
@@ -237,6 +253,14 @@
     ],
     "definition": "A starter offer with a credit for the first 30 days, some services free for 12 months and some always free.",
     "definedIn": "accounts-tenants-and-subscriptions"
+  },
+  {
+    "term": "Azure Front Door",
+    "aliases": [
+      "Front Door"
+    ],
+    "definition": "Azure's global HTTP entry point and content delivery network at Microsoft's edge.",
+    "definedIn": "load-balancing"
   },
   {
     "term": "Azure Functions",
@@ -264,6 +288,14 @@
     "aliases": [],
     "definition": "Using existing on-premises licences, such as SQL Server's, to save on Azure costs.",
     "definedIn": "azure-sql-database"
+  },
+  {
+    "term": "Azure Load Balancer",
+    "aliases": [
+      "Standard Load Balancer"
+    ],
+    "definition": "Azure's regional layer 4 load balancer for TCP and UDP traffic.",
+    "definedIn": "load-balancing"
   },
   {
     "term": "Azure Marketplace",
@@ -347,6 +379,14 @@
     "definedIn": "databases-on-azure"
   },
   {
+    "term": "Azure Traffic Manager",
+    "aliases": [
+      "Traffic Manager"
+    ],
+    "definition": "Azure's DNS-based global load balancer for public endpoints.",
+    "definedIn": "load-balancing"
+  },
+  {
     "term": "Azure Virtual Desktop",
     "aliases": [
       "AVD"
@@ -355,10 +395,25 @@
     "definedIn": "compute-options"
   },
   {
+    "term": "Azure VPN Gateway",
+    "aliases": [
+      "VPN Gateway",
+      "VPN gateway"
+    ],
+    "definition": "A gateway that sends encrypted traffic between a VNet and other networks over the internet.",
+    "definedIn": "connecting-networks"
+  },
+  {
     "term": "Azurite",
     "aliases": [],
     "definition": "Microsoft's local emulator for Azure Blob, Queue and Table storage.",
     "definedIn": "function-apps"
+  },
+  {
+    "term": "backend pool",
+    "aliases": [],
+    "definition": "The group of servers a load balancer sends traffic to.",
+    "definedIn": "load-balancing"
   },
   {
     "term": "backup retention",
@@ -792,6 +847,14 @@
     "definedIn": "storage-redundancy"
   },
   {
+    "term": "health probe",
+    "aliases": [
+      "health probes"
+    ],
+    "definition": "A regular check, such as a request to /health, that tells a load balancer which servers are healthy.",
+    "definedIn": "load-balancing"
+  },
+  {
     "term": "horizontal scaling",
     "aliases": [
       "scaling out",
@@ -799,6 +862,15 @@
     ],
     "definition": "Adding or removing machines that share the work. Also called scaling out or in.",
     "definedIn": "cloud-computing"
+  },
+  {
+    "term": "hub-and-spoke",
+    "aliases": [
+      "hub and spoke",
+      "hub-spoke"
+    ],
+    "definition": "A network design where a hub VNet holds shared services and workload spoke VNets peer with it.",
+    "definedIn": "connecting-networks"
   },
   {
     "term": "hybrid cloud",
@@ -835,6 +907,14 @@
     "definedIn": "regions"
   },
   {
+    "term": "layer 4",
+    "aliases": [
+      "layer 7"
+    ],
+    "definition": "The network level of traffic: TCP and UDP connections and ports, without looking inside.",
+    "definedIn": "load-balancing"
+  },
+  {
     "term": "lifecycle",
     "aliases": [],
     "definition": "When resources are created, changed and deleted. Resources with the same lifecycle belong in one resource group.",
@@ -856,6 +936,14 @@
     ],
     "definition": "Moving a workload to the cloud without redesigning it or changing its code. Also called rehosting.",
     "definedIn": "compute-options"
+  },
+  {
+    "term": "load balancer",
+    "aliases": [
+      "load balancing"
+    ],
+    "definition": "A service that gives several servers one address and spreads traffic across the healthy ones.",
+    "definedIn": "load-balancing"
   },
   {
     "term": "local.settings.json",
@@ -1088,6 +1176,15 @@
     ],
     "definition": "Restoring a database as it was at a chosen moment in the retention period, into a new server or database.",
     "definedIn": "database-backups"
+  },
+  {
+    "term": "point-to-site VPN",
+    "aliases": [
+      "P2S",
+      "point-to-site"
+    ],
+    "definition": "An encrypted connection from one computer to a VNet through a VPN client.",
+    "definedIn": "connecting-networks"
   },
   {
     "term": "Premium plan",
@@ -1382,6 +1479,15 @@
     "definedIn": "cloud-service-models"
   },
   {
+    "term": "site-to-site VPN",
+    "aliases": [
+      "S2S",
+      "site-to-site"
+    ],
+    "definition": "An encrypted tunnel between a VPN gateway and a site's VPN device, such as a shop's router.",
+    "definedIn": "connecting-networks"
+  },
+  {
     "term": "slot setting",
     "aliases": [
       "deployment slot setting",
@@ -1656,6 +1762,16 @@
     "definedIn": "virtual-networks"
   },
   {
+    "term": "virtual network peering",
+    "aliases": [
+      "VNet peering",
+      "peering",
+      "global peering"
+    ],
+    "definition": "A connection between two VNets so their resources communicate privately over Microsoft's backbone.",
+    "definedIn": "connecting-networks"
+  },
+  {
     "term": "VM size",
     "aliases": [
       "VM sizes",
@@ -1671,6 +1787,14 @@
     ],
     "definition": "An app hosted by App Service, running on the instances of an App Service plan.",
     "definedIn": "web-apps"
+  },
+  {
+    "term": "web application firewall",
+    "aliases": [
+      "WAF"
+    ],
+    "definition": "A firewall that inspects web requests and blocks common attacks such as SQL injection.",
+    "definedIn": "load-balancing"
   },
   {
     "term": "zip deploy",

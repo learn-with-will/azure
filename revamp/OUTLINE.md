@@ -135,8 +135,8 @@ _Spreading traffic and connecting networks to each other and to the shops._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 12.1 | **Load balancing** | `load-balancing` | Concept | Azure Load Balancer, Application Gateway (with a web application firewall), Front Door and Traffic Manager: regional vs. global, network vs. HTTP; one table to choose. | `azure-load-balancer-vs-application-gateway`, `azure-front-door-and-traffic-manager` | L7 | ⬜ |
-| 12.2 | **Connecting networks** | `connecting-networks` | Concept | Virtual network peering and hub-and-spoke; VPN Gateway (site-to-site, point-to-site) and ExpressRoute for the café's shops and office; Azure DNS in brief. | `vnet-peering-hub-and-spoke-architecture`, `hybrid-connectivity-vpn-and-expressroute` | L7, L15 | ⬜ |
+| 12.1 | **Load balancing** | `load-balancing` | Concept | Azure Load Balancer, Application Gateway (with a web application firewall), Front Door and Traffic Manager: regional vs. global, network vs. HTTP; one table to choose. | `azure-load-balancer-vs-application-gateway`, `azure-front-door-and-traffic-manager` | L7 | ✅ |
+| 12.2 | **Connecting networks** | `connecting-networks` | Concept | Virtual network peering and hub-and-spoke; VPN Gateway (site-to-site, point-to-site) and ExpressRoute for the café's shops and office; Azure DNS in brief. | `vnet-peering-hub-and-spoke-architecture`, `hybrid-connectivity-vpn-and-expressroute` | L7, L15 | ✅ |
 
 ### 13. Identity and access
 
@@ -289,4 +289,4 @@ _Reviewing the design, and the final project._
 | L23 | `reliability-and-scaling` | slas-and-composite-availability, autoscaling, backup-and-disaster-recovery |
 | L24 | `well-architected-and-capstone` | azure-well-architected-framework, cloud-adoption-framework, project-cafe-in-production |
 
-**23 chapters, 84 lessons**, 41 written.
+**23 chapters, 84 lessons**, 43 written.

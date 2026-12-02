@@ -1,0 +1,126 @@
+[
+  {
+    "term": "load balancer",
+    "aliases": [
+      "load balancing"
+    ],
+    "definition": "A service that gives several servers one address and spreads traffic across the healthy ones.",
+    "definedIn": "load-balancing"
+  },
+  {
+    "term": "backend pool",
+    "aliases": [],
+    "definition": "The group of servers a load balancer sends traffic to.",
+    "definedIn": "load-balancing"
+  },
+  {
+    "term": "health probe",
+    "aliases": [
+      "health probes"
+    ],
+    "definition": "A regular check, such as a request to /health, that tells a load balancer which servers are healthy.",
+    "definedIn": "load-balancing"
+  },
+  {
+    "term": "Azure Load Balancer",
+    "aliases": [
+      "Standard Load Balancer"
+    ],
+    "definition": "Azure's regional layer 4 load balancer for TCP and UDP traffic.",
+    "definedIn": "load-balancing"
+  },
+  {
+    "term": "Azure Application Gateway",
+    "aliases": [
+      "Application Gateway"
+    ],
+    "definition": "Azure's regional HTTP load balancer, with path and host routing, TLS termination and an optional WAF.",
+    "definedIn": "load-balancing"
+  },
+  {
+    "term": "web application firewall",
+    "aliases": [
+      "WAF"
+    ],
+    "definition": "A firewall that inspects web requests and blocks common attacks such as SQL injection.",
+    "definedIn": "load-balancing"
+  },
+  {
+    "term": "Azure Front Door",
+    "aliases": [
+      "Front Door"
+    ],
+    "definition": "Azure's global HTTP entry point and content delivery network at Microsoft's edge.",
+    "definedIn": "load-balancing"
+  },
+  {
+    "term": "Azure Traffic Manager",
+    "aliases": [
+      "Traffic Manager"
+    ],
+    "definition": "Azure's DNS-based global load balancer for public endpoints.",
+    "definedIn": "load-balancing"
+  },
+  {
+    "term": "layer 4",
+    "aliases": [
+      "layer 7"
+    ],
+    "definition": "The network level of traffic: TCP and UDP connections and ports, without looking inside.",
+    "definedIn": "load-balancing"
+  },
+  {
+    "term": "virtual network peering",
+    "aliases": [
+      "VNet peering",
+      "peering",
+      "global peering"
+    ],
+    "definition": "A connection between two VNets so their resources communicate privately over Microsoft's backbone.",
+    "definedIn": "connecting-networks"
+  },
+  {
+    "term": "hub-and-spoke",
+    "aliases": [
+      "hub and spoke",
+      "hub-spoke"
+    ],
+    "definition": "A network design where a hub VNet holds shared services and workload spoke VNets peer with it.",
+    "definedIn": "connecting-networks"
+  },
+  {
+    "term": "Azure VPN Gateway",
+    "aliases": [
+      "VPN Gateway",
+      "VPN gateway"
+    ],
+    "definition": "A gateway that sends encrypted traffic between a VNet and other networks over the internet.",
+    "definedIn": "connecting-networks"
+  },
+  {
+    "term": "site-to-site VPN",
+    "aliases": [
+      "S2S",
+      "site-to-site"
+    ],
+    "definition": "An encrypted tunnel between a VPN gateway and a site's VPN device, such as a shop's router.",
+    "definedIn": "connecting-networks"
+  },
+  {
+    "term": "point-to-site VPN",
+    "aliases": [
+      "P2S",
+      "point-to-site"
+    ],
+    "definition": "An encrypted connection from one computer to a VNet through a VPN client.",
+    "definedIn": "connecting-networks"
+  },
+  {
+    "term": "Azure ExpressRoute",
+    "aliases": [
+      "ExpressRoute"
+    ],
+    "definition": "A private connection from an on-premises network to Microsoft's cloud through a connectivity provider.",
+    "definedIn": "connecting-networks"
+  }
+]

@@ -4811,5 +4811,367 @@
       "c"
     ],
     "explanation": "A private IP in your subnet is what a private endpoint gives you."
+  },
+  {
+    "id": "cx-01",
+    "topic": "connectivity",
+    "lesson": "load-balancing",
+    "type": "single-choice",
+    "prompt": "What does a health probe let a load balancer do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Encrypt traffic"
+      },
+      {
+        "id": "b",
+        "text": "Send traffic only to servers that answer"
+      },
+      {
+        "id": "c",
+        "text": "Cache responses"
+      },
+      {
+        "id": "d",
+        "text": "Assign IP addresses"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Probes check each backend regularly, for example with a request to /health."
+  },
+  {
+    "id": "cx-02",
+    "topic": "connectivity",
+    "lesson": "load-balancing",
+    "type": "match-pair",
+    "prompt": "Match each service to what it is.",
+    "pairs": [
+      {
+        "left": "Azure Load Balancer",
+        "right": "Regional, layer 4 (TCP and UDP)"
+      },
+      {
+        "left": "Application Gateway",
+        "right": "Regional, HTTP, with an optional WAF"
+      },
+      {
+        "left": "Azure Front Door",
+        "right": "Global HTTP entry point at Microsoft's edge"
+      },
+      {
+        "left": "Traffic Manager",
+        "right": "Global, DNS-based"
+      }
+    ],
+    "explanation": "Choose by two questions: HTTP or not, regional or global."
+  },
+  {
+    "id": "cx-03",
+    "topic": "connectivity",
+    "lesson": "load-balancing",
+    "type": "single-choice",
+    "prompt": "The café wants /menu and /orders sent to different server pools in one region. Which service?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Azure Load Balancer"
+      },
+      {
+        "id": "b",
+        "text": "Application Gateway"
+      },
+      {
+        "id": "c",
+        "text": "Traffic Manager"
+      },
+      {
+        "id": "d",
+        "text": "VPN Gateway"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Path-based routing needs a service that reads HTTP; Load Balancer works at layer 4."
+  },
+  {
+    "id": "cx-04",
+    "topic": "connectivity",
+    "lesson": "load-balancing",
+    "type": "single-choice",
+    "prompt": "What does a web application firewall do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blocks common web attacks such as SQL injection centrally"
+      },
+      {
+        "id": "b",
+        "text": "Filters traffic between subnets"
+      },
+      {
+        "id": "c",
+        "text": "Encrypts disks"
+      },
+      {
+        "id": "d",
+        "text": "Balances TCP traffic"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Azure's WAF runs on Application Gateway, Front Door and some other services."
+  },
+  {
+    "id": "cx-05",
+    "topic": "connectivity",
+    "lesson": "load-balancing",
+    "type": "single-choice",
+    "prompt": "Why can't Traffic Manager terminate TLS or inspect requests?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's too slow"
+      },
+      {
+        "id": "b",
+        "text": "It only answers DNS queries; clients then connect directly to the endpoint"
+      },
+      {
+        "id": "c",
+        "text": "It only supports UDP"
+      },
+      {
+        "id": "d",
+        "text": "It runs in one region"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Front Door sits in the path of HTTP traffic; Traffic Manager doesn't."
+  },
+  {
+    "id": "cx-06",
+    "topic": "connectivity",
+    "lesson": "load-balancing",
+    "type": "single-choice",
+    "prompt": "The café runs its API in West Europe and North Europe and wants each customer sent to the nearest healthy region, with caching and a WAF. Which service?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Azure Front Door"
+      },
+      {
+        "id": "b",
+        "text": "Azure Load Balancer"
+      },
+      {
+        "id": "c",
+        "text": "Application Gateway"
+      },
+      {
+        "id": "d",
+        "text": "VNet peering"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Front Door is global, HTTP-aware, and supports caching and WAF."
+  },
+  {
+    "id": "cx-07",
+    "topic": "connectivity",
+    "lesson": "load-balancing",
+    "type": "single-choice",
+    "prompt": "Which Azure Load Balancer SKU was retired on 30 September 2025?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Standard"
+      },
+      {
+        "id": "b",
+        "text": "Basic"
+      },
+      {
+        "id": "c",
+        "text": "Gateway"
+      },
+      {
+        "id": "d",
+        "text": "Premium"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Standard is the current SKU for general use; it's closed to inbound flows unless an NSG allows them."
+  },
+  {
+    "id": "cx-08",
+    "topic": "connectivity",
+    "lesson": "connecting-networks",
+    "type": "single-choice",
+    "prompt": "VNet A is peered with B, and B with C. Can A reach C?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, through B"
+      },
+      {
+        "id": "b",
+        "text": "No, peering isn't transitive"
+      },
+      {
+        "id": "c",
+        "text": "Only across regions"
+      },
+      {
+        "id": "d",
+        "text": "Only with ExpressRoute"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Peer A and C directly, or route through a hub with a gateway or firewall."
+  },
+  {
+    "id": "cx-09",
+    "topic": "connectivity",
+    "lesson": "connecting-networks",
+    "type": "single-choice",
+    "prompt": "Why can't two VNets that both use 10.0.0.0/16 be peered?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Their address ranges overlap"
+      },
+      {
+        "id": "b",
+        "text": "They're in the same region"
+      },
+      {
+        "id": "c",
+        "text": "Peering needs a VPN"
+      },
+      {
+        "id": "d",
+        "text": "They need different SKUs"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Plan non-overlapping ranges before you need to peer."
+  },
+  {
+    "id": "cx-10",
+    "topic": "connectivity",
+    "lesson": "connecting-networks",
+    "type": "single-choice",
+    "prompt": "Where does peered traffic travel?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Over the public internet, encrypted"
+      },
+      {
+        "id": "b",
+        "text": "Over Microsoft's private backbone"
+      },
+      {
+        "id": "c",
+        "text": "Through ExpressRoute"
+      },
+      {
+        "id": "d",
+        "text": "Through Front Door"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft states peering keeps traffic off the public internet."
+  },
+  {
+    "id": "cx-11",
+    "topic": "connectivity",
+    "lesson": "connecting-networks",
+    "type": "match-pair",
+    "prompt": "Match each need to the connection that fits.",
+    "pairs": [
+      {
+        "left": "Dev VNet to prod VNet",
+        "right": "VNet peering"
+      },
+      {
+        "left": "A shop's network to Azure",
+        "right": "Site-to-site VPN"
+      },
+      {
+        "left": "The owner's laptop at home",
+        "right": "Point-to-site VPN"
+      },
+      {
+        "left": "A data center needing a private circuit",
+        "right": "ExpressRoute"
+      }
+    ],
+    "explanation": "Pick by who connects and how much depends on it."
+  },
+  {
+    "id": "cx-12",
+    "topic": "connectivity",
+    "lesson": "connecting-networks",
+    "type": "single-choice",
+    "prompt": "How does ExpressRoute differ from a site-to-site VPN?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's encrypted, a VPN isn't"
+      },
+      {
+        "id": "b",
+        "text": "It's a private connection through a provider and doesn't go over the public internet"
+      },
+      {
+        "id": "c",
+        "text": "It only connects VNets"
+      },
+      {
+        "id": "d",
+        "text": "It's free"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A VPN is encrypted but travels the internet; the two can be combined, with the VPN as a failover path."
+  },
+  {
+    "id": "cx-13",
+    "topic": "connectivity",
+    "lesson": "connecting-networks",
+    "type": "single-choice",
+    "prompt": "In a hub-and-spoke design, what usually sits in the hub?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Every workload"
+      },
+      {
+        "id": "b",
+        "text": "Shared parts such as the VPN gateway and a firewall"
+      },
+      {
+        "id": "c",
+        "text": "Only databases"
+      },
+      {
+        "id": "d",
+        "text": "Nothing; it's a naming convention"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Spokes hold workloads and peer with the hub."
+  },
+  {
+    "id": "cx-14",
+    "topic": "connectivity",
+    "lesson": "connecting-networks",
+    "type": "fill-blank",
+    "prompt": "Peering must be created from ____ sides to complete the connection.",
+    "answer": [
+      "both",
+      "both VNets'",
+      "two"
+    ],
+    "explanation": "Create a peering in each VNet, pointing at the other."
   }
 ]
