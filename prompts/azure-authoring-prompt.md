@@ -36,7 +36,7 @@ before editing a lesson that states it, and update the date here.
 API on a VM (6.2) then App Service (7.2), orders in Azure Database for PostgreSQL (10.2), photos in
 Blob Storage (9.3), the nightly report as a Flex Consumption function (8.2), a managed identity and
 Key Vault (13.4, 14.1), all together in 14.3; Track 3 adds containers, Cosmos DB, monitoring, Bicep,
-GitHub Actions with OIDC, security, governance, reliability and the final project (23.3). Names
+GitHub Actions with OIDC, security, governance, reliability and the final project (23.3 and 23.4). Names
 follow the Cloud Adoption Framework abbreviations (`rg-cafe-dev`, `app-cafe-api-<n>`,
 `psql-cafe-<n>`, `kv-cafe-<n>`, `stcafe…<n>`), region `westeurope`.
 

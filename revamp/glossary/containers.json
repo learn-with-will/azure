@@ -94,12 +94,6 @@
     "definedIn": "azure-container-apps"
   },
   {
-    "term": "scale to zero",
-    "aliases": [],
-    "definition": "Removing all replicas when idle, so an app isn't billed usage charges.",
-    "definedIn": "azure-container-apps"
-  },
-  {
     "term": "Dapr",
     "aliases": [],
     "definition": "The Distributed Application Runtime, a sidecar with APIs for service calls, state and messaging.",

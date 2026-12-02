@@ -88,6 +88,22 @@ and the local `azure/` checkout are untouched.
   - Code that is new in Track 2 ran locally: the café API against PostgreSQL 18 (embedded), the
     photo listing against Azurite, the nightly report against a stub API, and
     `DefaultAzureCredential`'s real failure text with no sign-in.
+- **Track 3 and step 6 done** (you said "go on, do everything till finished and publish",
+  2026-12-02). ch15 `47ed302`, ch16 `e50e258`, ch17 `b8a287b`, ch18 `5296323`, ch19 `74b9b2d`,
+  ch20 `fa988b8`, ch21 `1ce469c`, ch22 `c813018`, ch23 `634b68f`. The final project was too long
+  for one lesson (369 code lines), so it became **85 lessons**: 23.3 builds the infrastructure in
+  Bicep, 23.4 adds monitoring and guardrails and ships it through GitHub. 365 questions;
+  `validate --strict` passes. Findings that changed the lessons:
+  - Cosmos DB: no Microsoft page calls Session the *default* consistency level; reworded to "most
+    widely used".
+  - Microsoft now recommends the `@microsoft/opentelemetry` distro for Node.js.
+  - Zone-redundant App Service needs Premium v2–v4 and at least two instances; Contributor can't
+    create policy assignments (Resource Policy Contributor can); a budget starts on the first of a
+    month.
+  - Every Bicep block in the lessons builds and lints with no warnings; every workflow validates
+    against the GitHub Actions schema.
+  - Step 6: home snippet replaced with café Bicep that lints clean; README rewritten with tracks
+    and an AZ-900 coverage table; ten glossary names that pointed at two terms fixed.
 
 ---
 
@@ -228,7 +244,7 @@ whole ordering app on Azure. Track 3 secures, automates, monitors and scales it.
 
 ---
 
-## 4. Outline: 3 tracks, 23 chapters, 84 lessons
+## 4. Outline: 3 tracks, 23 chapters, 84 lessons (85 as built: the final project became 23.3 + 23.4)
 
 Kinds are the shell's guided kinds: Concept, How-to, Project, Fix it. "From" = the old bites whose
 content moves into the new lesson: each of the 113 bites is used **exactly once**, so it becomes one
@@ -469,7 +485,7 @@ lands; old `/quiz` URLs go to that lesson's chapter. Bite URLs and bite progress
 | L21 | `cost-management-and-governance` | 5.1, 5.2, 21.1, 21.2, 21.3 |
 | L22 | `security-in-azure` | 20.1, 20.2, 20.3 |
 | L23 | `reliability-and-scaling` | 22.1, 22.2, 22.4 |
-| L24 | `well-architected-and-capstone` | 23.1, 23.2, 23.3 |
+| L24 | `well-architected-and-capstone` | 23.1, 23.2, 23.3, 23.4 |
 
 ---
 

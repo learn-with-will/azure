@@ -42,9 +42,7 @@
   },
   {
     "term": "consumption-based model",
-    "aliases": [
-      "pay-as-you-go"
-    ],
+    "aliases": [],
     "definition": "Paying for the IT resources you use, and nothing more, instead of buying capacity in advance.",
     "definedIn": "cloud-computing"
   },
@@ -57,8 +55,7 @@
   {
     "term": "vertical scaling",
     "aliases": [
-      "scaling up",
-      "scale up"
+      "scaling up"
     ],
     "definition": "Making one machine bigger or smaller, with more or fewer processors or memory. Also called scaling up or down.",
     "definedIn": "cloud-computing"
@@ -66,8 +63,7 @@
   {
     "term": "horizontal scaling",
     "aliases": [
-      "scaling out",
-      "scale out"
+      "scaling out"
     ],
     "definition": "Adding or removing machines that share the work. Also called scaling out or in.",
     "definedIn": "cloud-computing"

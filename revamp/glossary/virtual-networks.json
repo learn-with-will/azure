@@ -44,9 +44,7 @@
   },
   {
     "term": "private subnet",
-    "aliases": [
-      "default outbound access"
-    ],
+    "aliases": [],
     "definition": "A subnet with no default outbound internet access; the default in new VNets.",
     "definedIn": "virtual-networks"
   },

@@ -92,16 +92,16 @@
   "featuredLesson": "web-apps",
   "featuredCode": {
    "lang": "bicep",
-   "code": "param location string = resourceGroup().location\n\nresource storage 'Microsoft.Storage/storageAccounts@2023-05-01' = {\n  name: 'stappprod001'\n  location: location\n  sku: { name: 'Standard_LRS' }\n  kind: 'StorageV2'\n}"
+   "code": "param location string = resourceGroup().location\n\nresource photos 'Microsoft.Storage/storageAccounts@2026-09-01' = {\n  name: 'stcafe${uniqueString(resourceGroup().id)}'\n  location: location\n  sku: { name: 'Standard_LRS' }\n  kind: 'StorageV2'\n  properties: {\n    allowBlobPublicAccess: false\n    allowSharedKeyAccess: false\n  }\n}"
   },
   "quizPreview": {
    "topic": "Cloud computing",
-   "prompt": "In the cloud shared responsibility model, which item is ALWAYS the customer's responsibility across all service models (IaaS, PaaS, SaaS)?",
+   "prompt": "The café deploys its Node.js code to Azure App Service and never signs in to a server. Which service model is this?",
    "options": [
-    "Physical datacenter security",
-    "Data and identities/access management",
-    "Operating system patching",
-    "Virtual network hardware maintenance"
+    "IaaS",
+    "PaaS",
+    "SaaS",
+    "On-premises"
    ],
    "selected": 1
   }

@@ -108,9 +108,7 @@
   },
   {
     "term": "Azure CLI",
-    "aliases": [
-      "az"
-    ],
+    "aliases": [],
     "definition": "Microsoft's cross-platform command-line tool for Azure, run as az.",
     "definedIn": "azure-cli"
   },

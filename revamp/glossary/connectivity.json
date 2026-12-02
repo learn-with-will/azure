@@ -91,8 +91,7 @@
   {
     "term": "Azure VPN Gateway",
     "aliases": [
-      "VPN Gateway",
-      "VPN gateway"
+      "VPN Gateway"
     ],
     "definition": "A gateway that sends encrypted traffic between a VNet and other networks over the internet.",
     "definedIn": "connecting-networks"

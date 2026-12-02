@@ -342,9 +342,7 @@
   },
   {
     "term": "Azure CLI",
-    "aliases": [
-      "az"
-    ],
+    "aliases": [],
     "definition": "Microsoft's cross-platform command-line tool for Azure, run as az.",
     "definedIn": "azure-cli"
   },
@@ -520,7 +518,6 @@
     "term": "Azure Key Vault",
     "aliases": [
       "Key Vault",
-      "key vault",
       "vault"
     ],
     "definition": "A service for storing and controlling access to secrets, keys and certificates.",
@@ -713,8 +710,7 @@
   {
     "term": "Azure VPN Gateway",
     "aliases": [
-      "VPN Gateway",
-      "VPN gateway"
+      "VPN Gateway"
     ],
     "definition": "A gateway that sends encrypted traffic between a VNet and other networks over the internet.",
     "definedIn": "connecting-networks"
@@ -978,9 +974,7 @@
   },
   {
     "term": "consumption-based model",
-    "aliases": [
-      "pay-as-you-go"
-    ],
+    "aliases": [],
     "definition": "Paying for the IT resources you use, and nothing more, instead of buying capacity in advance.",
     "definedIn": "cloud-computing"
   },
@@ -1493,8 +1487,7 @@
   {
     "term": "horizontal scaling",
     "aliases": [
-      "scaling out",
-      "scale out"
+      "scaling out"
     ],
     "definition": "Adding or removing machines that share the work. Also called scaling out or in.",
     "definedIn": "cloud-computing"
@@ -2198,9 +2191,7 @@
   },
   {
     "term": "private subnet",
-    "aliases": [
-      "default outbound access"
-    ],
+    "aliases": [],
     "definition": "A subnet with no default outbound internet access; the default in new VNets.",
     "definedIn": "virtual-networks"
   },
@@ -2502,7 +2493,6 @@
   {
     "term": "scale out",
     "aliases": [
-      "horizontal scaling",
       "scale in"
     ],
     "definition": "Adding instances to share the load; horizontal scaling.",
@@ -2515,15 +2505,8 @@
     "definedIn": "functions-hosting-plans"
   },
   {
-    "term": "scale to zero",
-    "aliases": [],
-    "definition": "Removing all replicas when idle, so an app isn't billed usage charges.",
-    "definedIn": "azure-container-apps"
-  },
-  {
     "term": "scale up",
     "aliases": [
-      "vertical scaling",
       "scale down"
     ],
     "definition": "Giving each instance more capacity, such as a bigger size or tier; vertical scaling.",
@@ -3028,8 +3011,7 @@
   {
     "term": "vertical scaling",
     "aliases": [
-      "scaling up",
-      "scale up"
+      "scaling up"
     ],
     "definition": "Making one machine bigger or smaller, with more or fewer processors or memory. Also called scaling up or down.",
     "definedIn": "cloud-computing"

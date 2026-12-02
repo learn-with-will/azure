@@ -44,7 +44,6 @@
   {
     "term": "scale up",
     "aliases": [
-      "vertical scaling",
       "scale down"
     ],
     "definition": "Giving each instance more capacity, such as a bigger size or tier; vertical scaling.",
@@ -53,7 +52,6 @@
   {
     "term": "scale out",
     "aliases": [
-      "horizontal scaling",
       "scale in"
     ],
     "definition": "Adding instances to share the load; horizontal scaling.",
