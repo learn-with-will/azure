@@ -1,0 +1,454 @@
+{
+ "aks-cluster-networking-and-ingress": {
+  "title": "AKS Networking Models: Kubenet vs Azure CNI",
+  "topic": "containers-and-microservices"
+ },
+ "alert-fatigue-and-threshold-tuning": {
+  "title": "Preventing Alert Fatigue with Smart Thresholds",
+  "topic": "monitoring-and-observability"
+ },
+ "app-service-architecture-and-plans": {
+  "title": "Azure App Service Architecture and Plans",
+  "topic": "app-service-and-serverless"
+ },
+ "app-service-key-vault-references": {
+  "title": "App Service Key Vault References",
+  "topic": "identity-and-security"
+ },
+ "app-service-scaling-up-and-out": {
+  "title": "Scaling App Service: Scale Up vs Scale Out",
+  "topic": "app-service-and-serverless"
+ },
+ "application-insights-apm-and-distributed-tracing": {
+  "title": "Application Insights APM and Distributed Tracing",
+  "topic": "monitoring-and-observability"
+ },
+ "authentication-vs-authorization-in-cloud": {
+  "title": "Authentication vs Authorization in Azure",
+  "topic": "identity-and-security"
+ },
+ "availability-zones-and-datacenter-resilience": {
+  "title": "Availability Zones and Datacenter Resilience",
+  "topic": "azure-architecture-and-governance"
+ },
+ "avoiding-hardcoded-credentials": {
+  "title": "Avoiding Hardcoded Credentials and Leaked Keys",
+  "topic": "identity-and-security"
+ },
+ "azure-app-configuration-centralized-settings": {
+  "title": "Centralized Settings with Azure App Configuration",
+  "topic": "identity-and-security"
+ },
+ "azure-backup-and-azure-site-recovery": {
+  "title": "Disaster Recovery: Azure Backup and Azure Site Recovery",
+  "topic": "governance-reliability-architecture"
+ },
+ "azure-cli-authentication-and-commands": {
+  "title": "Authenticating and Managing with Azure CLI",
+  "topic": "cloud-fundamentals"
+ },
+ "azure-compute-decision-matrix": {
+  "title": "Azure Compute Decision Matrix",
+  "topic": "virtual-machines-and-compute"
+ },
+ "azure-container-apps-serverless-containers": {
+  "title": "Azure Container Apps for Serverless Microservices",
+  "topic": "containers-and-microservices"
+ },
+ "azure-container-options-decision-guide": {
+  "title": "Azure Container Options: ACI vs ACA vs AKS",
+  "topic": "containers-and-microservices"
+ },
+ "azure-container-registry-acr-basics": {
+  "title": "Azure Container Registry (ACR) and Image Management",
+  "topic": "containers-and-microservices"
+ },
+ "azure-cost-management-and-budget-alerts": {
+  "title": "Azure Cost Management and Budget Alerts",
+  "topic": "governance-reliability-architecture"
+ },
+ "azure-data-encryption-at-rest-and-in-transit": {
+  "title": "Azure Data Encryption: At Rest and In Transit",
+  "topic": "governance-reliability-architecture"
+ },
+ "azure-files-shares-and-protocols": {
+  "title": "Azure Files: SMB and NFS Cloud File Shares",
+  "topic": "storage-and-blob"
+ },
+ "azure-front-door-and-traffic-manager": {
+  "title": "Global Routing: Azure Front Door vs Traffic Manager",
+  "topic": "networking-and-connectivity"
+ },
+ "azure-functions-event-driven-serverless": {
+  "title": "Azure Functions and Event-Driven Serverless",
+  "topic": "app-service-and-serverless"
+ },
+ "azure-key-vault-secrets-keys-certificates": {
+  "title": "Azure Key Vault: Secrets, Keys, and Certificates",
+  "topic": "identity-and-security"
+ },
+ "azure-kubernetes-service-aks-architecture": {
+  "title": "Azure Kubernetes Service (AKS) Architecture",
+  "topic": "containers-and-microservices"
+ },
+ "azure-load-balancer-vs-application-gateway": {
+  "title": "Azure Load Balancer vs Application Gateway",
+  "topic": "networking-and-connectivity"
+ },
+ "azure-management-tools-portal-cli-powershell": {
+  "title": "Azure Management Tools: Portal, CLI, and Cloud Shell",
+  "topic": "cloud-fundamentals"
+ },
+ "azure-monitor-alerts-and-action-groups": {
+  "title": "Azure Monitor Alerts and Action Groups",
+  "topic": "monitoring-and-observability"
+ },
+ "azure-monitor-architecture-metrics-and-logs": {
+  "title": "Azure Monitor Architecture: Metrics and Logs",
+  "topic": "monitoring-and-observability"
+ },
+ "azure-policy-and-compliance-enforcement": {
+  "title": "Azure Policy and Compliance Enforcement",
+  "topic": "governance-reliability-architecture"
+ },
+ "azure-regions-and-geographies": {
+  "title": "Azure Regions and Geographies",
+  "topic": "azure-architecture-and-governance"
+ },
+ "azure-reservations-and-savings-plans": {
+  "title": "Azure Reservations and Savings Plans",
+  "topic": "governance-reliability-architecture"
+ },
+ "azure-resource-hierarchy": {
+  "title": "Azure Resource Hierarchy: Management Groups to Resources",
+  "topic": "azure-architecture-and-governance"
+ },
+ "azure-resource-manager-control-plane": {
+  "title": "Azure Resource Manager (ARM) Control Plane",
+  "topic": "azure-architecture-and-governance"
+ },
+ "azure-role-based-access-control-rbac": {
+  "title": "Azure Role-Based Access Control (RBAC)",
+  "topic": "identity-and-security"
+ },
+ "azure-slas-and-composite-availability": {
+  "title": "Azure SLAs and Composite Availability Calculations",
+  "topic": "governance-reliability-architecture"
+ },
+ "azure-sql-automated-backups-and-recovery": {
+  "title": "Automated Backups and Point-In-Time Restore",
+  "topic": "relational-and-nosql-databases"
+ },
+ "azure-sql-dtu-vs-vcore-purchasing-models": {
+  "title": "Azure SQL Purchasing Models: DTU vs vCore",
+  "topic": "relational-and-nosql-databases"
+ },
+ "azure-sql-firewall-and-connectivity": {
+  "title": "Azure SQL Server Firewalls and Private Endpoints",
+  "topic": "relational-and-nosql-databases"
+ },
+ "azure-sql-serverless-and-auto-pause": {
+  "title": "Azure SQL Database Serverless Tier",
+  "topic": "relational-and-nosql-databases"
+ },
+ "azure-sql-service-tiers-and-deployment-options": {
+  "title": "Azure SQL Deployment: Database, Managed Instance, and VM",
+  "topic": "relational-and-nosql-databases"
+ },
+ "azure-storage-account-types": {
+  "title": "Azure Storage Account Types and Services",
+  "topic": "storage-and-blob"
+ },
+ "azure-subscriptions-and-accounts": {
+  "title": "Azure Accounts, Tenants, and Subscriptions",
+  "topic": "cloud-fundamentals"
+ },
+ "bicep-modules-and-reusable-infrastructure": {
+  "title": "Bicep Modules and Reusable Infrastructure Components",
+  "topic": "iac-and-devops"
+ },
+ "bicep-parameters-variables-and-outputs": {
+  "title": "Bicep Parameters, Variables, and Outputs",
+  "topic": "iac-and-devops"
+ },
+ "blob-lifecycle-management-rules": {
+  "title": "Automated Blob Lifecycle Management",
+  "topic": "storage-and-blob"
+ },
+ "blob-storage-containers-and-tiers": {
+  "title": "Blob Containers and Access Tiers: Hot, Cool, Cold, Archive",
+  "topic": "storage-and-blob"
+ },
+ "capex-vs-opex-economics": {
+  "title": "CapEx vs OpEx Cloud Economics",
+  "topic": "cloud-fundamentals"
+ },
+ "cicd-fundamentals-github-actions-and-azure-pipelines": {
+  "title": "CI/CD to Azure: GitHub Actions and Azure Pipelines",
+  "topic": "iac-and-devops"
+ },
+ "cloud-adoption-framework-guidance": {
+  "title": "Microsoft Cloud Adoption Framework (CAF)",
+  "topic": "governance-reliability-architecture"
+ },
+ "cloud-architecture-capstone-solution-design": {
+  "title": "Cloud Architecture Capstone: End-to-End Solution Design",
+  "topic": "governance-reliability-architecture"
+ },
+ "cloud-computing-principles": {
+  "title": "Principles of Cloud Computing",
+  "topic": "cloud-fundamentals"
+ },
+ "cloud-cost-estimation-and-pricing-calculator": {
+  "title": "Cloud Cost Estimation with Azure Pricing Calculator",
+  "topic": "governance-reliability-architecture"
+ },
+ "cloud-deployment-models": {
+  "title": "Public, Private, Hybrid, and Multicloud",
+  "topic": "cloud-fundamentals"
+ },
+ "cloud-service-models-iaas-paas-saas": {
+  "title": "IaaS, PaaS, and SaaS Service Models",
+  "topic": "cloud-fundamentals"
+ },
+ "connecting-via-ssh-and-bastion": {
+  "title": "Secure VM Access: SSH, RDP, and Azure Bastion",
+  "topic": "virtual-machines-and-compute"
+ },
+ "container-apps-dapr-and-keda-integration": {
+  "title": "KEDA Event-Driven Scaling and Dapr in Container Apps",
+  "topic": "containers-and-microservices"
+ },
+ "container-security-and-acr-vulnerability-scanning": {
+  "title": "Container Security and Vulnerability Scanning",
+  "topic": "containers-and-microservices"
+ },
+ "cosmos-db-architecture-and-multi-model-apis": {
+  "title": "Azure Cosmos DB Architecture and APIs",
+  "topic": "relational-and-nosql-databases"
+ },
+ "cosmos-db-five-consistency-levels": {
+  "title": "The 5 Consistency Levels in Cosmos DB",
+  "topic": "relational-and-nosql-databases"
+ },
+ "cosmos-db-global-distribution-and-multi-write": {
+  "title": "Turnkey Global Distribution and Multi-Region Writes",
+  "topic": "relational-and-nosql-databases"
+ },
+ "cosmos-db-partition-key-selection": {
+  "title": "Selecting the Partition Key in Cosmos DB",
+  "topic": "relational-and-nosql-databases"
+ },
+ "creating-functions-with-azure-cli": {
+  "title": "Creating Function Apps with Azure CLI",
+  "topic": "app-service-and-serverless"
+ },
+ "creating-vnets-and-subnets-with-azure-cli": {
+  "title": "Creating VNets and Subnets with Azure CLI",
+  "topic": "networking-and-connectivity"
+ },
+ "custom-domains-and-managed-tls": {
+  "title": "Custom Domains and Free Managed TLS Certificates",
+  "topic": "app-service-and-serverless"
+ },
+ "dashboards-and-workbooks-visualization": {
+  "title": "Azure Workbooks and Interactive Dashboards",
+  "topic": "monitoring-and-observability"
+ },
+ "deploying-apps-to-app-service": {
+  "title": "Deploying Code to App Service with Azure CLI",
+  "topic": "app-service-and-serverless"
+ },
+ "deploying-bicep-with-azure-cli": {
+  "title": "Deploying Bicep Files with Azure CLI",
+  "topic": "iac-and-devops"
+ },
+ "deploying-single-containers-with-aci": {
+  "title": "Deploying Single Containers with Azure Container Instances",
+  "topic": "containers-and-microservices"
+ },
+ "deploying-vms-with-azure-cli": {
+  "title": "Deploying Linux and Windows VMs with Azure CLI",
+  "topic": "virtual-machines-and-compute"
+ },
+ "deployment-environments-and-manual-approvals": {
+  "title": "Deployment Environments and Manual Approval Gates",
+  "topic": "iac-and-devops"
+ },
+ "deployment-slots-and-zero-downtime": {
+  "title": "Deployment Slots and Zero-Downtime Swaps",
+  "topic": "app-service-and-serverless"
+ },
+ "diagnostic-settings-configuration": {
+  "title": "Configuring Diagnostic Settings for Azure Resources",
+  "topic": "monitoring-and-observability"
+ },
+ "functions-hosting-plans-and-cold-starts": {
+  "title": "Hosting Plans: Consumption, Flex, Premium, and Cold Starts",
+  "topic": "app-service-and-serverless"
+ },
+ "functions-triggers-and-bindings": {
+  "title": "Azure Functions Triggers and Bindings",
+  "topic": "app-service-and-serverless"
+ },
+ "github-actions-azure-deployment-workflow": {
+  "title": "Building a GitHub Actions Deployment Workflow",
+  "topic": "iac-and-devops"
+ },
+ "hybrid-connectivity-vpn-and-expressroute": {
+  "title": "Hybrid Connectivity: Site-to-Site VPN and ExpressRoute",
+  "topic": "networking-and-connectivity"
+ },
+ "infrastructure-as-code-arm-vs-bicep": {
+  "title": "Infrastructure as Code: ARM Templates vs Bicep",
+  "topic": "iac-and-devops"
+ },
+ "log-analytics-workspaces-and-data-ingestion": {
+  "title": "Log Analytics Workspaces and Data Ingestion",
+  "topic": "monitoring-and-observability"
+ },
+ "managed-identities-for-azure-resources": {
+  "title": "Managed Identities for Azure Resources",
+  "topic": "identity-and-security"
+ },
+ "managing-blobs-with-azure-cli": {
+  "title": "Uploading and Managing Blobs with Azure CLI",
+  "topic": "storage-and-blob"
+ },
+ "mfa-and-conditional-access-policies": {
+  "title": "MFA and Conditional Access Policies",
+  "topic": "identity-and-security"
+ },
+ "microsoft-defender-for-cloud-and-secure-score": {
+  "title": "Microsoft Defender for Cloud and Secure Score",
+  "topic": "governance-reliability-architecture"
+ },
+ "microsoft-entra-id-fundamentals": {
+  "title": "Microsoft Entra ID Fundamentals",
+  "topic": "identity-and-security"
+ },
+ "microsoft-sentinel-cloud-native-siem": {
+  "title": "Microsoft Sentinel: Cloud-Native SIEM and SOAR",
+  "topic": "governance-reliability-architecture"
+ },
+ "network-security-groups-and-security-rules": {
+  "title": "Network Security Groups (NSGs) and Security Rules",
+  "topic": "networking-and-connectivity"
+ },
+ "nsg-troubleshooting-and-effective-security-rules": {
+  "title": "NSG Rule Precedence and Troubleshooting",
+  "topic": "networking-and-connectivity"
+ },
+ "oidc-workload-identity-federation": {
+  "title": "Passwordless CI/CD with OIDC Workload Identity",
+  "topic": "iac-and-devops"
+ },
+ "private-endpoints-and-private-link": {
+  "title": "Private Endpoints and Azure Private Link",
+  "topic": "networking-and-connectivity"
+ },
+ "querying-logs-with-kusto-query-language-kql": {
+  "title": "Querying Logs with Kusto Query Language (KQL)",
+  "topic": "monitoring-and-observability"
+ },
+ "recovery-objectives-rto-and-rpo": {
+  "title": "Recovery Objectives: Understanding RTO and RPO",
+  "topic": "governance-reliability-architecture"
+ },
+ "region-pairs-and-sovereignty": {
+  "title": "Region Pairs, Non-Paired Regions, and Data Sovereignty",
+  "topic": "azure-architecture-and-governance"
+ },
+ "request-units-and-capacity-planning": {
+  "title": "Request Units (RU/s) and Throughput Capacity",
+  "topic": "relational-and-nosql-databases"
+ },
+ "resource-groups-lifecycle": {
+  "title": "Resource Group Lifecycle and Scope",
+  "topic": "azure-architecture-and-governance"
+ },
+ "resource-locks-preventing-accidental-deletion": {
+  "title": "Resource Locks: Preventing Accidental Deletion",
+  "topic": "governance-reliability-architecture"
+ },
+ "resource-tagging-strategies": {
+  "title": "Resource Tagging for Cost and Governance",
+  "topic": "azure-architecture-and-governance"
+ },
+ "selecting-azure-regions": {
+  "title": "Criteria for Selecting Azure Regions",
+  "topic": "azure-architecture-and-governance"
+ },
+ "shared-access-signatures-sas": {
+  "title": "Shared Access Signatures (SAS)",
+  "topic": "storage-and-blob"
+ },
+ "shared-responsibility-model": {
+  "title": "The Shared Responsibility Model",
+  "topic": "cloud-fundamentals"
+ },
+ "spot-vms-and-burstable-instances": {
+  "title": "Azure Spot VMs and Burstable B-Series Instances",
+  "topic": "virtual-machines-and-compute"
+ },
+ "static-website-hosting-in-blob-storage": {
+  "title": "Static Website Hosting in Blob Storage",
+  "topic": "storage-and-blob"
+ },
+ "storage-replication-lrs-zrs-grs": {
+  "title": "Data Redundancy: LRS, ZRS, GRS, and GZRS",
+  "topic": "storage-and-blob"
+ },
+ "storage-security-and-entra-id-rbac": {
+  "title": "Storage Security: Entra ID RBAC vs Shared Keys",
+  "topic": "storage-and-blob"
+ },
+ "vertical-vs-horizontal-autoscale-rules": {
+  "title": "Scaling Strategies: Vertical vs Horizontal Autoscale",
+  "topic": "governance-reliability-architecture"
+ },
+ "virtual-machine-scale-sets": {
+  "title": "Virtual Machine Scale Sets (VMSS)",
+  "topic": "virtual-machines-and-compute"
+ },
+ "virtual-networks-and-subnet-design": {
+  "title": "Virtual Networks (VNets) and Subnet Design",
+  "topic": "networking-and-connectivity"
+ },
+ "vm-lifecycle-and-cost-deallocation": {
+  "title": "VM Power States: Stopped vs Deallocated",
+  "topic": "virtual-machines-and-compute"
+ },
+ "vm-managed-disks-and-storage-types": {
+  "title": "Azure Managed Disks: Ultra, Premium, and Standard",
+  "topic": "virtual-machines-and-compute"
+ },
+ "vm-sizing-and-series-selection": {
+  "title": "VM Sizing and Series Selection: D, E, F, and B Families",
+  "topic": "virtual-machines-and-compute"
+ },
+ "vnet-peering-hub-and-spoke-architecture": {
+  "title": "VNet Peering and Hub-and-Spoke Topology",
+  "topic": "networking-and-connectivity"
+ },
+ "well-architected-framework-five-pillars": {
+  "title": "Azure Well-Architected Framework: The 5 Pillars",
+  "topic": "governance-reliability-architecture"
+ },
+ "what-if-operation-and-idempotency": {
+  "title": "What-If Previews and Deployment Idempotency",
+  "topic": "iac-and-devops"
+ },
+ "what-is-azure": {
+  "title": "What is Microsoft Azure",
+  "topic": "cloud-fundamentals"
+ },
+ "writing-bicep-declarative-templates": {
+  "title": "Writing Declarative Bicep Templates",
+  "topic": "iac-and-devops"
+ },
+ "zero-trust-architecture-in-azure": {
+  "title": "Zero Trust Security Architecture in Azure",
+  "topic": "governance-reliability-architecture"
+ }
+}

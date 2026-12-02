@@ -1,0 +1,1514 @@
+{
+ "tracks": [
+  {
+   "id": "foundations",
+   "title": "Foundations",
+   "level": "beginner",
+   "blurb": "From \"what is the cloud\" to the café's menu page live on Azure, with a budget watching the bill."
+  },
+  {
+   "id": "building",
+   "title": "Building on Azure",
+   "level": "intermediate",
+   "blurb": "Run the café's ordering app on Azure: compute, storage, databases, networks, identity and secrets."
+  },
+  {
+   "id": "production",
+   "title": "Azure in production",
+   "level": "advanced",
+   "blurb": "Deep dives, picked as you need them: containers, monitoring, infrastructure as code, CI/CD, security, governance and reliability."
+  }
+ ],
+ "chapters": [
+  {
+   "n": 1,
+   "id": "cloud-computing",
+   "track": "foundations",
+   "title": "Cloud computing",
+   "blurb": "What the cloud is, the ways to use it, and why a small business would.",
+   "lessons": [
+    {
+     "slug": "cloud-computing",
+     "title": "Cloud computing",
+     "kind": "concept",
+     "aliases": [
+      "cloud-computing-principles",
+      "capex-vs-opex-economics"
+     ],
+     "from": [
+      1
+     ],
+     "content": "The café's back-office server and what goes wrong (it dies at lunch, the holiday rush, buying hardware up front); renting computing over the internet; the five NIST characteristics in plain words; CapEx vs. OpEx and paying for what you use; scalability vs. elasticity; why the cloud isn't automatically cheaper."
+    },
+    {
+     "slug": "cloud-service-models",
+     "title": "Cloud service models",
+     "kind": "concept",
+     "aliases": [
+      "cloud-service-models-iaas-paas-saas",
+      "shared-responsibility-model"
+     ],
+     "from": [
+      1
+     ],
+     "content": "IaaS, PaaS and SaaS through one question: who looks after what? The shared responsibility table (what moves to Microsoft, what is always yours: data, accounts, devices); serverless as PaaS taken further; where the café's ordering app could run."
+    },
+    {
+     "slug": "cloud-deployment-models",
+     "title": "Cloud deployment models",
+     "kind": "concept",
+     "aliases": [],
+     "from": [
+      1
+     ],
+     "content": "Public, private, hybrid and multicloud; when each makes sense; Azure Arc in one paragraph; which one the café is choosing."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "id": "azure",
+   "track": "foundations",
+   "title": "Azure",
+   "blurb": "Microsoft's cloud, your account and subscription, and the tools you use it with.",
+   "lessons": [
+    {
+     "slug": "microsoft-azure",
+     "title": "Microsoft Azure",
+     "kind": "concept",
+     "aliases": [
+      "what-is-azure"
+     ],
+     "from": [
+      2
+     ],
+     "content": "What Azure is (Microsoft's public cloud: datacenters, a global network, hundreds of services); the main service groups; how Azure relates to Microsoft 365 and Entra ID (formerly Azure AD)."
+    },
+    {
+     "slug": "accounts-tenants-and-subscriptions",
+     "title": "Accounts, tenants and subscriptions",
+     "kind": "concept",
+     "aliases": [
+      "azure-subscriptions-and-accounts"
+     ],
+     "from": [
+      2
+     ],
+     "content": "Your sign-in, the Microsoft Entra tenant, the subscription (billing and access boundary), several subscriptions for dev and prod; the free account (credit, free services, spending limit, what happens when it ends)."
+    },
+    {
+     "slug": "azure-portal-and-cloud-shell",
+     "title": "The Azure portal and Cloud Shell",
+     "kind": "task",
+     "aliases": [
+      "azure-management-tools-portal-cli-powershell"
+     ],
+     "from": [
+      2
+     ],
+     "content": "Signing in (multifactor sign-in is required for Azure); a tour of the portal (search, resource groups, Cost Management); Cloud Shell with Bash; Azure PowerShell and the mobile app in brief; when to click and when to script."
+    },
+    {
+     "slug": "azure-cli",
+     "title": "The Azure CLI",
+     "kind": "task",
+     "aliases": [
+      "azure-cli-authentication-and-commands"
+     ],
+     "from": [
+      2
+     ],
+     "content": "Install or use Cloud Shell; `az login` and choosing a subscription; the shape of a command (group, command, parameters); `--output table`, `--query`, `--help`, `az find`; line breaks in Bash vs. PowerShell."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "id": "global-infrastructure",
+   "track": "foundations",
+   "title": "Global infrastructure",
+   "blurb": "Where Azure runs: regions, availability zones and region pairs.",
+   "lessons": [
+    {
+     "slug": "regions",
+     "title": "Regions",
+     "kind": "concept",
+     "aliases": [
+      "azure-regions-and-geographies",
+      "region-pairs-and-sovereignty",
+      "selecting-azure-regions"
+     ],
+     "from": [
+      3
+     ],
+     "content": "Datacenter, region, geography; not every service is in every region; region pairs and regions without a pair; sovereign clouds (Azure Government, Azure operated by 21Vianet) and data residency; choosing a region for the café (distance to customers, data rules, services, price)."
+    },
+    {
+     "slug": "availability-zones",
+     "title": "Availability zones",
+     "kind": "concept",
+     "aliases": [
+      "availability-zones-and-datacenter-resilience"
+     ],
+     "from": [
+      3
+     ],
+     "content": "Separate datacenters inside a region; zonal vs. zone-redundant resources; not every region has zones; what happens when one zone fails (stepped diagram)."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "id": "resources",
+   "track": "foundations",
+   "title": "Resources",
+   "blurb": "How everything in Azure is organised, named and managed.",
+   "lessons": [
+    {
+     "slug": "resource-hierarchy",
+     "title": "The resource hierarchy",
+     "kind": "concept",
+     "aliases": [
+      "azure-resource-hierarchy"
+     ],
+     "from": [
+      4
+     ],
+     "content": "Management groups → subscriptions → resource groups → resources; settings such as access and policies flow down; the café's layout (one subscription per environment)."
+    },
+    {
+     "slug": "resource-groups",
+     "title": "Resource groups",
+     "kind": "task",
+     "aliases": [
+      "resource-groups-lifecycle"
+     ],
+     "from": [
+      4
+     ],
+     "content": "Create `rg-cafe-dev`; group by lifecycle; a resource lives in exactly one group; deleting a group deletes everything in it; the group's own location."
+    },
+    {
+     "slug": "azure-resource-manager",
+     "title": "Azure Resource Manager",
+     "kind": "concept",
+     "aliases": [
+      "azure-resource-manager-control-plane"
+     ],
+     "from": [
+      4
+     ],
+     "content": "One front door for the portal, the CLI, Bicep and the SDKs (stepped diagram: request → sign-in check → access check → resource provider); resource providers and resource IDs; control plane vs. data plane."
+    },
+    {
+     "slug": "names-and-tags",
+     "title": "Names and tags",
+     "kind": "task",
+     "aliases": [
+      "resource-tagging-strategies"
+     ],
+     "from": [
+      4
+     ],
+     "content": "Naming rules (storage accounts: lowercase, globally unique) and the Cloud Adoption Framework abbreviations (`rg-`, `st`, `app-`, `kv-`); tags for environment, owner and cost centre; tags are not inherited by default."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "id": "costs",
+   "track": "foundations",
+   "title": "Costs",
+   "blurb": "Estimating and watching the bill, then a first small project.",
+   "lessons": [
+    {
+     "slug": "azure-pricing",
+     "title": "Azure pricing",
+     "kind": "concept",
+     "aliases": [
+      "cloud-cost-estimation-and-pricing-calculator"
+     ],
+     "from": [
+      21
+     ],
+     "content": "What decides the bill (resource type and size, time running, region, data leaving Azure, tier); free services; estimating the café's costs with the Pricing calculator; the TCO calculator in brief."
+    },
+    {
+     "slug": "budgets-and-cost-alerts",
+     "title": "Budgets and cost alerts",
+     "kind": "task",
+     "aliases": [
+      "azure-cost-management-and-budget-alerts"
+     ],
+     "from": [
+      21
+     ],
+     "content": "Cost Management: cost analysis by resource group and tag; a budget with alert e-mails for the café's subscription; a budget warns, it doesn't stop spending; the free account's spending limit."
+    },
+    {
+     "slug": "project-menu-page",
+     "title": "Project: the café's menu page on Azure",
+     "kind": "build",
+     "aliases": [
+      "static-website-hosting-in-blob-storage"
+     ],
+     "from": [
+      12
+     ],
+     "content": "A tagged resource group, a storage account, the static website feature, upload `index.html`, open the page, look at its cost, delete the group."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "id": "virtual-machines",
+   "track": "building",
+   "title": "Virtual machines",
+   "blurb": "Choosing where code runs, and running it on your own virtual machine.",
+   "lessons": [
+    {
+     "slug": "compute-options",
+     "title": "Compute options",
+     "kind": "concept",
+     "aliases": [
+      "azure-compute-decision-matrix"
+     ],
+     "from": [
+      5
+     ],
+     "content": "Where the café's API could run: virtual machines, App Service, Azure Functions, Container Apps, Container Instances, AKS (Azure Virtual Desktop in one line); a decision flow; the path this track takes."
+    },
+    {
+     "slug": "virtual-machines",
+     "title": "Virtual machines",
+     "kind": "task",
+     "aliases": [
+      "deploying-vms-with-azure-cli",
+      "connecting-via-ssh-and-bastion"
+     ],
+     "from": [
+      9
+     ],
+     "content": "`az vm create` for the café API: image, size, SSH keys, what else it creates (disk, network card, network, security group, public address); connect with SSH; install with cloud-init (`--custom-data`); outbound access in new networks; Azure Bastion in brief."
+    },
+    {
+     "slug": "vm-sizes-and-disks",
+     "title": "VM sizes and disks",
+     "kind": "concept",
+     "aliases": [
+      "vm-sizing-and-series-selection",
+      "vm-managed-disks-and-storage-types"
+     ],
+     "from": [
+      9
+     ],
+     "content": "How to read a size name (family, vCPUs, version); the B, D, E and F families; resizing; managed disk types and OS vs. data disks."
+    },
+    {
+     "slug": "vm-costs",
+     "title": "VM costs",
+     "kind": "concept",
+     "aliases": [
+      "vm-lifecycle-and-cost-deallocation",
+      "spot-vms-and-burstable-instances"
+     ],
+     "from": [
+      5,
+      9
+     ],
+     "content": "Stopped vs. deallocated (what you still pay for); auto-shutdown; Spot VMs and eviction; burstable B-series credits; reservations later (21.3)."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "id": "app-service",
+   "track": "building",
+   "title": "App Service",
+   "blurb": "Hosting the café's API as a managed web app.",
+   "lessons": [
+    {
+     "slug": "app-service",
+     "title": "App Service",
+     "kind": "concept",
+     "aliases": [
+      "app-service-architecture-and-plans"
+     ],
+     "from": [
+      10
+     ],
+     "content": "A managed home for web apps and APIs; the App Service plan is what you pay for; tiers (Free to Premium, Isolated), Linux vs. Windows, supported Node.js versions."
+    },
+    {
+     "slug": "web-apps",
+     "title": "Web apps",
+     "kind": "task",
+     "aliases": [
+      "deploying-apps-to-app-service"
+     ],
+     "from": [
+      10
+     ],
+     "content": "Deploy the café API (Node.js): create the plan and the web app, zip deploy (or `az webapp up`); app settings become environment variables; the `PORT` the platform gives you; streaming logs."
+    },
+    {
+     "slug": "deployment-slots",
+     "title": "Deployment slots",
+     "kind": "task",
+     "aliases": [
+      "deployment-slots-and-zero-downtime"
+     ],
+     "from": [
+      10
+     ],
+     "content": "A staging slot, test it, swap into production, swap back; settings that stay with a slot; which tiers have slots."
+    },
+    {
+     "slug": "web-app-that-wont-start",
+     "title": "A web app that won't start",
+     "kind": "troubleshoot",
+     "aliases": [],
+     "from": [],
+     "content": "The café API shows \"Application Error\": reading the log stream and the deployment log; the app listening on the wrong port, a missing app setting, the wrong Node.js version or start command."
+    },
+    {
+     "slug": "custom-domains-and-certificates",
+     "title": "Custom domains and certificates",
+     "kind": "task",
+     "aliases": [
+      "custom-domains-and-managed-tls"
+     ],
+     "from": [
+      10
+     ],
+     "content": "`orders.cornercafe.example`: DNS records (CNAME, TXT verification), Azure DNS in brief, a free managed certificate and its limits, HTTPS only."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "id": "azure-functions",
+   "track": "building",
+   "title": "Azure Functions",
+   "blurb": "Small pieces of code that run when something happens.",
+   "lessons": [
+    {
+     "slug": "azure-functions",
+     "title": "Azure Functions",
+     "kind": "concept",
+     "aliases": [
+      "azure-functions-event-driven-serverless",
+      "functions-triggers-and-bindings"
+     ],
+     "from": [
+      11
+     ],
+     "content": "Code that runs when something happens; triggers and input/output bindings; the café's uses (a new order on a queue → kitchen notice; the nightly sales report on a timer)."
+    },
+    {
+     "slug": "function-apps",
+     "title": "Function apps",
+     "kind": "task",
+     "aliases": [
+      "creating-functions-with-azure-cli"
+     ],
+     "from": [
+      11
+     ],
+     "content": "Azure Functions Core Tools and the Node.js v4 programming model; an HTTP function and a timer function run locally with the Azurite storage emulator; publish to a Flex Consumption function app."
+    },
+    {
+     "slug": "functions-hosting-plans",
+     "title": "Functions hosting plans",
+     "kind": "concept",
+     "aliases": [
+      "functions-hosting-plans-and-cold-starts"
+     ],
+     "from": [
+      11
+     ],
+     "content": "Flex Consumption, Premium, Dedicated and Container Apps hosting; the legacy Consumption plan and the Linux Consumption retirement (30 September 2028); cold starts and always-ready instances."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "id": "storage",
+   "track": "building",
+   "title": "Storage",
+   "blurb": "Storage accounts, blobs, redundancy and who may read what.",
+   "lessons": [
+    {
+     "slug": "storage-accounts",
+     "title": "Storage accounts",
+     "kind": "concept",
+     "aliases": [
+      "azure-storage-account-types",
+      "azure-files-shares-and-protocols"
+     ],
+     "from": [
+      6
+     ],
+     "content": "One account, several services (Blob, Files, Queue, Table); account types and endpoints; Azure Files shares (SMB, NFS) in one section; tools for moving data (AzCopy, Storage Explorer, File Sync, Data Box, Azure Migrate) in brief."
+    },
+    {
+     "slug": "storage-redundancy",
+     "title": "Storage redundancy",
+     "kind": "concept",
+     "aliases": [
+      "storage-replication-lrs-zrs-grs"
+     ],
+     "from": [
+      6
+     ],
+     "content": "LRS, ZRS, GRS, GZRS and read access to the secondary; what each survives (a disk, a zone, a region); what the café picks and why."
+    },
+    {
+     "slug": "blob-storage",
+     "title": "Blob storage",
+     "kind": "task",
+     "aliases": [
+      "managing-blobs-with-azure-cli"
+     ],
+     "from": [
+      12
+     ],
+     "content": "Containers and blobs; upload, list and download the café's menu photos with `az storage blob` and `--auth-mode login`; blob types in brief."
+    },
+    {
+     "slug": "access-tiers-and-lifecycle",
+     "title": "Access tiers and lifecycle",
+     "kind": "task",
+     "aliases": [
+      "blob-storage-containers-and-tiers",
+      "blob-lifecycle-management-rules"
+     ],
+     "from": [
+      12
+     ],
+     "content": "Hot, cool, cold and archive (storage price vs. read price, minimum days, rehydration); a lifecycle rule that moves old receipts to cool, then archive, then deletes them."
+    },
+    {
+     "slug": "storage-access",
+     "title": "Storage access",
+     "kind": "task",
+     "aliases": [
+      "shared-access-signatures-sas",
+      "storage-security-and-entra-id-rbac"
+     ],
+     "from": [
+      12
+     ],
+     "content": "Microsoft Entra sign-in and roles vs. account keys vs. shared access signatures; a user delegation SAS for one photo, valid for one hour; turning off account keys."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "id": "relational-databases",
+   "track": "building",
+   "title": "Relational databases",
+   "blurb": "Managed PostgreSQL and Azure SQL, and getting data back.",
+   "lessons": [
+    {
+     "slug": "databases-on-azure",
+     "title": "Databases on Azure",
+     "kind": "concept",
+     "aliases": [
+      "azure-sql-service-tiers-and-deployment-options"
+     ],
+     "from": [
+      13
+     ],
+     "content": "Managed vs. running your own; relational vs. NoSQL; the Azure SQL family (SQL Database, Managed Instance, SQL Server on a VM), Azure Database for PostgreSQL and MySQL, Cosmos DB; what the café picks."
+    },
+    {
+     "slug": "azure-database-for-postgresql",
+     "title": "Azure Database for PostgreSQL",
+     "kind": "task",
+     "aliases": [
+      "azure-sql-firewall-and-connectivity"
+     ],
+     "from": [
+      13
+     ],
+     "content": "A flexible server for the café's orders: compute tiers, `az postgres flexible-server create`, firewall rules vs. private access, connecting with `psql`, the API's connection settings."
+    },
+    {
+     "slug": "azure-sql-database",
+     "title": "Azure SQL Database",
+     "kind": "concept",
+     "aliases": [
+      "azure-sql-dtu-vs-vcore-purchasing-models",
+      "azure-sql-serverless-and-auto-pause"
+     ],
+     "from": [
+      13
+     ],
+     "content": "DTU vs. vCore, service tiers, the serverless tier that pauses when idle; when the café would choose it instead."
+    },
+    {
+     "slug": "database-backups",
+     "title": "Database backups",
+     "kind": "concept",
+     "aliases": [
+      "azure-sql-automated-backups-and-recovery"
+     ],
+     "from": [
+      13
+     ],
+     "content": "Automatic backups and how long they are kept; point-in-time restore to a new server; geo-restore; the same ideas for PostgreSQL and Azure SQL."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "id": "virtual-networks",
+   "track": "building",
+   "title": "Virtual networks",
+   "blurb": "Private networks, security rules and keeping services off the internet.",
+   "lessons": [
+    {
+     "slug": "virtual-networks",
+     "title": "Virtual networks",
+     "kind": "task",
+     "aliases": [
+      "virtual-networks-and-subnet-design",
+      "creating-vnets-and-subnets-with-azure-cli"
+     ],
+     "from": [
+      7,
+      15
+     ],
+     "content": "Address ranges in plain words (CIDR), subnets and the five addresses Azure keeps; the café's network (web, app, data subnets); create it with the CLI; outbound internet from private subnets (NAT gateway)."
+    },
+    {
+     "slug": "network-security-groups",
+     "title": "Network security groups",
+     "kind": "task",
+     "aliases": [
+      "network-security-groups-and-security-rules"
+     ],
+     "from": [
+      7
+     ],
+     "content": "Rules (priority, source, port, allow/deny), the default rules, service tags; only the web tier open to the internet; application security groups in brief."
+    },
+    {
+     "slug": "traffic-that-doesnt-arrive",
+     "title": "Traffic that doesn't arrive",
+     "kind": "troubleshoot",
+     "aliases": [
+      "nsg-troubleshooting-and-effective-security-rules"
+     ],
+     "from": [
+      15
+     ],
+     "content": "The API can't reach the database: rule priority, subnet vs. network-card groups, effective security rules, IP flow verify in Network Watcher."
+    },
+    {
+     "slug": "private-endpoints",
+     "title": "Private endpoints",
+     "kind": "task",
+     "aliases": [
+      "private-endpoints-and-private-link"
+     ],
+     "from": [
+      15
+     ],
+     "content": "Take the database and storage off the internet: a private endpoint, Private Link, the private DNS zone; service endpoints compared."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "id": "connectivity",
+   "track": "building",
+   "title": "Connectivity",
+   "blurb": "Spreading traffic and connecting networks to each other and to the shops.",
+   "lessons": [
+    {
+     "slug": "load-balancing",
+     "title": "Load balancing",
+     "kind": "concept",
+     "aliases": [
+      "azure-load-balancer-vs-application-gateway",
+      "azure-front-door-and-traffic-manager"
+     ],
+     "from": [
+      7
+     ],
+     "content": "Azure Load Balancer, Application Gateway (with a web application firewall), Front Door and Traffic Manager: regional vs. global, network vs. HTTP; one table to choose."
+    },
+    {
+     "slug": "connecting-networks",
+     "title": "Connecting networks",
+     "kind": "concept",
+     "aliases": [
+      "vnet-peering-hub-and-spoke-architecture",
+      "hybrid-connectivity-vpn-and-expressroute"
+     ],
+     "from": [
+      7,
+      15
+     ],
+     "content": "Virtual network peering and hub-and-spoke; VPN Gateway (site-to-site, point-to-site) and ExpressRoute for the café's shops and office; Azure DNS in brief."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "id": "identity-and-access",
+   "track": "building",
+   "title": "Identity and access",
+   "blurb": "Who someone is, what they may do, and identities for apps.",
+   "lessons": [
+    {
+     "slug": "microsoft-entra-id",
+     "title": "Microsoft Entra ID",
+     "kind": "concept",
+     "aliases": [
+      "microsoft-entra-id-fundamentals"
+     ],
+     "from": [
+      8
+     ],
+     "content": "Users, groups and applications in a tenant; single sign-on; guests from other organisations (B2B); Microsoft Entra Domain Services in one line."
+    },
+    {
+     "slug": "sign-in-security",
+     "title": "Sign-in security",
+     "kind": "concept",
+     "aliases": [
+      "authentication-vs-authorization-in-cloud",
+      "mfa-and-conditional-access-policies"
+     ],
+     "from": [
+      8
+     ],
+     "content": "Authentication vs. authorization; multifactor authentication and passwordless sign-in; Conditional Access (and the licence it needs); Azure's mandatory MFA."
+    },
+    {
+     "slug": "azure-rbac",
+     "title": "Azure RBAC",
+     "kind": "task",
+     "aliases": [
+      "azure-role-based-access-control-rbac"
+     ],
+     "from": [
+      8
+     ],
+     "content": "Role definitions, assignments and scope; Reader for the café's manager, Contributor for developers; `az role assignment create`; least privilege; RBAC vs. Entra roles."
+    },
+    {
+     "slug": "managed-identities",
+     "title": "Managed identities",
+     "kind": "task",
+     "aliases": [
+      "managed-identities-for-azure-resources"
+     ],
+     "from": [
+      16
+     ],
+     "content": "The API reads menu photos without a key: a system-assigned identity, a role on the storage account; user-assigned identities; how the code gets a token (`DefaultAzureCredential`)."
+    },
+    {
+     "slug": "access-denied",
+     "title": "Access denied",
+     "kind": "troubleshoot",
+     "aliases": [],
+     "from": [],
+     "content": "`AuthorizationFailed` and 403 errors: no role, the wrong scope, a management role used for data (an Owner who can't read blobs), a new assignment that hasn't taken effect yet."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "id": "secrets-and-configuration",
+   "track": "building",
+   "title": "Secrets and configuration",
+   "blurb": "Passwords and settings kept out of code, then the whole app together.",
+   "lessons": [
+    {
+     "slug": "azure-key-vault",
+     "title": "Azure Key Vault",
+     "kind": "task",
+     "aliases": [
+      "azure-key-vault-secrets-keys-certificates",
+      "app-service-key-vault-references",
+      "azure-app-configuration-centralized-settings"
+     ],
+     "from": [
+      16
+     ],
+     "content": "Secrets, keys and certificates; the RBAC permission model; soft delete and purge protection; the database password as a Key Vault reference in the web app's settings; App Configuration for settings that aren't secret."
+    },
+    {
+     "slug": "a-leaked-secret",
+     "title": "A leaked secret",
+     "kind": "troubleshoot",
+     "aliases": [
+      "avoiding-hardcoded-credentials"
+     ],
+     "from": [
+      16
+     ],
+     "content": "A connection string pushed to GitHub: what to do first (rotate), removing it, moving to Key Vault or a managed identity, secret scanning."
+    },
+    {
+     "slug": "project-ordering-app",
+     "title": "Project: the café's ordering app on Azure",
+     "kind": "build",
+     "aliases": [],
+     "from": [],
+     "content": "Web app for the API with a managed identity, PostgreSQL flexible server, the password in Key Vault, menu photos in Blob storage, the nightly report as a function, tags and a budget; delete it all at the end."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "id": "containers",
+   "track": "production",
+   "title": "Containers",
+   "blurb": "Running the café's container image on Azure.",
+   "lessons": [
+    {
+     "slug": "containers-on-azure",
+     "title": "Containers on Azure",
+     "kind": "concept",
+     "aliases": [
+      "azure-container-options-decision-guide"
+     ],
+     "from": [
+      18
+     ],
+     "content": "Container Instances, Container Apps, AKS and App Service for containers compared; which one fits the café's image from the Docker course."
+    },
+    {
+     "slug": "azure-container-registry",
+     "title": "Azure Container Registry",
+     "kind": "task",
+     "aliases": [
+      "azure-container-registry-acr-basics",
+      "container-security-and-acr-vulnerability-scanning"
+     ],
+     "from": [
+      18
+     ],
+     "content": "A private registry for the café image: push, or build in Azure with `az acr build`; tiers; pulling with a managed identity (AcrPull); image scanning with Defender for Containers."
+    },
+    {
+     "slug": "azure-container-instances",
+     "title": "Azure Container Instances",
+     "kind": "task",
+     "aliases": [
+      "deploying-single-containers-with-aci"
+     ],
+     "from": [
+      18
+     ],
+     "content": "Run the café API image in one command; restart policy, environment variables, a DNS name; when ACI is enough and when it isn't."
+    },
+    {
+     "slug": "azure-container-apps",
+     "title": "Azure Container Apps",
+     "kind": "task",
+     "aliases": [
+      "azure-container-apps-serverless-containers",
+      "container-apps-dapr-and-keda-integration"
+     ],
+     "from": [
+      18
+     ],
+     "content": "Environment, app, ingress, revisions; scale rules (KEDA) and scale to zero; Dapr in brief; the café API from ACR."
+    },
+    {
+     "slug": "azure-kubernetes-service",
+     "title": "Azure Kubernetes Service",
+     "kind": "concept",
+     "aliases": [
+      "azure-kubernetes-service-aks-architecture",
+      "aks-cluster-networking-and-ingress"
+     ],
+     "from": [
+      18
+     ],
+     "content": "What AKS runs for you (control plane) and what is yours (node pools, upgrades); networking (Azure CNI Overlay; kubenet retires 31 March 2028); links to the Kubernetes course."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "id": "azure-cosmos-db",
+   "track": "production",
+   "title": "Azure Cosmos DB",
+   "blurb": "A globally distributed NoSQL database, and how to design for it.",
+   "lessons": [
+    {
+     "slug": "azure-cosmos-db",
+     "title": "Azure Cosmos DB",
+     "kind": "concept",
+     "aliases": [
+      "cosmos-db-architecture-and-multi-model-apis",
+      "request-units-and-capacity-planning"
+     ],
+     "from": [
+      14
+     ],
+     "content": "Accounts, databases, containers and items; the APIs (NoSQL, MongoDB, Cassandra, Gremlin, Table); request units; provisioned, autoscale and serverless throughput; the café's loyalty card history."
+    },
+    {
+     "slug": "partition-keys",
+     "title": "Partition keys",
+     "kind": "concept",
+     "aliases": [
+      "cosmos-db-partition-key-selection"
+     ],
+     "from": [
+      14
+     ],
+     "content": "Logical and physical partitions; a hot partition; choosing a key for the loyalty data (`/customerId` vs. `/shopId` vs. the date)."
+    },
+    {
+     "slug": "consistency-and-global-distribution",
+     "title": "Consistency and global distribution",
+     "kind": "concept",
+     "aliases": [
+      "cosmos-db-five-consistency-levels",
+      "cosmos-db-global-distribution-and-multi-write"
+     ],
+     "from": [
+      14
+     ],
+     "content": "Adding regions; the five consistency levels from strong to eventual, with Session as the default; multi-region writes and conflicts."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "id": "monitoring",
+   "track": "production",
+   "title": "Monitoring",
+   "blurb": "Metrics, logs, queries, traces and alerts for the café.",
+   "lessons": [
+    {
+     "slug": "azure-monitor",
+     "title": "Azure Monitor",
+     "kind": "concept",
+     "aliases": [
+      "azure-monitor-architecture-metrics-and-logs"
+     ],
+     "from": [
+      17
+     ],
+     "content": "Metrics vs. logs; the activity log; Service Health and Azure Advisor; where each signal goes."
+    },
+    {
+     "slug": "log-analytics",
+     "title": "Log Analytics",
+     "kind": "task",
+     "aliases": [
+      "log-analytics-workspaces-and-data-ingestion",
+      "diagnostic-settings-configuration"
+     ],
+     "from": [
+      17
+     ],
+     "content": "A workspace for the café; diagnostic settings that send resource logs there; tables, retention and cost."
+    },
+    {
+     "slug": "kql",
+     "title": "KQL",
+     "kind": "task",
+     "aliases": [
+      "querying-logs-with-kusto-query-language-kql",
+      "dashboards-and-workbooks-visualization"
+     ],
+     "from": [
+      17
+     ],
+     "content": "Kusto Query Language on the café's logs: `where`, `project`, `summarize`, `bin`, `render`; from a query to a workbook or dashboard."
+    },
+    {
+     "slug": "application-insights",
+     "title": "Application Insights",
+     "kind": "task",
+     "aliases": [
+      "application-insights-apm-and-distributed-tracing"
+     ],
+     "from": [
+      17
+     ],
+     "content": "The café API with the Azure Monitor OpenTelemetry Distro for Node.js; the connection string; requests, dependencies, exceptions; the application map and a trace across the API and the database."
+    },
+    {
+     "slug": "alerts",
+     "title": "Alerts",
+     "kind": "task",
+     "aliases": [
+      "azure-monitor-alerts-and-action-groups",
+      "alert-fatigue-and-threshold-tuning"
+     ],
+     "from": [
+      17
+     ],
+     "content": "Metric and log alerts, action groups; thresholds that matter (failed orders, not CPU spikes); avoiding alert fatigue."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "id": "infrastructure-as-code",
+   "track": "production",
+   "title": "Infrastructure as code",
+   "blurb": "Describing the café's resources in Bicep files.",
+   "lessons": [
+    {
+     "slug": "infrastructure-as-code",
+     "title": "Infrastructure as code",
+     "kind": "concept",
+     "aliases": [
+      "infrastructure-as-code-arm-vs-bicep"
+     ],
+     "from": [
+      19
+     ],
+     "content": "Declarative files instead of clicks; ARM templates and Bicep (Bicep compiles to ARM JSON); idempotent deployments; Terraform in brief."
+    },
+    {
+     "slug": "bicep-files",
+     "title": "Bicep files",
+     "kind": "task",
+     "aliases": [
+      "writing-bicep-declarative-templates",
+      "bicep-parameters-variables-and-outputs"
+     ],
+     "from": [
+      19
+     ],
+     "content": "Resources, parameters, variables, outputs and decorators: the café's storage account and App Service plan in Bicep; `bicep build` and the linter."
+    },
+    {
+     "slug": "bicep-deployments",
+     "title": "Bicep deployments",
+     "kind": "task",
+     "aliases": [
+      "deploying-bicep-with-azure-cli",
+      "what-if-operation-and-idempotency"
+     ],
+     "from": [
+      19
+     ],
+     "content": "`az deployment group create` with a `.bicepparam` file; what-if before every change; running it twice changes nothing; incremental vs. complete mode."
+    },
+    {
+     "slug": "bicep-modules",
+     "title": "Bicep modules",
+     "kind": "task",
+     "aliases": [
+      "bicep-modules-and-reusable-infrastructure"
+     ],
+     "from": [
+      19
+     ],
+     "content": "Split the café's template into modules; module registries; Azure Verified Modules."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "id": "ci-cd",
+   "track": "production",
+   "title": "CI/CD",
+   "blurb": "Deploying from GitHub to Azure without stored secrets.",
+   "lessons": [
+    {
+     "slug": "delivery-pipelines-on-azure",
+     "title": "Delivery pipelines on Azure",
+     "kind": "concept",
+     "aliases": [
+      "cicd-fundamentals-github-actions-and-azure-pipelines"
+     ],
+     "from": [
+      20
+     ],
+     "content": "Build, test, deploy; GitHub Actions and Azure Pipelines; infrastructure and app in one pipeline; links to the CI/CD Pipelines course."
+    },
+    {
+     "slug": "workload-identity-federation",
+     "title": "Workload identity federation",
+     "kind": "task",
+     "aliases": [
+      "oidc-workload-identity-federation"
+     ],
+     "from": [
+      20
+     ],
+     "content": "GitHub signs in to Azure without a stored secret: an app registration or user-assigned identity with a federated credential, `permissions: id-token: write`, `azure/login`."
+    },
+    {
+     "slug": "deployment-workflows",
+     "title": "Deployment workflows",
+     "kind": "task",
+     "aliases": [
+      "github-actions-azure-deployment-workflow",
+      "deployment-environments-and-manual-approvals"
+     ],
+     "from": [
+      20
+     ],
+     "content": "A workflow that deploys the Bicep files and then the café API; GitHub environments with required reviewers for production."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "id": "security",
+   "track": "production",
+   "title": "Security",
+   "blurb": "Zero Trust, encryption and security monitoring.",
+   "lessons": [
+    {
+     "slug": "zero-trust",
+     "title": "Zero Trust",
+     "kind": "concept",
+     "aliases": [
+      "zero-trust-architecture-in-azure"
+     ],
+     "from": [
+      22
+     ],
+     "content": "Verify explicitly, least privilege, assume breach; defence in depth layer by layer, mapped to what the café already has."
+    },
+    {
+     "slug": "encryption",
+     "title": "Encryption",
+     "kind": "concept",
+     "aliases": [
+      "azure-data-encryption-at-rest-and-in-transit"
+     ],
+     "from": [
+      22
+     ],
+     "content": "Encryption at rest (on by default, platform-managed vs. customer-managed keys) and in transit (TLS versions); where Key Vault fits."
+    },
+    {
+     "slug": "microsoft-defender-for-cloud",
+     "title": "Microsoft Defender for Cloud",
+     "kind": "task",
+     "aliases": [
+      "microsoft-defender-for-cloud-and-secure-score",
+      "microsoft-sentinel-cloud-native-siem"
+     ],
+     "from": [
+      22
+     ],
+     "content": "Secure score and recommendations for the café's subscription; Defender plans; Microsoft Sentinel for security teams (SIEM) and its move to the Defender portal."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "id": "governance-and-cost",
+   "track": "production",
+   "title": "Governance and cost",
+   "blurb": "Rules, locks and committed-use discounts.",
+   "lessons": [
+    {
+     "slug": "azure-policy",
+     "title": "Azure Policy",
+     "kind": "task",
+     "aliases": [
+      "azure-policy-and-compliance-enforcement"
+     ],
+     "from": [
+      21
+     ],
+     "content": "Definitions, initiatives, assignments and effects (deny, audit, modify); \"allowed locations\" and \"require a tag\" for the café; compliance results; Microsoft Purview in one line."
+    },
+    {
+     "slug": "resource-locks",
+     "title": "Resource locks",
+     "kind": "task",
+     "aliases": [
+      "resource-locks-preventing-accidental-deletion"
+     ],
+     "from": [
+      21
+     ],
+     "content": "CanNotDelete and ReadOnly on the production resource group; who can remove a lock; what ReadOnly breaks."
+    },
+    {
+     "slug": "reservations-and-savings-plans",
+     "title": "Reservations and savings plans",
+     "kind": "concept",
+     "aliases": [
+      "azure-reservations-and-savings-plans"
+     ],
+     "from": [
+      21
+     ],
+     "content": "Committing for one or three years; reservations vs. savings plans; when the café's steady database and web app qualify and when they don't."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "id": "reliability",
+   "track": "production",
+   "title": "Reliability",
+   "blurb": "Availability promises, scaling, and recovering from failure.",
+   "lessons": [
+    {
+     "slug": "slas-and-composite-availability",
+     "title": "SLAs and composite availability",
+     "kind": "concept",
+     "aliases": [
+      "azure-slas-and-composite-availability"
+     ],
+     "from": [
+      23
+     ],
+     "content": "What an SLA promises (and pays back); multiplying SLAs for the café's chain of services; how zones and a second region raise it."
+    },
+    {
+     "slug": "autoscaling",
+     "title": "Autoscaling",
+     "kind": "task",
+     "aliases": [
+      "vertical-vs-horizontal-autoscale-rules",
+      "app-service-scaling-up-and-out"
+     ],
+     "from": [
+      10,
+      23
+     ],
+     "content": "Scale up vs. scale out; an App Service autoscale rule for the lunch rush; cool-down and scale-in rules."
+    },
+    {
+     "slug": "virtual-machine-scale-sets",
+     "title": "Virtual machine scale sets",
+     "kind": "concept",
+     "aliases": [],
+     "from": [
+      5
+     ],
+     "content": "Identical VMs as one group; autoscale, spreading across zones, rolling upgrades; when the café would need them instead of App Service."
+    },
+    {
+     "slug": "backup-and-disaster-recovery",
+     "title": "Backup and disaster recovery",
+     "kind": "concept",
+     "aliases": [
+      "recovery-objectives-rto-and-rpo",
+      "azure-backup-and-azure-site-recovery"
+     ],
+     "from": [
+      23
+     ],
+     "content": "RTO and RPO for the café; Azure Backup (vaults, policies), Azure Site Recovery; a recovery drill."
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "id": "architecture",
+   "track": "production",
+   "title": "Architecture",
+   "blurb": "Reviewing the design, and the final project.",
+   "lessons": [
+    {
+     "slug": "azure-well-architected-framework",
+     "title": "Azure Well-Architected Framework",
+     "kind": "concept",
+     "aliases": [
+      "well-architected-framework-five-pillars"
+     ],
+     "from": [
+      24
+     ],
+     "content": "The five pillars (reliability, security, cost optimization, operational excellence, performance efficiency) as questions to ask about the café; the trade-offs between them; the assessment."
+    },
+    {
+     "slug": "cloud-adoption-framework",
+     "title": "Cloud Adoption Framework",
+     "kind": "concept",
+     "aliases": [
+      "cloud-adoption-framework-guidance"
+     ],
+     "from": [
+      24
+     ],
+     "content": "The adoption journey and its methodologies; landing zones; how management groups, policies and naming fit together for a growing business."
+    },
+    {
+     "slug": "project-cafe-in-production",
+     "title": "Project: the café in production",
+     "kind": "build",
+     "aliases": [
+      "cloud-architecture-capstone-solution-design"
+     ],
+     "from": [
+      24
+     ],
+     "content": "The whole app from Bicep modules: web app with slots and autoscale, PostgreSQL behind a private endpoint, Key Vault, managed identities, Application Insights and alerts, a policy, a budget, backups, and a GitHub workflow with OIDC; a Well-Architected review of the result."
+    }
+   ]
+  }
+ ],
+ "legacy": [
+  {
+   "n": 1,
+   "slug": "what-is-cloud-computing",
+   "title": "What Is Cloud Computing?",
+   "lessons": [
+    "cloud-computing",
+    "cloud-service-models",
+    "cloud-deployment-models"
+   ]
+  },
+  {
+   "n": 2,
+   "slug": "what-is-azure-and-getting-started",
+   "title": "What Is Azure and Getting Started",
+   "lessons": [
+    "microsoft-azure",
+    "accounts-tenants-and-subscriptions",
+    "azure-portal-and-cloud-shell",
+    "azure-cli"
+   ]
+  },
+  {
+   "n": 3,
+   "slug": "azure-global-infrastructure",
+   "title": "Azure Global Infrastructure",
+   "lessons": [
+    "regions",
+    "availability-zones"
+   ]
+  },
+  {
+   "n": 4,
+   "slug": "resource-management-and-arm",
+   "title": "Resource Management and ARM",
+   "lessons": [
+    "resource-hierarchy",
+    "resource-groups",
+    "azure-resource-manager",
+    "names-and-tags"
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "core-compute-overview",
+   "title": "Core Compute Overview",
+   "lessons": [
+    "compute-options",
+    "vm-costs",
+    "virtual-machine-scale-sets"
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "core-storage-overview",
+   "title": "Core Storage Overview",
+   "lessons": [
+    "storage-accounts",
+    "storage-redundancy"
+   ]
+  },
+  {
+   "n": 7,
+   "slug": "core-networking-overview",
+   "title": "Core Networking Overview",
+   "lessons": [
+    "virtual-networks",
+    "network-security-groups",
+    "load-balancing",
+    "connecting-networks"
+   ]
+  },
+  {
+   "n": 8,
+   "slug": "identity-and-access",
+   "title": "Identity and Access",
+   "lessons": [
+    "microsoft-entra-id",
+    "sign-in-security",
+    "azure-rbac"
+   ]
+  },
+  {
+   "n": 9,
+   "slug": "deploy-a-virtual-machine",
+   "title": "Deploy a Virtual Machine",
+   "lessons": [
+    "virtual-machines",
+    "vm-sizes-and-disks",
+    "vm-costs"
+   ]
+  },
+  {
+   "n": 10,
+   "slug": "host-web-apps-with-app-service",
+   "title": "Host Web Apps with App Service",
+   "lessons": [
+    "app-service",
+    "web-apps",
+    "deployment-slots",
+    "custom-domains-and-certificates",
+    "autoscaling"
+   ]
+  },
+  {
+   "n": 11,
+   "slug": "serverless-with-azure-functions",
+   "title": "Serverless with Azure Functions",
+   "lessons": [
+    "azure-functions",
+    "function-apps",
+    "functions-hosting-plans"
+   ]
+  },
+  {
+   "n": 12,
+   "slug": "store-data-with-blob-storage",
+   "title": "Store Data with Blob Storage",
+   "lessons": [
+    "project-menu-page",
+    "blob-storage",
+    "access-tiers-and-lifecycle",
+    "storage-access"
+   ]
+  },
+  {
+   "n": 13,
+   "slug": "relational-data-with-azure-sql",
+   "title": "Relational Data with Azure SQL",
+   "lessons": [
+    "databases-on-azure",
+    "azure-database-for-postgresql",
+    "azure-sql-database",
+    "database-backups"
+   ]
+  },
+  {
+   "n": 14,
+   "slug": "nosql-with-cosmos-db",
+   "title": "NoSQL with Cosmos DB",
+   "lessons": [
+    "azure-cosmos-db",
+    "partition-keys",
+    "consistency-and-global-distribution"
+   ]
+  },
+  {
+   "n": 15,
+   "slug": "networking-hands-on",
+   "title": "Networking Hands-On",
+   "lessons": [
+    "virtual-networks",
+    "traffic-that-doesnt-arrive",
+    "private-endpoints",
+    "connecting-networks"
+   ]
+  },
+  {
+   "n": 16,
+   "slug": "secrets-and-configuration-with-key-vault",
+   "title": "Secrets and Configuration with Key Vault",
+   "lessons": [
+    "managed-identities",
+    "azure-key-vault",
+    "a-leaked-secret"
+   ]
+  },
+  {
+   "n": 17,
+   "slug": "monitoring-and-observability",
+   "title": "Monitoring and Observability",
+   "lessons": [
+    "azure-monitor",
+    "log-analytics",
+    "kql",
+    "application-insights",
+    "alerts"
+   ]
+  },
+  {
+   "n": 18,
+   "slug": "containers-on-azure",
+   "title": "Containers on Azure",
+   "lessons": [
+    "containers-on-azure",
+    "azure-container-registry",
+    "azure-container-instances",
+    "azure-container-apps",
+    "azure-kubernetes-service"
+   ]
+  },
+  {
+   "n": 19,
+   "slug": "infrastructure-as-code-with-bicep",
+   "title": "Infrastructure as Code with Bicep",
+   "lessons": [
+    "infrastructure-as-code",
+    "bicep-files",
+    "bicep-deployments",
+    "bicep-modules"
+   ]
+  },
+  {
+   "n": 20,
+   "slug": "cicd-to-azure",
+   "title": "CI/CD to Azure",
+   "lessons": [
+    "delivery-pipelines-on-azure",
+    "workload-identity-federation",
+    "deployment-workflows"
+   ]
+  },
+  {
+   "n": 21,
+   "slug": "cost-management-and-governance",
+   "title": "Cost Management and Governance",
+   "lessons": [
+    "azure-pricing",
+    "budgets-and-cost-alerts",
+    "azure-policy",
+    "resource-locks",
+    "reservations-and-savings-plans"
+   ]
+  },
+  {
+   "n": 22,
+   "slug": "security-in-azure",
+   "title": "Security in Azure",
+   "lessons": [
+    "zero-trust",
+    "encryption",
+    "microsoft-defender-for-cloud"
+   ]
+  },
+  {
+   "n": 23,
+   "slug": "reliability-and-scaling",
+   "title": "Reliability and Scaling",
+   "lessons": [
+    "slas-and-composite-availability",
+    "autoscaling",
+    "backup-and-disaster-recovery"
+   ]
+  },
+  {
+   "n": 24,
+   "slug": "well-architected-and-capstone",
+   "title": "Well-Architected and Capstone",
+   "lessons": [
+    "azure-well-architected-framework",
+    "cloud-adoption-framework",
+    "project-cafe-in-production"
+   ]
+  }
+ ]
+}

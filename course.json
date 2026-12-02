@@ -1,69 +1,121 @@
 {
-  "$schema": "https://raw.githubusercontent.com/learn-with-will/course-shell/main/course.schema.json",
-  "id": "azure",
-  "name": "Azure Learn",
-  "subject": "Microsoft Azure & Cloud Architecture",
-  "description": "Master Microsoft Azure in five-minute bites: cloud fundamentals, virtual machines, App Service, serverless Functions, Blob storage, Cosmos DB, networking, Bicep, CI/CD, and security.",
-  "brand": {
-    "color": "#0067bb",
-    "scale": {
-      "50": "#eff6fc",
-      "100": "#d5e9f7",
-      "200": "#aed3ef",
-      "300": "#7bb8e4",
-      "400": "#3f97d7",
-      "500": "#0078d4",
-      "600": "#0067bb",
-      "700": "#01549a",
-      "800": "#08487f",
-      "900": "#0c3c67",
-      "950": "#082644"
-    },
-    "gradient": [
-      "#005a9e",
-      "#0078d4",
-      "#0e97c0"
-    ],
-    "gradientDark": [
-      "#0078d4",
-      "#0067bb",
-      "#0e97c0"
-    ]
+ "$schema": "https://raw.githubusercontent.com/learn-with-will/course-shell/main/course.schema.json",
+ "id": "azure",
+ "name": "Azure Learn",
+ "subject": "Microsoft Azure",
+ "format": "guided",
+ "tracks": [
+  {
+   "id": "foundations",
+   "title": "Foundations",
+   "blurb": "From \"what is the cloud\" to the café's menu page live on Azure, with a budget watching the bill.",
+   "level": "beginner"
   },
-  "home": {
-    "badge": "Azure & Cloud Architecture",
-    "headline": [
-      "Master Microsoft Azure in ",
-      "five-minute bites",
-      "."
-    ],
-    "searchExamples": [
-      "Bicep",
-      "Cosmos DB",
-      "App Service"
-    ],
-    "featuredLesson": "cloud-computing-principles",
-    "featuredCode": {
-      "lang": "bicep",
-      "code": "param location string = resourceGroup().location\n\nresource storage 'Microsoft.Storage/storageAccounts@2023-05-01' = {\n  name: 'stappprod001'\n  location: location\n  sku: { name: 'Standard_LRS' }\n  kind: 'StorageV2'\n}"
-    },
-    "quizPreview": {
-      "topic": "cloud-fundamentals",
-      "prompt": "In the cloud shared responsibility model, which item is ALWAYS the customer's responsibility across all service models (IaaS, PaaS, SaaS)?",
-      "options": [
-        "Physical datacenter security",
-        "Data and identities/access management",
-        "Operating system patching",
-        "Virtual network hardware maintenance"
-      ],
-      "selected": 1
-    }
+  {
+   "id": "building",
+   "title": "Building on Azure",
+   "blurb": "Run the café's ordering app on Azure: compute, storage, databases, networks, identity and secrets.",
+   "level": "intermediate"
   },
-  "codeLanguages": [
-    "bash",
-    "json",
-    "yaml",
-    "bicep",
-    "sql"
+  {
+   "id": "production",
+   "title": "Azure in production",
+   "blurb": "Deep dives, picked as you need them: containers, monitoring, infrastructure as code, CI/CD, security, governance and reliability.",
+   "level": "advanced"
+  }
+ ],
+ "kinds": [
+  {
+   "id": "concept",
+   "label": "Concept",
+   "hint": "What something is and why it exists",
+   "tone": "violet"
+  },
+  {
+   "id": "task",
+   "label": "How-to",
+   "hint": "Steps to get one job done",
+   "tone": "emerald"
+  },
+  {
+   "id": "build",
+   "label": "Project",
+   "hint": "Put a chapter together in a small project",
+   "tone": "orange"
+  },
+  {
+   "id": "troubleshoot",
+   "label": "Fix it",
+   "hint": "A symptom, its cause and the fix",
+   "tone": "blue"
+  }
+ ],
+ "description": "Learn Microsoft Azure step by step: cloud basics, accounts, regions and costs, then running a real app with compute, storage, databases, networks and identity, and taking it to production with monitoring, Bicep, CI/CD, security and reliability, with one running example, quizzes and progress tracking.",
+ "brand": {
+  "color": "#0067bb",
+  "scale": {
+   "50": "#eff6fc",
+   "100": "#d5e9f7",
+   "200": "#aed3ef",
+   "300": "#7bb8e4",
+   "400": "#3f97d7",
+   "500": "#0078d4",
+   "600": "#0067bb",
+   "700": "#01549a",
+   "800": "#08487f",
+   "900": "#0c3c67",
+   "950": "#082644"
+  },
+  "gradient": [
+   "#005a9e",
+   "#0078d4",
+   "#0e97c0"
+  ],
+  "gradientDark": [
+   "#0078d4",
+   "#0067bb",
+   "#0e97c0"
   ]
+ },
+ "home": {
+  "badge": "Rebuilt as a clear path for beginners",
+  "headline": [
+   "Learn ",
+   "Microsoft Azure",
+   " one clear step at a time."
+  ],
+  "searchExamples": [
+   "Resource group",
+   "App Service",
+   "Bicep"
+  ],
+  "featuredLesson": "web-apps",
+  "featuredCode": {
+   "lang": "bicep",
+   "code": "param location string = resourceGroup().location\n\nresource storage 'Microsoft.Storage/storageAccounts@2023-05-01' = {\n  name: 'stappprod001'\n  location: location\n  sku: { name: 'Standard_LRS' }\n  kind: 'StorageV2'\n}"
+  },
+  "quizPreview": {
+   "topic": "Cloud computing",
+   "prompt": "In the cloud shared responsibility model, which item is ALWAYS the customer's responsibility across all service models (IaaS, PaaS, SaaS)?",
+   "options": [
+    "Physical datacenter security",
+    "Data and identities/access management",
+    "Operating system patching",
+    "Virtual network hardware maintenance"
+   ],
+   "selected": 1
+  }
+ },
+ "codeLanguages": [
+  "bash",
+  "powershell",
+  "bicep",
+  "json",
+  "yaml",
+  "javascript",
+  "kusto",
+  "sql",
+  "docker",
+  "html"
+ ]
 }

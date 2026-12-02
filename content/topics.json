@@ -1,74 +1,293 @@
 [
   {
-    "id": "cloud-fundamentals",
-    "title": "Cloud Computing Fundamentals",
-    "blurb": "Core cloud concepts, service models (IaaS, PaaS, SaaS), shared responsibility, deployment types, and economic models.",
-    "order": 1
+    "id": "cloud-computing",
+    "title": "Cloud computing",
+    "blurb": "What the cloud is, the ways to use it, and why a small business would.",
+    "order": 1,
+    "track": "foundations",
+    "lessons": [
+      "cloud-computing",
+      "cloud-service-models",
+      "cloud-deployment-models"
+    ]
   },
   {
-    "id": "azure-architecture-and-governance",
-    "title": "Azure Architecture and Resource Management",
-    "blurb": "Global infrastructure, regions, availability zones, management hierarchy, Azure Resource Manager (ARM), and resource tagging.",
-    "order": 2
+    "id": "azure",
+    "title": "Azure",
+    "blurb": "Microsoft's cloud, your account and subscription, and the tools you use it with.",
+    "order": 2,
+    "track": "foundations",
+    "lessons": [
+      "microsoft-azure",
+      "accounts-tenants-and-subscriptions",
+      "azure-portal-and-cloud-shell",
+      "azure-cli"
+    ]
   },
   {
-    "id": "virtual-machines-and-compute",
-    "title": "Virtual Machines and Compute",
-    "blurb": "Azure compute decision matrix, Linux and Windows VMs, sizing, managed disks, SSH/Bastion connectivity, and VM scale sets.",
-    "order": 3
+    "id": "global-infrastructure",
+    "title": "Global infrastructure",
+    "blurb": "Where Azure runs: regions, availability zones and region pairs.",
+    "order": 3,
+    "track": "foundations",
+    "lessons": [
+      "regions",
+      "availability-zones"
+    ]
   },
   {
-    "id": "app-service-and-serverless",
-    "title": "App Service and Serverless Functions",
-    "blurb": "Hosting web apps and APIs on App Service, deployment slots, custom domains, and event-driven Azure Functions.",
-    "order": 4
+    "id": "resources",
+    "title": "Resources",
+    "blurb": "How everything in Azure is organised, named and managed.",
+    "order": 4,
+    "track": "foundations",
+    "lessons": [
+      "resource-hierarchy",
+      "resource-groups",
+      "azure-resource-manager",
+      "names-and-tags"
+    ]
   },
   {
-    "id": "storage-and-blob",
-    "title": "Storage Accounts and Blob Storage",
-    "blurb": "Storage account types, redundancy options (LRS/ZRS/GRS), Blob tiers, SAS tokens, and lifecycle management rules.",
-    "order": 5
+    "id": "costs",
+    "title": "Costs",
+    "blurb": "Estimating and watching the bill, then a first small project.",
+    "order": 5,
+    "track": "foundations",
+    "lessons": [
+      "azure-pricing",
+      "budgets-and-cost-alerts",
+      "project-menu-page"
+    ]
   },
   {
-    "id": "relational-and-nosql-databases",
-    "title": "Azure SQL and Cosmos DB",
-    "blurb": "Azure SQL Database, DTU vs vCore models, and Azure Cosmos DB multi-model APIs, Request Units, and consistency levels.",
-    "order": 6
+    "id": "virtual-machines",
+    "title": "Virtual machines",
+    "blurb": "Choosing where code runs, and running it on your own virtual machine.",
+    "order": 6,
+    "track": "building",
+    "lessons": [
+      "compute-options",
+      "virtual-machines",
+      "vm-sizes-and-disks",
+      "vm-costs"
+    ]
   },
   {
-    "id": "networking-and-connectivity",
-    "title": "Virtual Networks and Connectivity",
-    "blurb": "VNets, subnets, Network Security Groups, load balancing options, VNet peering, and private endpoints.",
-    "order": 7
+    "id": "app-service",
+    "title": "App Service",
+    "blurb": "Hosting the café's API as a managed web app.",
+    "order": 7,
+    "track": "building",
+    "lessons": [
+      "app-service",
+      "web-apps",
+      "deployment-slots",
+      "web-app-that-wont-start",
+      "custom-domains-and-certificates"
+    ]
   },
   {
-    "id": "identity-and-security",
-    "title": "Microsoft Entra ID and Key Vault",
-    "blurb": "Microsoft Entra ID, Azure RBAC, Multi-Factor Authentication, Azure Key Vault secrets, and managed identities.",
-    "order": 8
+    "id": "azure-functions",
+    "title": "Azure Functions",
+    "blurb": "Small pieces of code that run when something happens.",
+    "order": 8,
+    "track": "building",
+    "lessons": [
+      "azure-functions",
+      "function-apps",
+      "functions-hosting-plans"
+    ]
   },
   {
-    "id": "monitoring-and-observability",
-    "title": "Monitoring and Observability",
-    "blurb": "Azure Monitor metrics, Log Analytics workspaces, Kusto Query Language (KQL), Application Insights, and alerts.",
-    "order": 9
+    "id": "storage",
+    "title": "Storage",
+    "blurb": "Storage accounts, blobs, redundancy and who may read what.",
+    "order": 9,
+    "track": "building",
+    "lessons": [
+      "storage-accounts",
+      "storage-redundancy",
+      "blob-storage",
+      "access-tiers-and-lifecycle",
+      "storage-access"
+    ]
   },
   {
-    "id": "containers-and-microservices",
-    "title": "Containers, Container Apps, and AKS",
-    "blurb": "Azure Container Registry (ACR), Azure Container Instances (ACI), Azure Container Apps, and Azure Kubernetes Service (AKS).",
-    "order": 10
+    "id": "relational-databases",
+    "title": "Relational databases",
+    "blurb": "Managed PostgreSQL and Azure SQL, and getting data back.",
+    "order": 10,
+    "track": "building",
+    "lessons": [
+      "databases-on-azure",
+      "azure-database-for-postgresql",
+      "azure-sql-database",
+      "database-backups"
+    ]
   },
   {
-    "id": "iac-and-devops",
-    "title": "Infrastructure as Code and CI/CD",
-    "blurb": "Declarative ARM templates, Bicep DSL, what-if deployments, GitHub Actions CI/CD workflows, and OIDC federation.",
-    "order": 11
+    "id": "virtual-networks",
+    "title": "Virtual networks",
+    "blurb": "Private networks, security rules and keeping services off the internet.",
+    "order": 11,
+    "track": "building",
+    "lessons": [
+      "virtual-networks",
+      "network-security-groups",
+      "traffic-that-doesnt-arrive",
+      "private-endpoints"
+    ]
   },
   {
-    "id": "governance-reliability-architecture",
-    "title": "Governance, Well-Architected, and Security",
-    "blurb": "Cost management, budgets, Azure Policy, resource locks, Defender for Cloud, SLAs, and the 5 Well-Architected pillars.",
-    "order": 12
+    "id": "connectivity",
+    "title": "Connectivity",
+    "blurb": "Spreading traffic and connecting networks to each other and to the shops.",
+    "order": 12,
+    "track": "building",
+    "lessons": [
+      "load-balancing",
+      "connecting-networks"
+    ]
+  },
+  {
+    "id": "identity-and-access",
+    "title": "Identity and access",
+    "blurb": "Who someone is, what they may do, and identities for apps.",
+    "order": 13,
+    "track": "building",
+    "lessons": [
+      "microsoft-entra-id",
+      "sign-in-security",
+      "azure-rbac",
+      "managed-identities",
+      "access-denied"
+    ]
+  },
+  {
+    "id": "secrets-and-configuration",
+    "title": "Secrets and configuration",
+    "blurb": "Passwords and settings kept out of code, then the whole app together.",
+    "order": 14,
+    "track": "building",
+    "lessons": [
+      "azure-key-vault",
+      "a-leaked-secret",
+      "project-ordering-app"
+    ]
+  },
+  {
+    "id": "containers",
+    "title": "Containers",
+    "blurb": "Running the café's container image on Azure.",
+    "order": 15,
+    "track": "production",
+    "lessons": [
+      "containers-on-azure",
+      "azure-container-registry",
+      "azure-container-instances",
+      "azure-container-apps",
+      "azure-kubernetes-service"
+    ]
+  },
+  {
+    "id": "azure-cosmos-db",
+    "title": "Azure Cosmos DB",
+    "blurb": "A globally distributed NoSQL database, and how to design for it.",
+    "order": 16,
+    "track": "production",
+    "lessons": [
+      "azure-cosmos-db",
+      "partition-keys",
+      "consistency-and-global-distribution"
+    ]
+  },
+  {
+    "id": "monitoring",
+    "title": "Monitoring",
+    "blurb": "Metrics, logs, queries, traces and alerts for the café.",
+    "order": 17,
+    "track": "production",
+    "lessons": [
+      "azure-monitor",
+      "log-analytics",
+      "kql",
+      "application-insights",
+      "alerts"
+    ]
+  },
+  {
+    "id": "infrastructure-as-code",
+    "title": "Infrastructure as code",
+    "blurb": "Describing the café's resources in Bicep files.",
+    "order": 18,
+    "track": "production",
+    "lessons": [
+      "infrastructure-as-code",
+      "bicep-files",
+      "bicep-deployments",
+      "bicep-modules"
+    ]
+  },
+  {
+    "id": "ci-cd",
+    "title": "CI/CD",
+    "blurb": "Deploying from GitHub to Azure without stored secrets.",
+    "order": 19,
+    "track": "production",
+    "lessons": [
+      "delivery-pipelines-on-azure",
+      "workload-identity-federation",
+      "deployment-workflows"
+    ]
+  },
+  {
+    "id": "security",
+    "title": "Security",
+    "blurb": "Zero Trust, encryption and security monitoring.",
+    "order": 20,
+    "track": "production",
+    "lessons": [
+      "zero-trust",
+      "encryption",
+      "microsoft-defender-for-cloud"
+    ]
+  },
+  {
+    "id": "governance-and-cost",
+    "title": "Governance and cost",
+    "blurb": "Rules, locks and committed-use discounts.",
+    "order": 21,
+    "track": "production",
+    "lessons": [
+      "azure-policy",
+      "resource-locks",
+      "reservations-and-savings-plans"
+    ]
+  },
+  {
+    "id": "reliability",
+    "title": "Reliability",
+    "blurb": "Availability promises, scaling, and recovering from failure.",
+    "order": 22,
+    "track": "production",
+    "lessons": [
+      "slas-and-composite-availability",
+      "autoscaling",
+      "virtual-machine-scale-sets",
+      "backup-and-disaster-recovery"
+    ]
+  },
+  {
+    "id": "architecture",
+    "title": "Architecture",
+    "blurb": "Reviewing the design, and the final project.",
+    "order": 23,
+    "track": "production",
+    "lessons": [
+      "azure-well-architected-framework",
+      "cloud-adoption-framework",
+      "project-cafe-in-production"
+    ]
   }
 ]
