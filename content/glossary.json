@@ -22,6 +22,15 @@
     "definedIn": "azure-cli"
   },
   {
+    "term": "always-ready instance",
+    "aliases": [
+      "always-ready instances",
+      "always ready"
+    ],
+    "definition": "An instance kept running for a function or group so events don't wait for a cold start; billed as a baseline.",
+    "definedIn": "functions-hosting-plans"
+  },
+  {
     "term": "App Service",
     "aliases": [
       "Azure App Service"
@@ -132,6 +141,21 @@
     "definedIn": "accounts-tenants-and-subscriptions"
   },
   {
+    "term": "Azure Functions",
+    "aliases": [],
+    "definition": "Azure's service for running small pieces of event-driven code, scaled by Azure.",
+    "definedIn": "azure-functions"
+  },
+  {
+    "term": "Azure Functions Core Tools",
+    "aliases": [
+      "Core Tools",
+      "func"
+    ],
+    "definition": "The func command-line tool that creates, runs and publishes function projects.",
+    "definedIn": "function-apps"
+  },
+  {
     "term": "Azure Government",
     "aliases": [],
     "definition": "A sovereign cloud with isolated datacenters in the US for US government agencies and their partners.",
@@ -195,12 +219,28 @@
     "definedIn": "compute-options"
   },
   {
+    "term": "Azurite",
+    "aliases": [],
+    "definition": "Microsoft's local emulator for Azure Blob, Queue and Table storage.",
+    "definedIn": "function-apps"
+  },
+  {
     "term": "billing zone",
     "aliases": [
       "billing zones"
     ],
     "definition": "A group of Azure regions used only for pricing data transfer. Not the same as an availability zone.",
     "definedIn": "azure-pricing"
+  },
+  {
+    "term": "binding",
+    "aliases": [
+      "bindings",
+      "input binding",
+      "output binding"
+    ],
+    "definition": "A declarative connection from a function to another service; input bindings pass data in, output bindings send it out.",
+    "definedIn": "azure-functions"
   },
   {
     "term": "budget",
@@ -263,10 +303,26 @@
     "definedIn": "custom-domains-and-certificates"
   },
   {
+    "term": "cold start",
+    "aliases": [
+      "cold starts"
+    ],
+    "definition": "The delay on the first event after an app has scaled to zero, while a new instance starts.",
+    "definedIn": "functions-hosting-plans"
+  },
+  {
     "term": "compute",
     "aliases": [],
     "definition": "The hosting model your application code runs on, such as virtual machines, App Service or Functions.",
     "definedIn": "compute-options"
+  },
+  {
+    "term": "Consumption plan",
+    "aliases": [
+      "Linux Consumption"
+    ],
+    "definition": "The legacy serverless Functions plan; on Linux it retires on 30 September 2028.",
+    "definedIn": "functions-hosting-plans"
   },
   {
     "term": "consumption-based model",
@@ -352,6 +408,12 @@
     "definedIn": "vm-costs"
   },
   {
+    "term": "Dedicated plan",
+    "aliases": [],
+    "definition": "Running function apps on an App Service plan at App Service rates.",
+    "definedIn": "functions-hosting-plans"
+  },
+  {
     "term": "default outbound access",
     "aliases": [],
     "definition": "An implicit internet address Azure gives VMs without an explicit outbound method. New virtual networks don't provide it.",
@@ -406,12 +468,36 @@
     "definedIn": "compute-options"
   },
   {
+    "term": "Flex Consumption plan",
+    "aliases": [
+      "Flex Consumption"
+    ],
+    "definition": "Microsoft's recommended serverless Functions plan: Linux, fast scale-out to 1,000 instances, virtual networks, choice of memory.",
+    "definedIn": "functions-hosting-plans"
+  },
+  {
     "term": "forecasted alert",
     "aliases": [
       "forecasted alerts"
     ],
     "definition": "A budget alert that fires when Azure predicts spending will reach a threshold by the end of the period.",
     "definedIn": "budgets-and-cost-alerts"
+  },
+  {
+    "term": "function",
+    "aliases": [
+      "functions"
+    ],
+    "definition": "A piece of code with one job and exactly one trigger, running in a function app.",
+    "definedIn": "azure-functions"
+  },
+  {
+    "term": "function app",
+    "aliases": [
+      "function apps"
+    ],
+    "definition": "The unit you create, configure and deploy in Azure Functions; it holds functions that share settings.",
+    "definedIn": "azure-functions"
   },
   {
     "term": "geography",
@@ -471,6 +557,12 @@
     ],
     "definition": "Moving a workload to the cloud without redesigning it or changing its code. Also called rehosting.",
     "definedIn": "compute-options"
+  },
+  {
+    "term": "local.settings.json",
+    "aliases": [],
+    "definition": "The file of app settings used when running functions locally; it isn't committed or published.",
+    "definedIn": "function-apps"
   },
   {
     "term": "log stream",
@@ -556,6 +648,14 @@
     "definedIn": "names-and-tags"
   },
   {
+    "term": "NCRONTAB expression",
+    "aliases": [
+      "NCRONTAB"
+    ],
+    "definition": "A six-field schedule (second, minute, hour, day, month, day of week) used by timer triggers.",
+    "definedIn": "function-apps"
+  },
+  {
     "term": "network interface",
     "aliases": [
       "NIC",
@@ -625,6 +725,15 @@
     "aliases": [],
     "definition": "Paying for Azure use as you go, with no credit and no spending limit. Upgrading the free account switches to it.",
     "definedIn": "accounts-tenants-and-subscriptions"
+  },
+  {
+    "term": "Premium plan",
+    "aliases": [
+      "Functions Premium plan",
+      "Elastic Premium"
+    ],
+    "definition": "A Functions plan with always-ready and prewarmed instances, at least one billed all the time.",
+    "definedIn": "functions-hosting-plans"
   },
   {
     "term": "Pricing calculator",
@@ -752,6 +861,12 @@
     "definedIn": "cloud-computing"
   },
   {
+    "term": "scale to zero",
+    "aliases": [],
+    "definition": "A serverless app having no instances while idle, so it costs nothing for compute.",
+    "definedIn": "functions-hosting-plans"
+  },
+  {
     "term": "scope",
     "aliases": [
       "scopes"
@@ -856,6 +971,15 @@
     "definedIn": "vm-costs"
   },
   {
+    "term": "storage queue",
+    "aliases": [
+      "queue",
+      "Queue Storage"
+    ],
+    "definition": "A simple message queue in Azure Storage, used to hand work from one function to another.",
+    "definedIn": "azure-functions"
+  },
+  {
     "term": "subdomain takeover",
     "aliases": [],
     "definition": "Someone claiming your subdomain because its DNS still points at a deleted resource.",
@@ -910,12 +1034,28 @@
     "definedIn": "accounts-tenants-and-subscriptions"
   },
   {
+    "term": "trigger",
+    "aliases": [
+      "triggers"
+    ],
+    "definition": "What causes a function to run, such as an HTTP request, a timer or a queue message.",
+    "definedIn": "azure-functions"
+  },
+  {
     "term": "TXT record",
     "aliases": [
       "TXT"
     ],
     "definition": "A DNS record that holds text; App Service reads asuid TXT records to verify domain ownership.",
     "definedIn": "custom-domains-and-certificates"
+  },
+  {
+    "term": "v4 programming model",
+    "aliases": [
+      "Node.js v4 model"
+    ],
+    "definition": "The current Node.js model for Azure Functions, where each function is registered in code with app.http, app.timer and so on.",
+    "definedIn": "azure-functions"
   },
   {
     "term": "vCPU",

@@ -2689,5 +2689,409 @@
     ],
     "answer": "b",
     "explanation": "The TXT verification record and cleaning up old CNAMEs both protect against subdomain takeover."
+  },
+  {
+    "id": "fn-01",
+    "topic": "azure-functions",
+    "lesson": "azure-functions",
+    "type": "single-choice",
+    "prompt": "How many triggers does an Azure function have?",
+    "options": [
+      {
+        "id": "a",
+        "text": "None or more"
+      },
+      {
+        "id": "b",
+        "text": "Exactly one"
+      },
+      {
+        "id": "c",
+        "text": "At least two"
+      },
+      {
+        "id": "d",
+        "text": "One per binding"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft: a function must have exactly one trigger. Use separate functions for separate events."
+  },
+  {
+    "id": "fn-02",
+    "topic": "azure-functions",
+    "lesson": "azure-functions",
+    "type": "match-pair",
+    "prompt": "Match each café job to the trigger that fits it.",
+    "pairs": [
+      {
+        "left": "Total the day's sales at 22:00",
+        "right": "Timer"
+      },
+      {
+        "left": "Answer a request for the menu",
+        "right": "HTTP"
+      },
+      {
+        "left": "Tell the kitchen about each new order",
+        "right": "Queue"
+      },
+      {
+        "left": "Process a photo uploaded to a container",
+        "right": "Blob"
+      }
+    ],
+    "explanation": "The trigger is the event that starts the function."
+  },
+  {
+    "id": "fn-03",
+    "topic": "azure-functions",
+    "lesson": "azure-functions",
+    "type": "single-choice",
+    "prompt": "What does an output binding do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Starts the function"
+      },
+      {
+        "id": "b",
+        "text": "Sends data from the function to another service, such as a queue"
+      },
+      {
+        "id": "c",
+        "text": "Logs errors"
+      },
+      {
+        "id": "d",
+        "text": "Sets the function's schedule"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Input bindings pass data in; output bindings send data out. Both are optional."
+  },
+  {
+    "id": "fn-04",
+    "topic": "azure-functions",
+    "lesson": "azure-functions",
+    "type": "single-choice",
+    "prompt": "Why does placeOrder put the order on a queue instead of notifying the kitchen itself?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Queues are required for HTTP functions"
+      },
+      {
+        "id": "b",
+        "text": "So the customer gets a reply at once while another function does the slower work"
+      },
+      {
+        "id": "c",
+        "text": "Functions can't call other services"
+      },
+      {
+        "id": "d",
+        "text": "To avoid paying for storage"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The HTTP function returns 202 straight away; the queue-triggered function handles the notice."
+  },
+  {
+    "id": "fn-05",
+    "topic": "azure-functions",
+    "lesson": "azure-functions",
+    "type": "single-choice",
+    "prompt": "In the v4 model, what does connection: \"AzureWebJobsStorage\" refer to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The connection string itself"
+      },
+      {
+        "id": "b",
+        "text": "The name of an app setting that holds the connection"
+      },
+      {
+        "id": "c",
+        "text": "A storage account name"
+      },
+      {
+        "id": "d",
+        "text": "A queue name"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Naming a setting keeps the secret out of the code."
+  },
+  {
+    "id": "fn-06",
+    "topic": "azure-functions",
+    "lesson": "function-apps",
+    "type": "single-choice",
+    "prompt": "What does Azurite do in local Functions development?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Publishes the app"
+      },
+      {
+        "id": "b",
+        "text": "Emulates Azure Storage on your computer"
+      },
+      {
+        "id": "c",
+        "text": "Runs the Node.js worker"
+      },
+      {
+        "id": "d",
+        "text": "Creates the function app in Azure"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Functions need storage even locally; UseDevelopmentStorage=true points at Azurite."
+  },
+  {
+    "id": "fn-07",
+    "topic": "azure-functions",
+    "lesson": "function-apps",
+    "type": "fill-blank",
+    "prompt": "The timer schedule \"0 0 22 * * *\" has six fields; the first one is ____.",
+    "answer": [
+      "seconds",
+      "second",
+      "the second"
+    ],
+    "explanation": "NCRONTAB adds a seconds field at the start: second, minute, hour, day, month, day of week."
+  },
+  {
+    "id": "fn-08",
+    "topic": "azure-functions",
+    "lesson": "function-apps",
+    "type": "single-choice",
+    "prompt": "In which time zone does the café's timer run on Flex Consumption?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The region's local time"
+      },
+      {
+        "id": "b",
+        "text": "UTC, and WEBSITE_TIME_ZONE isn't supported there"
+      },
+      {
+        "id": "c",
+        "text": "Your computer's time zone"
+      },
+      {
+        "id": "d",
+        "text": "Whatever host.json says"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft doesn't support WEBSITE_TIME_ZONE or TZ on Linux Flex Consumption or Consumption."
+  },
+  {
+    "id": "fn-09",
+    "topic": "azure-functions",
+    "lesson": "function-apps",
+    "type": "ordering",
+    "prompt": "Order the steps from an empty folder to a function running in Azure.",
+    "items": [
+      {
+        "id": "s2",
+        "text": "func new"
+      },
+      {
+        "id": "s4",
+        "text": "az functionapp create"
+      },
+      {
+        "id": "s1",
+        "text": "func init"
+      },
+      {
+        "id": "s3",
+        "text": "func start with Azurite running"
+      },
+      {
+        "id": "s5",
+        "text": "func azure functionapp publish"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "explanation": "Create the project, add functions, test locally, create the app in Azure, then publish."
+  },
+  {
+    "id": "fn-10",
+    "topic": "azure-functions",
+    "lesson": "function-apps",
+    "type": "single-choice",
+    "prompt": "How do you run a timer-triggered function locally without waiting for its schedule?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Change the schedule to every second"
+      },
+      {
+        "id": "b",
+        "text": "POST to http://localhost:7071/admin/functions/<name>"
+      },
+      {
+        "id": "c",
+        "text": "Restart func"
+      },
+      {
+        "id": "d",
+        "text": "It can't be done"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Core Tools' admin endpoint runs non-HTTP functions on demand."
+  },
+  {
+    "id": "fn-11",
+    "topic": "azure-functions",
+    "lesson": "functions-hosting-plans",
+    "type": "single-choice",
+    "prompt": "Which hosting plan does Microsoft recommend for new serverless function apps?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Consumption"
+      },
+      {
+        "id": "b",
+        "text": "Flex Consumption"
+      },
+      {
+        "id": "c",
+        "text": "Premium"
+      },
+      {
+        "id": "d",
+        "text": "Dedicated on the Free tier"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Flex Consumption is the recommended serverless plan; Linux Consumption is retiring."
+  },
+  {
+    "id": "fn-12",
+    "topic": "azure-functions",
+    "lesson": "functions-hosting-plans",
+    "type": "multiple-choice",
+    "prompt": "Which statements about the Linux Consumption plan are true? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "It retires on 30 September 2028"
+      },
+      {
+        "id": "b",
+        "text": "Node.js 22 is its last supported version"
+      },
+      {
+        "id": "c",
+        "text": "It gets no new features"
+      },
+      {
+        "id": "d",
+        "text": "It's the only plan with virtual networks"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Flex Consumption adds virtual network support; Consumption doesn't have it."
+  },
+  {
+    "id": "fn-13",
+    "topic": "azure-functions",
+    "lesson": "functions-hosting-plans",
+    "type": "single-choice",
+    "prompt": "What causes a cold start?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A bug in the function"
+      },
+      {
+        "id": "b",
+        "text": "The app had scaled to zero, so a new instance must start for the next event"
+      },
+      {
+        "id": "c",
+        "text": "Too many always-ready instances"
+      },
+      {
+        "id": "d",
+        "text": "Running in UTC"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Scaling to zero saves money; the next event waits for an instance."
+  },
+  {
+    "id": "fn-14",
+    "topic": "azure-functions",
+    "lesson": "functions-hosting-plans",
+    "type": "single-choice",
+    "prompt": "How are always-ready instances on Flex Consumption billed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Not at all"
+      },
+      {
+        "id": "b",
+        "text": "For their memory all the time, plus their executions"
+      },
+      {
+        "id": "c",
+        "text": "Only when they execute"
+      },
+      {
+        "id": "d",
+        "text": "Per HTTP request"
+      }
+    ],
+    "answer": "b",
+    "explanation": "On-demand instances are billed only while executing; always-ready ones carry a baseline."
+  },
+  {
+    "id": "fn-15",
+    "topic": "azure-functions",
+    "lesson": "functions-hosting-plans",
+    "type": "single-choice",
+    "prompt": "An HTTP function needs 10 minutes to build a report. What's the problem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing on Flex Consumption"
+      },
+      {
+        "id": "b",
+        "text": "HTTP functions must respond within 230 seconds; put the work on a queue"
+      },
+      {
+        "id": "c",
+        "text": "Timers can't call HTTP"
+      },
+      {
+        "id": "d",
+        "text": "Functions can't run longer than 60 seconds"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The 230-second limit comes from the load balancer's idle timeout, whatever the plan."
   }
 ]

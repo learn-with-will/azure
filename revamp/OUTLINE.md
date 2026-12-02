@@ -91,9 +91,9 @@ _Small pieces of code that run when something happens._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 8.1 | **Azure Functions** | `azure-functions` | Concept | Code that runs when something happens; triggers and input/output bindings; the café's uses (a new order on a queue → kitchen notice; the nightly sales report on a timer). | `azure-functions-event-driven-serverless`, `functions-triggers-and-bindings` | L11 | ⬜ |
-| 8.2 | **Function apps** | `function-apps` | How-to | Azure Functions Core Tools and the Node.js v4 programming model; an HTTP function and a timer function run locally with the Azurite storage emulator; publish to a Flex Consumption function app. | `creating-functions-with-azure-cli` | L11 | ⬜ |
-| 8.3 | **Functions hosting plans** | `functions-hosting-plans` | Concept | Flex Consumption, Premium, Dedicated and Container Apps hosting; the legacy Consumption plan and the Linux Consumption retirement (30 September 2028); cold starts and always-ready instances. | `functions-hosting-plans-and-cold-starts` | L11 | ⬜ |
+| 8.1 | **Azure Functions** | `azure-functions` | Concept | Code that runs when something happens; triggers and input/output bindings; the café's uses (a new order on a queue → kitchen notice; the nightly sales report on a timer). | `azure-functions-event-driven-serverless`, `functions-triggers-and-bindings` | L11 | ✅ |
+| 8.2 | **Function apps** | `function-apps` | How-to | Azure Functions Core Tools and the Node.js v4 programming model; an HTTP function and a timer function run locally with the Azurite storage emulator; publish to a Flex Consumption function app. | `creating-functions-with-azure-cli` | L11 | ✅ |
+| 8.3 | **Functions hosting plans** | `functions-hosting-plans` | Concept | Flex Consumption, Premium, Dedicated and Container Apps hosting; the legacy Consumption plan and the Linux Consumption retirement (30 September 2028); cold starts and always-ready instances. | `functions-hosting-plans-and-cold-starts` | L11 | ✅ |
 
 ### 9. Storage
 
@@ -289,4 +289,4 @@ _Reviewing the design, and the final project._
 | L23 | `reliability-and-scaling` | slas-and-composite-availability, autoscaling, backup-and-disaster-recovery |
 | L24 | `well-architected-and-capstone` | azure-well-architected-framework, cloud-adoption-framework, project-cafe-in-production |
 
-**23 chapters, 84 lessons**, 25 written.
+**23 chapters, 84 lessons**, 28 written.
