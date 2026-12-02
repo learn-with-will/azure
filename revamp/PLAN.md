@@ -49,6 +49,28 @@ and the local `azure/` checkout are untouched.
   ran with local Node 24.22. Prose about 1,200 and 1,090 words; both pages pass the 375 px check
   (light and dark; scratchpad `lab/check375.mjs` with Playwright + system Chrome); the sequence
   diagram scrolls inside its box, as in Docker. `validate` now only misses the quizzes.
+- **Step 3 done: Track 1 written, waiting for your check-in** ("go on", 2026-12-02). One commit per
+  chapter: ch1 `42ee852`, ch2 `1a7581e`, ch3 `2d1bb7f`, ch4 `6bfb518`, ch5 `63f96e3`. 16 lessons
+  (plus sample 7.2), 64 quiz questions and 83 glossary terms. Every page passes the 375 px check in
+  light and dark; `validate` fails only on "app-service has 0 questions" (the 7.2 sample sits there
+  until chapter 7 is written). Findings that changed the outline or the facts:
+  - **TCO calculator retired** (AZ-900 unit, 2025-07-29): 5.1 says so instead of teaching it.
+  - **No charge for data between availability zones** in a region (availability-zones-overview,
+    2026-02-11), which replaces the older AZ-900 wording; 3.2 states it as a myth/fact pair.
+  - **Many newer regions have no pair** (Italy North, Poland Central, Spain Central); pairs are not
+    automatic failover (regions-paired).
+  - **Free account:** a credit for 30 days, free quantities for 12 months, a spending limit that
+    disables services; no amounts in the lessons. **Mandatory MFA:** portal since October 2024;
+    CLI, PowerShell, mobile app and IaC tools for create/update/delete since 1 October 2025.
+  - **Cost data** arrives in 8–24 hours, up to 72 for pay-as-you-go; budgets are evaluated every 24
+    hours and never stop resources. `az consumption` is in preview, so 5.2 creates the budget in the
+    portal.
+  - **Storage:** `az storage account create` defaults to `Standard_RAGRS`, so 5.3 passes
+    `--sku Standard_LRS`; `'$web'` needs single quotes in Bash and PowerShell; the static-website
+    and `upload-batch` commands were run against Azurite for real output (`upload-batch` sets
+    `text/html` itself).
+  - CLI output shown only where it was captured offline (`az version`, `--help`, the sign-in
+    warning); `az account list -o table` columns confirmed from the CLI's own table transformer.
 
 ---
 
