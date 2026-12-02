@@ -1,0 +1,363 @@
+[
+  {
+    "id": "gv-01",
+    "topic": "governance-and-cost",
+    "lesson": "azure-policy",
+    "type": "single-choice",
+    "prompt": "How does Azure Policy differ from Azure RBAC?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They're the same"
+      },
+      {
+        "id": "b",
+        "text": "Policy checks what resources look like; RBAC decides who may act"
+      },
+      {
+        "id": "c",
+        "text": "Policy replaces RBAC"
+      },
+      {
+        "id": "d",
+        "text": "RBAC checks tags"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Policy evaluates resource properties regardless of who makes the change."
+  },
+  {
+    "id": "gv-02",
+    "topic": "governance-and-cost",
+    "lesson": "azure-policy",
+    "type": "match-pair",
+    "prompt": "Match each Azure Policy part to what it is.",
+    "pairs": [
+      {
+        "left": "Policy definition",
+        "right": "One rule, in JSON"
+      },
+      {
+        "left": "Initiative",
+        "right": "A group of definitions"
+      },
+      {
+        "left": "Assignment",
+        "right": "A rule or group applied at a scope"
+      }
+    ],
+    "explanation": "An initiative is also called a policy set."
+  },
+  {
+    "id": "gv-03",
+    "topic": "governance-and-cost",
+    "lesson": "azure-policy",
+    "type": "match-pair",
+    "prompt": "Match each effect to what it does.",
+    "pairs": [
+      {
+        "left": "deny",
+        "right": "Blocks the request"
+      },
+      {
+        "left": "audit",
+        "right": "Allows it and marks it non-compliant"
+      },
+      {
+        "left": "modify",
+        "right": "Adds or changes properties such as tags"
+      },
+      {
+        "left": "deployIfNotExists",
+        "right": "Deploys a missing related resource"
+      }
+    ],
+    "explanation": "Each definition has exactly one effect."
+  },
+  {
+    "id": "gv-04",
+    "topic": "governance-and-cost",
+    "lesson": "azure-policy",
+    "type": "single-choice",
+    "prompt": "The café assigns a deny policy for allowed locations. What happens to an existing storage account in East US?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's deleted"
+      },
+      {
+        "id": "b",
+        "text": "It's moved"
+      },
+      {
+        "id": "c",
+        "text": "It's marked non-compliant"
+      },
+      {
+        "id": "d",
+        "text": "Nothing is recorded"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Deny blocks new requests; existing resources are flagged."
+  },
+  {
+    "id": "gv-05",
+    "topic": "governance-and-cost",
+    "lesson": "azure-policy",
+    "type": "single-choice",
+    "prompt": "Which error code does a deployment get when a policy blocks it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AuthorizationFailed"
+      },
+      {
+        "id": "b",
+        "text": "RequestDisallowedByPolicy"
+      },
+      {
+        "id": "c",
+        "text": "ResourceGroupNotFound"
+      },
+      {
+        "id": "d",
+        "text": "QuotaExceeded"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The message names the policy assignment and definition."
+  },
+  {
+    "id": "gv-06",
+    "topic": "governance-and-cost",
+    "lesson": "azure-policy",
+    "type": "single-choice",
+    "prompt": "What is Microsoft Purview for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Governing and protecting data across the organization's estate"
+      },
+      {
+        "id": "b",
+        "text": "Assigning roles"
+      },
+      {
+        "id": "c",
+        "text": "Autoscaling apps"
+      },
+      {
+        "id": "d",
+        "text": "Encrypting disks"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Azure Policy governs resources; Purview governs the data in them."
+  },
+  {
+    "id": "gv-07",
+    "topic": "governance-and-cost",
+    "lesson": "resource-locks",
+    "type": "single-choice",
+    "prompt": "Which lock lets people change a resource but not delete it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ReadOnly"
+      },
+      {
+        "id": "b",
+        "text": "CanNotDelete"
+      },
+      {
+        "id": "c",
+        "text": "Deny"
+      },
+      {
+        "id": "d",
+        "text": "Audit"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The portal calls it a Delete lock."
+  },
+  {
+    "id": "gv-08",
+    "topic": "governance-and-cost",
+    "lesson": "resource-locks",
+    "type": "single-choice",
+    "prompt": "A developer with Contributor wants to remove a lock. Can they?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes"
+      },
+      {
+        "id": "b",
+        "text": "No: managing locks needs Owner, User Access Administrator or a role with Microsoft.Authorization/locks/*"
+      },
+      {
+        "id": "c",
+        "text": "Only in the portal"
+      },
+      {
+        "id": "d",
+        "text": "Only on weekends"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Contributor's notActions exclude Microsoft.Authorization writes and deletes."
+  },
+  {
+    "id": "gv-09",
+    "topic": "governance-and-cost",
+    "lesson": "resource-locks",
+    "type": "multiple-choice",
+    "prompt": "Which actions does a ReadOnly lock on a resource group block?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Scaling an App Service plan out"
+      },
+      {
+        "id": "b",
+        "text": "Restarting a VM"
+      },
+      {
+        "id": "c",
+        "text": "Listing a storage account's keys"
+      },
+      {
+        "id": "d",
+        "text": "Reading a blob with a data role"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Locks apply to the control plane; reading blob data is a data-plane request."
+  },
+  {
+    "id": "gv-10",
+    "topic": "governance-and-cost",
+    "lesson": "resource-locks",
+    "type": "single-choice",
+    "prompt": "Does a CanNotDelete lock on a storage account stop someone deleting a blob?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes"
+      },
+      {
+        "id": "b",
+        "text": "No: locks only protect control-plane operations"
+      },
+      {
+        "id": "c",
+        "text": "Only for archive blobs"
+      },
+      {
+        "id": "d",
+        "text": "Only with RBAC"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Use soft delete and backups for the data."
+  },
+  {
+    "id": "gv-11",
+    "topic": "governance-and-cost",
+    "lesson": "reservations-and-savings-plans",
+    "type": "single-choice",
+    "prompt": "What does a savings plan commit you to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A specific VM size in one region"
+      },
+      {
+        "id": "b",
+        "text": "A fixed hourly spend on eligible services"
+      },
+      {
+        "id": "c",
+        "text": "A monthly budget alert"
+      },
+      {
+        "id": "d",
+        "text": "Unlimited usage"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The discount applies across eligible services and regions; unused hourly commitment expires."
+  },
+  {
+    "id": "gv-12",
+    "topic": "governance-and-cost",
+    "lesson": "reservations-and-savings-plans",
+    "type": "single-choice",
+    "prompt": "The café's production database has a settled size and runs all the time. What saves the most?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pay-as-you-go"
+      },
+      {
+        "id": "b",
+        "text": "A reservation"
+      },
+      {
+        "id": "c",
+        "text": "Spot pricing"
+      },
+      {
+        "id": "d",
+        "text": "Turning it off at night"
+      }
+    ],
+    "answer": "b",
+    "explanation": "When fully used, reservations save more than savings plans for stable workloads."
+  },
+  {
+    "id": "gv-13",
+    "topic": "governance-and-cost",
+    "lesson": "reservations-and-savings-plans",
+    "type": "single-choice",
+    "prompt": "What should the café do before buying any commitment?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Right-size: remove unused and oversized resources"
+      },
+      {
+        "id": "b",
+        "text": "Buy the longest term available"
+      },
+      {
+        "id": "c",
+        "text": "Commit for development too"
+      },
+      {
+        "id": "d",
+        "text": "Delete its budget"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Discounts reduce rates, not waste."
+  },
+  {
+    "id": "gv-14",
+    "topic": "governance-and-cost",
+    "lesson": "reservations-and-savings-plans",
+    "type": "fill-blank",
+    "prompt": "Reservations and savings plans are available for one or ____ years.",
+    "answer": [
+      "three",
+      "3"
+    ],
+    "explanation": "Both are billing offers and don't change how resources run."
+  }
+]

@@ -1,0 +1,87 @@
+[
+  {
+    "term": "Azure Policy",
+    "aliases": [],
+    "definition": "A service that evaluates resources against rules and enforces or reports on them.",
+    "definedIn": "azure-policy"
+  },
+  {
+    "term": "policy definition",
+    "aliases": [
+      "policy definitions"
+    ],
+    "definition": "A single Azure Policy rule: a condition and an effect, in JSON.",
+    "definedIn": "azure-policy"
+  },
+  {
+    "term": "initiative",
+    "aliases": [
+      "policy initiative",
+      "policy set"
+    ],
+    "definition": "A group of policy definitions assigned together; also called a policy set.",
+    "definedIn": "azure-policy"
+  },
+  {
+    "term": "policy assignment",
+    "aliases": [
+      "policy assignments"
+    ],
+    "definition": "A policy definition or initiative applied at a scope.",
+    "definedIn": "azure-policy"
+  },
+  {
+    "term": "policy effect",
+    "aliases": [],
+    "definition": "What Azure Policy does when a resource matches a rule, such as deny or audit.",
+    "definedIn": "azure-policy"
+  },
+  {
+    "term": "Microsoft Purview",
+    "aliases": [
+      "Purview"
+    ],
+    "definition": "Microsoft's solutions for governing, protecting and managing data across an organization.",
+    "definedIn": "azure-policy"
+  },
+  {
+    "term": "resource lock",
+    "aliases": [
+      "resource locks"
+    ],
+    "definition": "A setting that prevents deletion (CanNotDelete) or any change (ReadOnly) of a resource.",
+    "definedIn": "resource-locks"
+  },
+  {
+    "term": "CanNotDelete",
+    "aliases": [
+      "Delete lock"
+    ],
+    "definition": "A lock that allows reading and changing a resource but not deleting it.",
+    "definedIn": "resource-locks"
+  },
+  {
+    "term": "ReadOnly",
+    "aliases": [
+      "Read-only lock"
+    ],
+    "definition": "A lock that allows reading a resource but neither changing nor deleting it.",
+    "definedIn": "resource-locks"
+  },
+  {
+    "term": "database savings plan",
+    "aliases": [
+      "savings plan for databases"
+    ],
+    "definition": "A one- or three-year hourly spend commitment that discounts eligible database services.",
+    "definedIn": "reservations-and-savings-plans"
+  },
+  {
+    "term": "right-sizing",
+    "aliases": [
+      "right-size"
+    ],
+    "definition": "Matching resources to their actual usage before committing to them.",
+    "definedIn": "reservations-and-savings-plans"
+  }
+]
