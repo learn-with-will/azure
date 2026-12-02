@@ -1,0 +1,608 @@
+[
+  {
+    "id": "st-01",
+    "topic": "storage",
+    "lesson": "storage-accounts",
+    "type": "match-pair",
+    "prompt": "Match each café need to the storage service that fits it.",
+    "pairs": [
+      {
+        "left": "Menu photos served to browsers",
+        "right": "Blob Storage"
+      },
+      {
+        "left": "A shared drive the office mounts",
+        "right": "Azure Files"
+      },
+      {
+        "left": "Order messages for a function to process",
+        "right": "Queue Storage"
+      },
+      {
+        "left": "Simple key-and-attribute records",
+        "right": "Table Storage"
+      }
+    ],
+    "explanation": "One general-purpose v2 account offers all four services."
+  },
+  {
+    "id": "st-02",
+    "topic": "storage",
+    "lesson": "storage-accounts",
+    "type": "single-choice",
+    "prompt": "Which account type does Microsoft recommend for most scenarios?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Premium block blobs"
+      },
+      {
+        "id": "b",
+        "text": "Standard general-purpose v2"
+      },
+      {
+        "id": "c",
+        "text": "Premium page blobs"
+      },
+      {
+        "id": "d",
+        "text": "Premium file shares"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Standard general-purpose v2 supports all four services; premium types each serve one kind of data."
+  },
+  {
+    "id": "st-03",
+    "topic": "storage",
+    "lesson": "storage-accounts",
+    "type": "single-choice",
+    "prompt": "You created a standard account and now want premium file shares. What do you do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Change the account type"
+      },
+      {
+        "id": "b",
+        "text": "Create a new premium account and copy the data"
+      },
+      {
+        "id": "c",
+        "text": "Change the redundancy"
+      },
+      {
+        "id": "d",
+        "text": "Change the access tier"
+      }
+    ],
+    "answer": "b",
+    "explanation": "An account's type can't be changed after it's created."
+  },
+  {
+    "id": "st-04",
+    "topic": "storage",
+    "lesson": "storage-accounts",
+    "type": "single-choice",
+    "prompt": "Which tool suits moving tens of terabytes when the network is too slow?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AzCopy"
+      },
+      {
+        "id": "b",
+        "text": "Azure Data Box"
+      },
+      {
+        "id": "c",
+        "text": "Azure Storage Explorer"
+      },
+      {
+        "id": "d",
+        "text": "Azure File Sync"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft ships a Data Box device to you, you load it, and it's shipped back."
+  },
+  {
+    "id": "st-05",
+    "topic": "storage",
+    "lesson": "storage-redundancy",
+    "type": "single-choice",
+    "prompt": "What does LRS protect against?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Losing a whole region"
+      },
+      {
+        "id": "b",
+        "text": "A failed drive, server or rack in one datacenter"
+      },
+      {
+        "id": "c",
+        "text": "Accidental deletes"
+      },
+      {
+        "id": "d",
+        "text": "A zone going down"
+      }
+    ],
+    "answer": "b",
+    "explanation": "LRS keeps three copies in one datacenter; a datacenter-wide disaster could lose them all."
+  },
+  {
+    "id": "st-06",
+    "topic": "storage",
+    "lesson": "storage-redundancy",
+    "type": "match-pair",
+    "prompt": "Match each option to the biggest failure it survives.",
+    "pairs": [
+      {
+        "left": "LRS",
+        "right": "A failed drive, server or rack"
+      },
+      {
+        "left": "ZRS",
+        "right": "A whole zone going down"
+      },
+      {
+        "left": "GRS",
+        "right": "Losing the primary region"
+      },
+      {
+        "left": "GZRS",
+        "right": "A zone, and the region too"
+      }
+    ],
+    "explanation": "Pick redundancy by the biggest failure the data must survive."
+  },
+  {
+    "id": "st-07",
+    "topic": "storage",
+    "lesson": "storage-redundancy",
+    "type": "single-choice",
+    "prompt": "Why can the latest writes be missing after a regional disaster with GRS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "GRS copies to the secondary asynchronously"
+      },
+      {
+        "id": "b",
+        "text": "GRS doesn't copy writes"
+      },
+      {
+        "id": "c",
+        "text": "The secondary uses archive"
+      },
+      {
+        "id": "d",
+        "text": "GRS keeps only one copy"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Azure confirms the write before it reaches the secondary; the gap is the recovery point objective."
+  },
+  {
+    "id": "st-08",
+    "topic": "storage",
+    "lesson": "storage-redundancy",
+    "type": "single-choice",
+    "prompt": "Why does the café keep receipts in a GRS account rather than GZRS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "GRS is the CLI default"
+      },
+      {
+        "id": "b",
+        "text": "The archive tier isn't supported in GZRS accounts"
+      },
+      {
+        "id": "c",
+        "text": "GZRS has no secondary region"
+      },
+      {
+        "id": "d",
+        "text": "GRS keeps more copies"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Archive isn't supported on ZRS, GZRS or RA-GZRS accounts; GRS still survives the loss of the region."
+  },
+  {
+    "id": "st-09",
+    "topic": "storage",
+    "lesson": "storage-redundancy",
+    "type": "single-choice",
+    "prompt": "Someone deletes a receipt by mistake in a GZRS account. What happens?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The secondary still has it"
+      },
+      {
+        "id": "b",
+        "text": "The delete reaches every copy"
+      },
+      {
+        "id": "c",
+        "text": "Azure undoes it automatically"
+      },
+      {
+        "id": "d",
+        "text": "The zone copy keeps it"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Redundancy protects against hardware and site failures, not your own mistakes."
+  },
+  {
+    "id": "st-10",
+    "topic": "storage",
+    "lesson": "blob-storage",
+    "type": "single-choice",
+    "prompt": "You own the storage account, but `az storage container create --auth-mode login` is refused. Why?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Owners can't create containers"
+      },
+      {
+        "id": "b",
+        "text": "Your account also needs a data role such as Storage Blob Data Contributor"
+      },
+      {
+        "id": "c",
+        "text": "The account is LRS"
+      },
+      {
+        "id": "d",
+        "text": "Containers need the account key"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Managing the account and using its data are separate; data access with Entra ID needs a data role."
+  },
+  {
+    "id": "st-11",
+    "topic": "storage",
+    "lesson": "blob-storage",
+    "type": "multiple-choice",
+    "prompt": "Which container names are valid? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "photos"
+      },
+      {
+        "id": "b",
+        "text": "menu-2026"
+      },
+      {
+        "id": "c",
+        "text": "Photos"
+      },
+      {
+        "id": "d",
+        "text": "menu_photos"
+      }
+    ],
+    "answer": [
+      "a",
+      "b"
+    ],
+    "explanation": "Container names use lowercase letters, digits and single dashes, 3 to 63 characters."
+  },
+  {
+    "id": "st-12",
+    "topic": "storage",
+    "lesson": "blob-storage",
+    "type": "single-choice",
+    "prompt": "Which blob type holds the café's photos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Page blob"
+      },
+      {
+        "id": "b",
+        "text": "Block blob"
+      },
+      {
+        "id": "c",
+        "text": "Append blob"
+      },
+      {
+        "id": "d",
+        "text": "Archive blob"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Block blobs hold text and binary files; append blobs suit logs, page blobs back VM disks."
+  },
+  {
+    "id": "st-13",
+    "topic": "storage",
+    "lesson": "access-tiers-and-lifecycle",
+    "type": "single-choice",
+    "prompt": "Which tier can't be read until the blob is rehydrated?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cool"
+      },
+      {
+        "id": "b",
+        "text": "Cold"
+      },
+      {
+        "id": "c",
+        "text": "Archive"
+      },
+      {
+        "id": "d",
+        "text": "Hot"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Archive is offline; cool and cold are online tiers you read straight away."
+  },
+  {
+    "id": "st-14",
+    "topic": "storage",
+    "lesson": "access-tiers-and-lifecycle",
+    "type": "match-pair",
+    "prompt": "Match each tier to its minimum storage period.",
+    "pairs": [
+      {
+        "left": "Hot",
+        "right": "No minimum"
+      },
+      {
+        "left": "Cool",
+        "right": "30 days"
+      },
+      {
+        "left": "Cold",
+        "right": "90 days"
+      },
+      {
+        "left": "Archive",
+        "right": "180 days"
+      }
+    ],
+    "explanation": "Moving or deleting a blob earlier brings an early deletion fee for the remaining days."
+  },
+  {
+    "id": "st-15",
+    "topic": "storage",
+    "lesson": "access-tiers-and-lifecycle",
+    "type": "single-choice",
+    "prompt": "How long can rehydrating a small blob from archive at standard priority take?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A few seconds"
+      },
+      {
+        "id": "b",
+        "text": "Up to 15 hours"
+      },
+      {
+        "id": "c",
+        "text": "Up to 30 days"
+      },
+      {
+        "id": "d",
+        "text": "It can't be done"
+      }
+    ],
+    "answer": "b",
+    "explanation": "High priority may finish in under an hour for blobs under 10 GB, at a higher cost."
+  },
+  {
+    "id": "st-16",
+    "topic": "storage",
+    "lesson": "access-tiers-and-lifecycle",
+    "type": "single-choice",
+    "prompt": "A lifecycle rule matches a blob for both tierToArchive and delete. What happens?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both run in order"
+      },
+      {
+        "id": "b",
+        "text": "The cheapest action, delete, is applied"
+      },
+      {
+        "id": "c",
+        "text": "Archive wins because it's listed first"
+      },
+      {
+        "id": "d",
+        "text": "The rule fails"
+      }
+    ],
+    "answer": "b",
+    "explanation": "When more than one action applies, lifecycle management applies the least expensive one."
+  },
+  {
+    "id": "st-17",
+    "topic": "storage",
+    "lesson": "access-tiers-and-lifecycle",
+    "type": "fill-blank",
+    "prompt": "In a lifecycle rule's prefixMatch, the prefix must start with the ____ name.",
+    "answer": [
+      "container",
+      "container's"
+    ],
+    "explanation": "receipts/ matches blobs in the receipts container."
+  },
+  {
+    "id": "st-18",
+    "topic": "storage",
+    "lesson": "access-tiers-and-lifecycle",
+    "type": "single-choice",
+    "prompt": "What does smart tier require?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An LRS account"
+      },
+      {
+        "id": "b",
+        "text": "A zone-redundant account (ZRS, GZRS or RA-GZRS)"
+      },
+      {
+        "id": "c",
+        "text": "A premium account"
+      },
+      {
+        "id": "d",
+        "text": "A lifecycle policy"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Smart tier moves blobs between hot, cool and cold on zone-redundant general-purpose v2 accounts."
+  },
+  {
+    "id": "st-19",
+    "topic": "storage",
+    "lesson": "storage-access",
+    "type": "single-choice",
+    "prompt": "Why is an account access key risky to share?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It expires after an hour"
+      },
+      {
+        "id": "b",
+        "text": "It grants full access to everything in the account"
+      },
+      {
+        "id": "c",
+        "text": "It only works over HTTP"
+      },
+      {
+        "id": "d",
+        "text": "It can't be renewed"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A key is like a root password for the account; share a SAS for what's needed instead."
+  },
+  {
+    "id": "st-20",
+    "topic": "storage",
+    "lesson": "storage-access",
+    "type": "single-choice",
+    "prompt": "What signs a user delegation SAS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The account key"
+      },
+      {
+        "id": "b",
+        "text": "A user delegation key obtained with Microsoft Entra credentials"
+      },
+      {
+        "id": "c",
+        "text": "A certificate in Key Vault"
+      },
+      {
+        "id": "d",
+        "text": "The container name"
+      }
+    ],
+    "answer": "b",
+    "explanation": "That's why Microsoft recommends it: no account key is needed."
+  },
+  {
+    "id": "st-21",
+    "topic": "storage",
+    "lesson": "storage-access",
+    "type": "single-choice",
+    "prompt": "What is the longest a user delegation SAS can stay valid?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1 hour"
+      },
+      {
+        "id": "b",
+        "text": "7 days"
+      },
+      {
+        "id": "c",
+        "text": "30 days"
+      },
+      {
+        "id": "d",
+        "text": "Forever"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A user delegation key lasts at most 7 days, and the SAS can't outlive it."
+  },
+  {
+    "id": "st-22",
+    "topic": "storage",
+    "lesson": "storage-access",
+    "type": "single-choice",
+    "prompt": "After `--allow-shared-key-access false`, which requests still work?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Service SAS tokens"
+      },
+      {
+        "id": "b",
+        "text": "Account SAS tokens"
+      },
+      {
+        "id": "c",
+        "text": "User delegation SAS tokens and Entra ID sign-ins"
+      },
+      {
+        "id": "d",
+        "text": "Requests signed with key2"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Everything signed with an account key is refused, including service and account SAS."
+  },
+  {
+    "id": "st-23",
+    "topic": "storage",
+    "lesson": "storage-access",
+    "type": "single-choice",
+    "prompt": "You run an `az storage blob` command without `--auth-mode`. What does the CLI try?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Your Entra sign-in"
+      },
+      {
+        "id": "b",
+        "text": "To fetch the account key"
+      },
+      {
+        "id": "c",
+        "text": "Anonymous access"
+      },
+      {
+        "id": "d",
+        "text": "A SAS from the last command"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Pass --auth-mode login to use your Entra sign-in."
+  }
+]

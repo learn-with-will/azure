@@ -101,11 +101,11 @@ _Storage accounts, blobs, redundancy and who may read what._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 9.1 | **Storage accounts** | `storage-accounts` | Concept | One account, several services (Blob, Files, Queue, Table); account types and endpoints; Azure Files shares (SMB, NFS) in one section; tools for moving data (AzCopy, Storage Explorer, File Sync, Data Box, Azure Migrate) in brief. | `azure-storage-account-types`, `azure-files-shares-and-protocols` | L6 | ⬜ |
-| 9.2 | **Storage redundancy** | `storage-redundancy` | Concept | LRS, ZRS, GRS, GZRS and read access to the secondary; what each survives (a disk, a zone, a region); what the café picks and why. | `storage-replication-lrs-zrs-grs` | L6 | ⬜ |
-| 9.3 | **Blob storage** | `blob-storage` | How-to | Containers and blobs; upload, list and download the café's menu photos with `az storage blob` and `--auth-mode login`; blob types in brief. | `managing-blobs-with-azure-cli` | L12 | ⬜ |
-| 9.4 | **Access tiers and lifecycle** | `access-tiers-and-lifecycle` | How-to | Hot, cool, cold and archive (storage price vs. read price, minimum days, rehydration); a lifecycle rule that moves old receipts to cool, then archive, then deletes them. | `blob-storage-containers-and-tiers`, `blob-lifecycle-management-rules` | L12 | ⬜ |
-| 9.5 | **Storage access** | `storage-access` | How-to | Microsoft Entra sign-in and roles vs. account keys vs. shared access signatures; a user delegation SAS for one photo, valid for one hour; turning off account keys. | `shared-access-signatures-sas`, `storage-security-and-entra-id-rbac` | L12 | ⬜ |
+| 9.1 | **Storage accounts** | `storage-accounts` | Concept | One account, several services (Blob, Files, Queue, Table); account types and endpoints; Azure Files shares (SMB, NFS) in one section; tools for moving data (AzCopy, Storage Explorer, File Sync, Data Box, Azure Migrate) in brief. | `azure-storage-account-types`, `azure-files-shares-and-protocols` | L6 | ✅ |
+| 9.2 | **Storage redundancy** | `storage-redundancy` | Concept | LRS, ZRS, GRS, GZRS and read access to the secondary; what each survives (a disk, a zone, a region); what the café picks and why. | `storage-replication-lrs-zrs-grs` | L6 | ✅ |
+| 9.3 | **Blob storage** | `blob-storage` | How-to | Containers and blobs; upload, list and download the café's menu photos with `az storage blob` and `--auth-mode login`; blob types in brief. | `managing-blobs-with-azure-cli` | L12 | ✅ |
+| 9.4 | **Access tiers and lifecycle** | `access-tiers-and-lifecycle` | How-to | Hot, cool, cold and archive (storage price vs. read price, minimum days, rehydration); a lifecycle rule that moves old receipts to cool, then archive, then deletes them. | `blob-storage-containers-and-tiers`, `blob-lifecycle-management-rules` | L12 | ✅ |
+| 9.5 | **Storage access** | `storage-access` | How-to | Microsoft Entra sign-in and roles vs. account keys vs. shared access signatures; a user delegation SAS for one photo, valid for one hour; turning off account keys. | `shared-access-signatures-sas`, `storage-security-and-entra-id-rbac` | L12 | ✅ |
 
 ### 10. Relational databases
 
@@ -289,4 +289,4 @@ _Reviewing the design, and the final project._
 | L23 | `reliability-and-scaling` | slas-and-composite-availability, autoscaling, backup-and-disaster-recovery |
 | L24 | `well-architected-and-capstone` | azure-well-architected-framework, cloud-adoption-framework, project-cafe-in-production |
 
-**23 chapters, 84 lessons**, 28 written.
+**23 chapters, 84 lessons**, 33 written.
