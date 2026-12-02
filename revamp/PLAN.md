@@ -71,6 +71,23 @@ and the local `azure/` checkout are untouched.
     `text/html` itself).
   - CLI output shown only where it was captured offline (`az version`, `--help`, the sign-in
     warning); `az account list -o table` columns confirmed from the CLI's own table transformer.
+- **Step 5 done: Track 2 written, waiting for your check-in** ("go on", 2026-12-02). One commit
+  per chapter: ch6 `3e5be21`, ch7 `4f8e651`, ch8 `23a80ef`, ch9 `c64a269`, ch10 `8d17eaf`, ch11
+  `fa46d22`, ch12 `26db995`, ch13 `cf2ce28`, ch14 `83af2c5`. 51 lessons and 230 questions in all;
+  `validate` passes; every new page passes the 375 px check in light and dark. Findings that
+  changed the lessons:
+  - **B-series v1 can't be deployed by new subscriptions** (capacity restrictions since July 2026),
+    so the VM lessons use `Standard_B2ats_v2`.
+  - **New VNets have private subnets** (`--default-outbound false`), and private endpoints' NSG
+    policies are off by default, so 11.4 turns them on.
+  - **Basic Load Balancer** retired 2025-09-30; **Application Gateway v1** retired 2026-04-28.
+  - **Key Vault:** the CLI creates RBAC vaults by default; soft delete can't be turned off; purge
+    protection is irreversible; Key Vault references refresh every 24 hours.
+  - **Leaked secrets:** GitHub's guidance is to rotate first; rewriting history is for data that
+    can't be rotated.
+  - Code that is new in Track 2 ran locally: the café API against PostgreSQL 18 (embedded), the
+    photo listing against Azurite, the nightly report against a stub API, and
+    `DefaultAzureCredential`'s real failure text with no sign-in.
 
 ---
 
