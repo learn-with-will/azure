@@ -2230,5 +2230,464 @@
       "s5"
     ],
     "explanation": "B-series VMs bank credits when quiet and spend them when busy; with none left they run at base performance."
+  },
+  {
+    "id": "as-01",
+    "topic": "app-service",
+    "lesson": "app-service",
+    "type": "single-choice",
+    "prompt": "In a dedicated App Service tier, what are you charged for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Each web app, separately"
+      },
+      {
+        "id": "b",
+        "text": "Each VM instance in the App Service plan"
+      },
+      {
+        "id": "c",
+        "text": "Each request"
+      },
+      {
+        "id": "d",
+        "text": "Nothing; only Free exists"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The plan's instances are billed, however many apps run on them. Free costs nothing; Shared charges each app for CPU quota."
+  },
+  {
+    "id": "as-02",
+    "topic": "app-service",
+    "lesson": "app-service",
+    "type": "multiple-choice",
+    "prompt": "Which does an App Service plan define? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The operating system"
+      },
+      {
+        "id": "b",
+        "text": "The region"
+      },
+      {
+        "id": "c",
+        "text": "The number and size of instances"
+      },
+      {
+        "id": "d",
+        "text": "The app's source code"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "A plan also sets the pricing tier. The code belongs to each app."
+  },
+  {
+    "id": "as-03",
+    "topic": "app-service",
+    "lesson": "app-service",
+    "type": "match-pair",
+    "prompt": "Match each tier category to how it runs apps.",
+    "pairs": [
+      {
+        "left": "Free and Shared",
+        "right": "On VMs shared with other customers"
+      },
+      {
+        "left": "Basic to Premium",
+        "right": "On VMs dedicated to your plan"
+      },
+      {
+        "left": "IsolatedV2",
+        "right": "On dedicated VMs in a dedicated virtual network"
+      }
+    ],
+    "explanation": "Shared tiers have CPU quotas and can't scale out; IsolatedV2 adds network isolation."
+  },
+  {
+    "id": "as-04",
+    "topic": "app-service",
+    "lesson": "app-service",
+    "type": "single-choice",
+    "prompt": "Two apps share a plan. One gets very busy. What happens to the other?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing; each app has its own machines"
+      },
+      {
+        "id": "b",
+        "text": "It competes for the same instances and can slow down"
+      },
+      {
+        "id": "c",
+        "text": "It's moved to another plan automatically"
+      },
+      {
+        "id": "d",
+        "text": "It stops"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Apps in a plan share its instances. Move a resource-hungry app to its own plan."
+  },
+  {
+    "id": "as-05",
+    "topic": "app-service",
+    "lesson": "web-apps",
+    "type": "single-choice",
+    "prompt": "What does az appservice plan create use as its tier if you leave out --sku?",
+    "options": [
+      {
+        "id": "a",
+        "text": "F1, Free"
+      },
+      {
+        "id": "b",
+        "text": "B1, Basic"
+      },
+      {
+        "id": "c",
+        "text": "P0V3, a paid Premium tier"
+      },
+      {
+        "id": "d",
+        "text": "D1, Shared"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Always pass --sku F1 when you want the free tier."
+  },
+  {
+    "id": "as-06",
+    "topic": "app-service",
+    "lesson": "web-apps",
+    "type": "single-choice",
+    "prompt": "How does the café API's code receive an app setting such as SHOP_NAME?",
+    "options": [
+      {
+        "id": "a",
+        "text": "As a file in /home"
+      },
+      {
+        "id": "b",
+        "text": "As an environment variable"
+      },
+      {
+        "id": "c",
+        "text": "As a command-line argument"
+      },
+      {
+        "id": "d",
+        "text": "It must call the Azure API"
+      }
+    ],
+    "answer": "b",
+    "explanation": "App settings are passed to the app as environment variables. Changing one restarts the app."
+  },
+  {
+    "id": "as-07",
+    "topic": "app-service",
+    "lesson": "web-apps",
+    "type": "fill-blank",
+    "prompt": "On App Service, a Node.js app must listen on the port in the environment variable ____.",
+    "answer": [
+      "PORT"
+    ],
+    "explanation": "App Service sets PORT and forwards requests to it."
+  },
+  {
+    "id": "as-08",
+    "topic": "app-service",
+    "lesson": "deployment-slots",
+    "type": "single-choice",
+    "prompt": "Which tiers support deployment slots?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Free and higher"
+      },
+      {
+        "id": "b",
+        "text": "Basic and higher"
+      },
+      {
+        "id": "c",
+        "text": "Standard, Premium and Isolated"
+      },
+      {
+        "id": "d",
+        "text": "Only Isolated"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Slots need Standard, Premium or Isolated. Standard supports five."
+  },
+  {
+    "id": "as-09",
+    "topic": "app-service",
+    "lesson": "deployment-slots",
+    "type": "ordering",
+    "prompt": "Order a safe release with a staging slot.",
+    "items": [
+      {
+        "id": "s2",
+        "text": "Test it at the slot's own address"
+      },
+      {
+        "id": "s4",
+        "text": "Check production"
+      },
+      {
+        "id": "s1",
+        "text": "Deploy the new version to the staging slot"
+      },
+      {
+        "id": "s3",
+        "text": "Swap staging into production"
+      },
+      {
+        "id": "s5",
+        "text": "Swap again if you need to roll back"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "explanation": "Production is always the target of the swap; a second swap restores the last known good version."
+  },
+  {
+    "id": "as-10",
+    "topic": "app-service",
+    "lesson": "deployment-slots",
+    "type": "multiple-choice",
+    "prompt": "Which settings stay with their slot during a swap? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Custom domain names"
+      },
+      {
+        "id": "b",
+        "text": "Scale settings"
+      },
+      {
+        "id": "c",
+        "text": "An app setting marked as a deployment slot setting"
+      },
+      {
+        "id": "d",
+        "text": "The Node.js version"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Language versions and ordinary app settings swap; domains, scale and slot settings stay."
+  },
+  {
+    "id": "as-11",
+    "topic": "app-service",
+    "lesson": "deployment-slots",
+    "type": "single-choice",
+    "prompt": "Why is a swap free of downtime?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Azure copies files very quickly"
+      },
+      {
+        "id": "b",
+        "text": "The source slot is restarted and warmed up before the routing switches"
+      },
+      {
+        "id": "c",
+        "text": "Production is stopped only for a second"
+      },
+      {
+        "id": "d",
+        "text": "Customers are queued"
+      }
+    ],
+    "answer": "b",
+    "explanation": "All preparation happens on the source slot; production serves traffic throughout."
+  },
+  {
+    "id": "as-12",
+    "topic": "app-service",
+    "lesson": "web-app-that-wont-start",
+    "type": "single-choice",
+    "prompt": "The browser shows App Service's Application Error page. What does it tell you?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The code has a syntax error"
+      },
+      {
+        "id": "b",
+        "text": "App Service got no response from the app; the cause is in the logs"
+      },
+      {
+        "id": "c",
+        "text": "The domain is wrong"
+      },
+      {
+        "id": "d",
+        "text": "The plan is out of credit"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Start with az webapp log tail, then the deployment log and the configuration."
+  },
+  {
+    "id": "as-13",
+    "topic": "app-service",
+    "lesson": "web-app-that-wont-start",
+    "type": "match-pair",
+    "prompt": "Match each symptom in the logs to its fix.",
+    "pairs": [
+      {
+        "left": "Listening on port 3000 every time",
+        "right": "Listen on process.env.PORT"
+      },
+      {
+        "left": "DATABASE_URL is not set",
+        "right": "Add the app setting"
+      },
+      {
+        "left": "A syntax error from a newer Node.js feature",
+        "right": "Change the runtime with --runtime"
+      },
+      {
+        "left": "No start script found",
+        "right": "Add a start script or a startup command"
+      }
+    ],
+    "explanation": "Each of the four usual causes stops the app answering App Service's ping."
+  },
+  {
+    "id": "as-14",
+    "topic": "app-service",
+    "lesson": "web-app-that-wont-start",
+    "type": "single-choice",
+    "prompt": "Which command shows the log of the latest deployment?",
+    "options": [
+      {
+        "id": "a",
+        "text": "az webapp log tail"
+      },
+      {
+        "id": "b",
+        "text": "az webapp log deployment show"
+      },
+      {
+        "id": "c",
+        "text": "az webapp config show"
+      },
+      {
+        "id": "d",
+        "text": "az webapp deploy --log"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Deployment logging is automatic; this command shows the latest deployment's log."
+  },
+  {
+    "id": "as-15",
+    "topic": "app-service",
+    "lesson": "custom-domains-and-certificates",
+    "type": "single-choice",
+    "prompt": "Which records map orders.cornercafe.example to a web app and prove ownership?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An A record for orders and an MX record"
+      },
+      {
+        "id": "b",
+        "text": "A CNAME for orders and a TXT record asuid.orders"
+      },
+      {
+        "id": "c",
+        "text": "Only a TXT record"
+      },
+      {
+        "id": "d",
+        "text": "An NS record for orders"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The CNAME points to the app's default host name; the TXT holds the domain verification ID."
+  },
+  {
+    "id": "as-16",
+    "topic": "app-service",
+    "lesson": "custom-domains-and-certificates",
+    "type": "multiple-choice",
+    "prompt": "Which are limits of the free App Service managed certificate? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "No wildcard names"
+      },
+      {
+        "id": "b",
+        "text": "It can't be exported"
+      },
+      {
+        "id": "c",
+        "text": "It needs the Basic tier or higher"
+      },
+      {
+        "id": "d",
+        "text": "It expires after a year and must be renewed by hand"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "App Service renews it automatically while the domain still meets the requirements."
+  },
+  {
+    "id": "as-17",
+    "topic": "app-service",
+    "lesson": "custom-domains-and-certificates",
+    "type": "single-choice",
+    "prompt": "Why should you remove the CNAME when you delete the app?",
+    "options": [
+      {
+        "id": "a",
+        "text": "DNS records cost money"
+      },
+      {
+        "id": "b",
+        "text": "A dangling CNAME can let someone else take over the subdomain"
+      },
+      {
+        "id": "c",
+        "text": "The certificate would renew forever"
+      },
+      {
+        "id": "d",
+        "text": "It slows down the domain"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The TXT verification record and cleaning up old CNAMEs both protect against subdomain takeover."
   }
 ]

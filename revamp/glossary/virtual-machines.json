@@ -36,16 +36,6 @@
     "definedIn": "compute-options"
   },
   {
-    "term": "virtual machine",
-    "aliases": [
-      "VM",
-      "VMs",
-      "virtual machines"
-    ],
-    "definition": "A computer that runs as software on Azure's hardware, with an operating system you choose and manage.",
-    "definedIn": "virtual-machines"
-  },
-  {
     "term": "SSH",
     "aliases": [
       "Secure Shell"

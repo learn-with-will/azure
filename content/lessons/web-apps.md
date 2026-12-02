@@ -16,7 +16,7 @@ related: [app-service, deployment-slots, web-app-that-wont-start]
 > **Key idea:** a web app lets Azure **run** the café's code, with no server for you to look after.
 
 In lesson 6.2 the café's order API ran on a virtual machine. It worked, but the café now owns that
-machine: its operating system updates, its Node.js version, and restarting the API when it stops.
+machine: its operating system updates, its Node.js version, and the service that keeps the API running.
 Lesson 7.1 showed the alternative: App Service, where you hand over the code and Azure runs it.
 
 This lesson does exactly that. By the end, the API answers on its own `azurewebsites.net` address,
@@ -83,18 +83,20 @@ server.listen(port, () => {
 all of Azure. Adding a random number does that:
 
 ```bash
-LOCATION=eastus
+# cafe-api (Bash)
+LOCATION=westeurope
 RG=rg-cafe-dev
 APP=app-cafe-api-$RANDOM
-az group create --name $RG --location $LOCATION
+az group create --name $RG --location $LOCATION --tags environment=dev workload=cafe
 ```
 
-Use the region you picked in lesson 3.1 instead of `eastus`. If Cloud Shell restarts, the variables
-are gone; set them again with the same values (`echo $APP` shows the name).
+If Cloud Shell restarts, the variables are gone; set them again with the same values (`echo $APP`
+shows the name, so note it).
 
 **Step 3. The plan.** A Free Linux plan:
 
 ```bash
+# cafe-api (Bash)
 az appservice plan create \
   --name asp-cafe \
   --resource-group $RG \
@@ -107,6 +109,7 @@ Don't leave out `--sku F1`. Without it, the CLI picks `P0V3`, a paid Premium tie
 **Step 4. The web app.** Create it on the plan, with Node.js as its runtime:
 
 ```bash
+# cafe-api (Bash)
 az webapp create \
   --name $APP \
   --resource-group $RG \
@@ -121,6 +124,7 @@ az webapp create \
 zip to the app:
 
 ```bash
+# cafe-api (Bash)
 cd cafe-api
 zip -r ../cafe-api.zip .
 cd ..
@@ -137,6 +141,7 @@ cafe-api.zip`. App Service starts a Node.js app with `npm start` when `package.j
 **Step 6. Call it.** Ask Azure for the app's address, then call the API:
 
 ```bash
+# cafe-api (Bash)
 HOST=$(az webapp show --name $APP --resource-group $RG \
   --query defaultHostName --output tsv)
 curl https://$HOST/menu
@@ -151,6 +156,7 @@ If the first call is slow or fails, the app may still be starting; try again aft
 **Step 7. Change a setting.** The café's first shop is on Station Road:
 
 ```bash
+# cafe-api (Bash)
 az webapp config appsettings set \
   --resource-group $RG \
   --name $APP \
@@ -163,6 +169,7 @@ without deploying anything.
 **Step 8. Read the logs.** Turn on logging of what the app prints, then stream it:
 
 ```bash
+# cafe-api (Bash)
 az webapp log config --resource-group $RG --name $APP \
   --docker-container-logging filesystem
 az webapp log tail --resource-group $RG --name $APP
@@ -172,10 +179,12 @@ Call the API in a browser and watch the lines arrive. Among them is the line you
 start-up, with the port App Service chose. Press **Ctrl+C** to stop. If nothing appears, wait half
 a minute and try again; Microsoft's quickstart says the same.
 
-**Step 9. Clean up.** Delete the group, and everything in it, when you're done:
+**Step 9. Clean up later.** Lessons 7.3 to 7.5 build on this app, so keep it for now; on the Free
+tier it costs nothing. When you're done with chapter 7, delete the group and everything in it:
 
 ```bash
-az group delete --name $RG --no-wait
+# cafe-api (Bash)
+az group delete --name $RG --yes --no-wait
 ```
 
 ## App settings

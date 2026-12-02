@@ -22,6 +22,47 @@
     "definedIn": "azure-cli"
   },
   {
+    "term": "App Service",
+    "aliases": [
+      "Azure App Service"
+    ],
+    "definition": "Azure's PaaS service for running web apps, APIs and mobile back ends without managing servers.",
+    "definedIn": "app-service"
+  },
+  {
+    "term": "App Service Environment",
+    "aliases": [
+      "ASE"
+    ],
+    "definition": "A single-tenant deployment of App Service in your own virtual network, used by the IsolatedV2 tier.",
+    "definedIn": "app-service"
+  },
+  {
+    "term": "App Service managed certificate",
+    "aliases": [
+      "managed certificate"
+    ],
+    "definition": "A free TLS certificate App Service creates and renews for a custom domain; no wildcards, not exportable.",
+    "definedIn": "custom-domains-and-certificates"
+  },
+  {
+    "term": "App Service plan",
+    "aliases": [
+      "App Service plans",
+      "plan"
+    ],
+    "definition": "The set of compute resources in a region that web apps run on; it sets OS, instance count, size and tier, and it's what you pay for.",
+    "definedIn": "app-service"
+  },
+  {
+    "term": "app setting",
+    "aliases": [
+      "app settings"
+    ],
+    "definition": "A name and value App Service passes to the app as an environment variable; changing one restarts the app.",
+    "definedIn": "web-apps"
+  },
+  {
     "term": "ARM template",
     "aliases": [
       "ARM templates"
@@ -75,6 +116,12 @@
     ],
     "definition": "A browser-based terminal in Bash or PowerShell, with Azure tools installed and already signed in.",
     "definedIn": "azure-portal-and-cloud-shell"
+  },
+  {
+    "term": "Azure DNS",
+    "aliases": [],
+    "definition": "An Azure service that hosts DNS zones so you manage records with Azure tools; it doesn't sell domains.",
+    "definedIn": "custom-domains-and-certificates"
   },
   {
     "term": "Azure free account",
@@ -208,6 +255,14 @@
     "definedIn": "virtual-machines"
   },
   {
+    "term": "CNAME record",
+    "aliases": [
+      "CNAME"
+    ],
+    "definition": "A DNS record that makes one name an alias of another, used to point a subdomain at an app.",
+    "definedIn": "custom-domains-and-certificates"
+  },
+  {
     "term": "compute",
     "aliases": [],
     "definition": "The hosting model your application code runs on, such as virtual machines, App Service or Functions.",
@@ -249,6 +304,14 @@
     ],
     "definition": "The B-series model: a VM earns credits below its base performance and spends them to burst above it.",
     "definedIn": "vm-costs"
+  },
+  {
+    "term": "custom domain",
+    "aliases": [
+      "custom domains"
+    ],
+    "definition": "A domain name you own, such as orders.cornercafe.example, mapped to a web app.",
+    "definedIn": "custom-domains-and-certificates"
   },
   {
     "term": "data disk",
@@ -293,6 +356,24 @@
     "aliases": [],
     "definition": "An implicit internet address Azure gives VMs without an explicit outbound method. New virtual networks don't provide it.",
     "definedIn": "virtual-machines"
+  },
+  {
+    "term": "deployment slot",
+    "aliases": [
+      "deployment slots",
+      "slot",
+      "staging slot"
+    ],
+    "definition": "A live copy of a web app with its own host name, on the same plan, that can be swapped with production.",
+    "definedIn": "deployment-slots"
+  },
+  {
+    "term": "domain verification ID",
+    "aliases": [
+      "asuid"
+    ],
+    "definition": "A value App Service gives you to place in an asuid TXT record, proving you own a custom domain.",
+    "definedIn": "custom-domains-and-certificates"
   },
   {
     "term": "elasticity",
@@ -390,6 +471,12 @@
     ],
     "definition": "Moving a workload to the cloud without redesigning it or changing its code. Also called rehosting.",
     "definedIn": "compute-options"
+  },
+  {
+    "term": "log stream",
+    "aliases": [],
+    "definition": "Live output from an App Service app, shown with az webapp log tail.",
+    "definedIn": "web-apps"
   },
   {
     "term": "logical zone",
@@ -546,6 +633,15 @@
     "definedIn": "azure-pricing"
   },
   {
+    "term": "pricing tier",
+    "aliases": [
+      "tier",
+      "SKU"
+    ],
+    "definition": "The level of an App Service plan, from Free and Shared through Basic, Standard and Premium to IsolatedV2.",
+    "definedIn": "app-service"
+  },
+  {
     "term": "private cloud",
     "aliases": [],
     "definition": "A cloud environment used by a single organization only.",
@@ -634,6 +730,14 @@
     "definedIn": "resource-hierarchy"
   },
   {
+    "term": "runtime stack",
+    "aliases": [
+      "runtime"
+    ],
+    "definition": "The language and version a web app runs on, such as NODE:26.",
+    "definedIn": "app-service"
+  },
+  {
     "term": "SaaS",
     "aliases": [
       "software as a service"
@@ -668,6 +772,24 @@
     ],
     "definition": "Microsoft's table of which layers you look after and which Microsoft looks after, for each service model.",
     "definedIn": "cloud-service-models"
+  },
+  {
+    "term": "slot setting",
+    "aliases": [
+      "deployment slot setting",
+      "sticky setting"
+    ],
+    "definition": "An app setting or connection string marked to stay with its slot during a swap.",
+    "definedIn": "deployment-slots"
+  },
+  {
+    "term": "SNI",
+    "aliases": [
+      "SNI SSL",
+      "Server Name Indication"
+    ],
+    "definition": "Server Name Indication: a TLS feature that lets many certificates share one IP address.",
+    "definedIn": "custom-domains-and-certificates"
   },
   {
     "term": "sovereign cloud",
@@ -710,6 +832,14 @@
     "definedIn": "virtual-machines"
   },
   {
+    "term": "startup command",
+    "aliases": [
+      "startup file"
+    ],
+    "definition": "A command App Service runs to start the app instead of the default, set with --startup-file.",
+    "definedIn": "web-app-that-wont-start"
+  },
+  {
     "term": "static website",
     "aliases": [
       "static website hosting"
@@ -726,6 +856,12 @@
     "definedIn": "vm-costs"
   },
   {
+    "term": "subdomain takeover",
+    "aliases": [],
+    "definition": "Someone claiming your subdomain because its DNS still points at a deleted resource.",
+    "definedIn": "custom-domains-and-certificates"
+  },
+  {
     "term": "subscription",
     "aliases": [
       "subscriptions",
@@ -733,6 +869,20 @@
     ],
     "definition": "An agreement that gives access to Azure services; a billing and access boundary that every resource belongs to.",
     "definedIn": "accounts-tenants-and-subscriptions"
+  },
+  {
+    "term": "swap",
+    "aliases": [
+      "slot swap"
+    ],
+    "definition": "Exchanging two deployment slots: the source is warmed up, then routing switches, with no dropped requests.",
+    "definedIn": "deployment-slots"
+  },
+  {
+    "term": "swap with preview",
+    "aliases": [],
+    "definition": "A two-phase swap that applies production's settings to the source slot and pauses for testing.",
+    "definedIn": "deployment-slots"
   },
   {
     "term": "tag",
@@ -758,6 +908,14 @@
     ],
     "definition": "A dedicated instance of Microsoft Entra ID that holds one organization's accounts and groups. The portal also calls it a directory.",
     "definedIn": "accounts-tenants-and-subscriptions"
+  },
+  {
+    "term": "TXT record",
+    "aliases": [
+      "TXT"
+    ],
+    "definition": "A DNS record that holds text; App Service reads asuid TXT records to verify domain ownership.",
+    "definedIn": "custom-domains-and-certificates"
   },
   {
     "term": "vCPU",
@@ -787,16 +945,6 @@
     "definedIn": "cloud-service-models"
   },
   {
-    "term": "virtual machine",
-    "aliases": [
-      "VM",
-      "VMs",
-      "virtual machines"
-    ],
-    "definition": "A computer that runs as software on Azure's hardware, with an operating system you choose and manage.",
-    "definedIn": "virtual-machines"
-  },
-  {
     "term": "VM size",
     "aliases": [
       "VM sizes",
@@ -804,6 +952,22 @@
     ],
     "definition": "A named combination of vCPUs, memory and features, such as Standard_D2s_v5.",
     "definedIn": "vm-sizes-and-disks"
+  },
+  {
+    "term": "web app",
+    "aliases": [
+      "web apps"
+    ],
+    "definition": "An app hosted by App Service, running on the instances of an App Service plan.",
+    "definedIn": "web-apps"
+  },
+  {
+    "term": "zip deploy",
+    "aliases": [
+      "zip deployment"
+    ],
+    "definition": "Deploying an app by uploading a zip of its files, which App Service unpacks before restarting the app.",
+    "definedIn": "web-apps"
   },
   {
     "term": "zonal",
