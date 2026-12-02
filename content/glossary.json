@@ -35,6 +35,18 @@
     "definedIn": "storage-access"
   },
   {
+    "term": "ACR Tasks",
+    "aliases": [],
+    "definition": "ACR features that build, push and run images in Azure, as az acr build does.",
+    "definedIn": "azure-container-registry"
+  },
+  {
+    "term": "AcrPull",
+    "aliases": [],
+    "definition": "A built-in role that lets an identity pull images from a container registry.",
+    "definedIn": "azure-container-registry"
+  },
+  {
     "term": "action group",
     "aliases": [
       "action groups"
@@ -47,6 +59,56 @@
     "aliases": [],
     "definition": "The subscription that az commands use until you choose another with az account set.",
     "definedIn": "azure-cli"
+  },
+  {
+    "term": "activity log",
+    "aliases": [
+      "Azure activity log"
+    ],
+    "definition": "Azure's record of management operations on resources, kept for 90 days.",
+    "definedIn": "azure-monitor"
+  },
+  {
+    "term": "adoption scenario",
+    "aliases": [
+      "adoption scenarios"
+    ],
+    "definition": "Cloud Adoption Framework guidance for a specific goal, such as migration, modernization or AI.",
+    "definedIn": "cloud-adoption-framework"
+  },
+  {
+    "term": "Advisor score",
+    "aliases": [],
+    "definition": "A percentage showing how closely your resources follow Azure Advisor's recommendations.",
+    "definedIn": "azure-monitor"
+  },
+  {
+    "term": "AKS Automatic",
+    "aliases": [],
+    "definition": "An AKS mode that manages nodes, scaling and upgrades for you.",
+    "definedIn": "containers-on-azure"
+  },
+  {
+    "term": "alert fatigue",
+    "aliases": [],
+    "definition": "Ignoring alerts because too many of them need no action.",
+    "definedIn": "alerts"
+  },
+  {
+    "term": "alert processing rule",
+    "aliases": [
+      "alert processing rules"
+    ],
+    "definition": "A rule that changes fired alerts, for example suppressing actions during maintenance.",
+    "definedIn": "alerts"
+  },
+  {
+    "term": "alert rule",
+    "aliases": [
+      "alert rules"
+    ],
+    "definition": "A rule that watches a signal on resources and fires an alert when its condition is met.",
+    "definedIn": "alerts"
   },
   {
     "term": "always-ready instance",
@@ -107,6 +169,20 @@
     "definedIn": "web-apps"
   },
   {
+    "term": "Application Insights",
+    "aliases": [
+      "App Insights"
+    ],
+    "definition": "Azure Monitor's application performance monitoring feature, based on OpenTelemetry.",
+    "definedIn": "application-insights"
+  },
+  {
+    "term": "application map",
+    "aliases": [],
+    "definition": "An Application Insights view of an app's components and their dependencies.",
+    "definedIn": "application-insights"
+  },
+  {
     "term": "application security group",
     "aliases": [
       "ASG"
@@ -129,6 +205,14 @@
     ],
     "definition": "A JSON file that describes resources for Azure Resource Manager to deploy.",
     "definedIn": "azure-resource-manager"
+  },
+  {
+    "term": "assume compromise",
+    "aliases": [
+      "assume breach"
+    ],
+    "definition": "The Zero Trust principle of designing as if an attacker already has a foothold; formerly \"assume breach\".",
+    "definedIn": "zero-trust"
   },
   {
     "term": "authentication",
@@ -165,6 +249,37 @@
     "definedIn": "vm-costs"
   },
   {
+    "term": "automatic scaling",
+    "aliases": [],
+    "definition": "App Service's rule-free scale-out based on HTTP traffic, on Premium v2 to v4 plans.",
+    "definedIn": "autoscaling"
+  },
+  {
+    "term": "autoscale",
+    "aliases": [
+      "autoscaling",
+      "autoscale rule"
+    ],
+    "definition": "Azure Monitor's rule-based scaling of instance counts by metrics and schedules.",
+    "definedIn": "autoscaling"
+  },
+  {
+    "term": "autoscale throughput",
+    "aliases": [
+      "autoscale (Cosmos DB)"
+    ],
+    "definition": "Cosmos DB throughput that scales between 10% of a maximum and the maximum.",
+    "definedIn": "azure-cosmos-db"
+  },
+  {
+    "term": "availability set",
+    "aliases": [
+      "availability sets"
+    ],
+    "definition": "A group of VMs spread across fault and update domains in one datacenter.",
+    "definedIn": "virtual-machine-scale-sets"
+  },
+  {
     "term": "availability zone",
     "aliases": [
       "availability zones",
@@ -180,6 +295,14 @@
     "aliases": [],
     "definition": "A command-line tool for copying blobs or files to, from and between storage accounts.",
     "definedIn": "storage-accounts"
+  },
+  {
+    "term": "Azure Advisor",
+    "aliases": [
+      "Advisor"
+    ],
+    "definition": "A service that recommends improvements in reliability, security, performance, cost and operational excellence.",
+    "definedIn": "azure-monitor"
   },
   {
     "term": "Azure App Configuration",
@@ -204,6 +327,12 @@
     "definedIn": "cloud-deployment-models"
   },
   {
+    "term": "Azure Backup",
+    "aliases": [],
+    "definition": "Azure's central service for backing up and restoring data, using vaults and backup policies.",
+    "definedIn": "backup-and-disaster-recovery"
+  },
+  {
     "term": "Azure Bastion",
     "aliases": [
       "Bastion"
@@ -226,6 +355,40 @@
     ],
     "definition": "A browser-based terminal in Bash or PowerShell, with Azure tools installed and already signed in.",
     "definedIn": "azure-portal-and-cloud-shell"
+  },
+  {
+    "term": "Azure CNI Overlay",
+    "aliases": [
+      "kubenet"
+    ],
+    "definition": "AKS networking that gives pods addresses from a range separate from the VNet.",
+    "definedIn": "azure-kubernetes-service"
+  },
+  {
+    "term": "Azure Container Apps",
+    "aliases": [
+      "Container Apps"
+    ],
+    "definition": "A serverless platform that runs and scales containers on Kubernetes that Azure manages.",
+    "definedIn": "containers-on-azure"
+  },
+  {
+    "term": "Azure Container Instances",
+    "aliases": [
+      "ACI",
+      "Container Instances"
+    ],
+    "definition": "A service that runs containers in Azure in seconds, with no VMs or orchestration to manage.",
+    "definedIn": "containers-on-azure"
+  },
+  {
+    "term": "Azure Container Registry",
+    "aliases": [
+      "ACR",
+      "container registry"
+    ],
+    "definition": "Azure's private registry for container images, at <name>.azurecr.io.",
+    "definedIn": "containers-on-azure"
   },
   {
     "term": "Azure Cosmos DB",
@@ -258,10 +421,26 @@
     "definedIn": "databases-on-azure"
   },
   {
+    "term": "Azure DDoS Protection",
+    "aliases": [
+      "DDoS Protection",
+      "distributed denial of service",
+      "DDoS"
+    ],
+    "definition": "A paid service with tuned protection against distributed denial-of-service attacks on your public addresses.",
+    "definedIn": "zero-trust"
+  },
+  {
     "term": "Azure DNS",
     "aliases": [],
     "definition": "An Azure service that hosts DNS zones so you manage records with Azure tools; it doesn't sell domains.",
     "definedIn": "custom-domains-and-certificates"
+  },
+  {
+    "term": "Azure DocumentDB",
+    "aliases": [],
+    "definition": "Azure's MongoDB-compatible vCore service, previously vCore-based Azure Cosmos DB for MongoDB.",
+    "definedIn": "azure-cosmos-db"
   },
   {
     "term": "Azure ExpressRoute",
@@ -287,6 +466,12 @@
     ],
     "definition": "Managed file shares in Azure that computers mount over SMB or NFS.",
     "definedIn": "storage-accounts"
+  },
+  {
+    "term": "Azure Firewall",
+    "aliases": [],
+    "definition": "A managed, stateful network firewall service for Azure virtual networks.",
+    "definedIn": "zero-trust"
   },
   {
     "term": "Azure free account",
@@ -342,6 +527,23 @@
     "definedIn": "azure-key-vault"
   },
   {
+    "term": "Azure Kubernetes Service",
+    "aliases": [
+      "AKS"
+    ],
+    "definition": "Azure's managed Kubernetes; Azure runs the control plane, you run the node pools.",
+    "definedIn": "containers-on-azure"
+  },
+  {
+    "term": "Azure landing zone",
+    "aliases": [
+      "landing zone",
+      "landing zones"
+    ],
+    "definition": "A prepared multi-subscription environment with governance, security and shared services, where workloads land.",
+    "definedIn": "cloud-adoption-framework"
+  },
+  {
     "term": "Azure Load Balancer",
     "aliases": [
       "Standard Load Balancer"
@@ -364,12 +566,40 @@
     "definedIn": "azure-portal-and-cloud-shell"
   },
   {
+    "term": "Azure Monitor",
+    "aliases": [],
+    "definition": "Microsoft's service for collecting, analyzing and acting on telemetry from Azure and hybrid environments.",
+    "definedIn": "azure-monitor"
+  },
+  {
+    "term": "Azure Monitor workbook",
+    "aliases": [
+      "workbooks"
+    ],
+    "definition": "An interactive portal report combining text, log queries, metrics and parameters.",
+    "definedIn": "kql"
+  },
+  {
     "term": "Azure Network Watcher",
     "aliases": [
       "Network Watcher"
     ],
     "definition": "Azure's set of tools for monitoring and diagnosing networks.",
     "definedIn": "traffic-that-doesnt-arrive"
+  },
+  {
+    "term": "Azure Pipelines",
+    "aliases": [
+      "Azure DevOps"
+    ],
+    "definition": "The pipeline service in Azure DevOps.",
+    "definedIn": "delivery-pipelines-on-azure"
+  },
+  {
+    "term": "Azure Policy",
+    "aliases": [],
+    "definition": "A service that evaluates resources against rules and enforces or reports on them.",
+    "definedIn": "azure-policy"
   },
   {
     "term": "Azure portal",
@@ -424,6 +654,23 @@
     "definedIn": "azure-pricing"
   },
   {
+    "term": "Azure Service Health",
+    "aliases": [
+      "Service Health"
+    ],
+    "definition": "Azure status, Service Health and Resource Health together: the health of Azure and your resources.",
+    "definedIn": "azure-monitor"
+  },
+  {
+    "term": "Azure Site Recovery",
+    "aliases": [
+      "Site Recovery",
+      "ASR"
+    ],
+    "definition": "A service that replicates machines to another location so you can fail over and back.",
+    "definedIn": "backup-and-disaster-recovery"
+  },
+  {
     "term": "Azure SQL Database",
     "aliases": [
       "SQL Database"
@@ -448,6 +695,14 @@
     "definedIn": "load-balancing"
   },
   {
+    "term": "Azure Verified Modules",
+    "aliases": [
+      "AVM"
+    ],
+    "definition": "Microsoft-owned Bicep modules in the public registry, referenced as br/public:avm/...",
+    "definedIn": "bicep-modules"
+  },
+  {
     "term": "Azure Virtual Desktop",
     "aliases": [
       "AVD"
@@ -463,6 +718,23 @@
     ],
     "definition": "A gateway that sends encrypted traffic between a VNet and other networks over the internet.",
     "definedIn": "connecting-networks"
+  },
+  {
+    "term": "Azure Well-Architected Framework",
+    "aliases": [
+      "Well-Architected Framework",
+      "WAF pillars"
+    ],
+    "definition": "Microsoft's design framework for improving one workload, built on five pillars.",
+    "definedIn": "azure-well-architected-framework"
+  },
+  {
+    "term": "Azure Well-Architected Review",
+    "aliases": [
+      "Well-Architected Review"
+    ],
+    "definition": "A free Microsoft Learn assessment that asks pillar questions about a workload and suggests improvements.",
+    "definedIn": "azure-well-architected-framework"
   },
   {
     "term": "Azurite",
@@ -494,6 +766,39 @@
     "definedIn": "database-backups"
   },
   {
+    "term": "Bicep",
+    "aliases": [
+      "Bicep file",
+      "Bicep files"
+    ],
+    "definition": "Microsoft's language for Azure deployments, converted into ARM JSON templates when deployed.",
+    "definedIn": "infrastructure-as-code"
+  },
+  {
+    "term": "Bicep linter",
+    "aliases": [
+      "linter"
+    ],
+    "definition": "Best-practice checks that az bicep lint and the editor run on Bicep files.",
+    "definedIn": "bicep-files"
+  },
+  {
+    "term": "Bicep module",
+    "aliases": [
+      "Bicep modules"
+    ],
+    "definition": "A Bicep file called from another with the module keyword, taking parameters and returning outputs.",
+    "definedIn": "bicep-modules"
+  },
+  {
+    "term": "Bicep parameters file",
+    "aliases": [
+      ".bicepparam"
+    ],
+    "definition": "A .bicepparam file that names its Bicep file with using and sets parameter values.",
+    "definedIn": "bicep-deployments"
+  },
+  {
     "term": "billing zone",
     "aliases": [
       "billing zones"
@@ -521,12 +826,24 @@
     "definedIn": "blob-storage"
   },
   {
+    "term": "blob soft delete",
+    "aliases": [],
+    "definition": "Keeping deleted or overwritten blobs recoverable for 1 to 365 days.",
+    "definedIn": "backup-and-disaster-recovery"
+  },
+  {
     "term": "Blob Storage",
     "aliases": [
       "Azure Blob Storage"
     ],
     "definition": "Azure's object storage for unstructured data such as images, documents and backups.",
     "definedIn": "storage-accounts"
+  },
+  {
+    "term": "blob versioning",
+    "aliases": [],
+    "definition": "Keeping earlier versions of a blob automatically when it changes.",
+    "definedIn": "backup-and-disaster-recovery"
   },
   {
     "term": "budget",
@@ -543,6 +860,14 @@
     ],
     "definition": "A database compute tier using CPU credits, meant for development and testing.",
     "definedIn": "azure-database-for-postgresql"
+  },
+  {
+    "term": "CanNotDelete",
+    "aliases": [
+      "Delete lock"
+    ],
+    "definition": "A lock that allows reading and changing a resource but not deleting it.",
+    "definedIn": "resource-locks"
   },
   {
     "term": "CapEx",
@@ -614,6 +939,14 @@
     "definedIn": "functions-hosting-plans"
   },
   {
+    "term": "composite SLA",
+    "aliases": [
+      "composite availability"
+    ],
+    "definition": "A rough availability estimate for a chain of services, found by multiplying their SLAs.",
+    "definedIn": "slas-and-composite-availability"
+  },
+  {
     "term": "compute",
     "aliases": [],
     "definition": "The hosting model your application code runs on, such as virtual machines, App Service or Functions.",
@@ -626,6 +959,14 @@
     ],
     "definition": "Entra ID if-then policies that turn sign-in signals into block or grant decisions; needs P1.",
     "definedIn": "sign-in-security"
+  },
+  {
+    "term": "consistency level",
+    "aliases": [
+      "consistency levels"
+    ],
+    "definition": "How fresh and ordered reads are in Cosmos DB: Strong to Eventual.",
+    "definedIn": "consistency-and-global-distribution"
   },
   {
     "term": "Consumption plan",
@@ -652,6 +993,37 @@
     "definedIn": "blob-storage"
   },
   {
+    "term": "Container Apps environment",
+    "aliases": [],
+    "definition": "The boundary around a group of container apps that share a network and logs.",
+    "definedIn": "azure-container-apps"
+  },
+  {
+    "term": "container group",
+    "aliases": [
+      "container groups"
+    ],
+    "definition": "One or more containers in ACI that share a host, network and lifecycle.",
+    "definedIn": "azure-container-instances"
+  },
+  {
+    "term": "continuous delivery",
+    "aliases": [
+      "CD",
+      "CI/CD"
+    ],
+    "definition": "Deploying each tested build to its environments, often with approvals.",
+    "definedIn": "delivery-pipelines-on-azure"
+  },
+  {
+    "term": "continuous integration",
+    "aliases": [
+      "CI"
+    ],
+    "definition": "Building and testing every change pushed to a repository.",
+    "definedIn": "delivery-pipelines-on-azure"
+  },
+  {
     "term": "Contributor role",
     "aliases": [],
     "definition": "A built-in Azure role that manages everything except access.",
@@ -662,6 +1034,20 @@
     "aliases": [],
     "definition": "Operations that manage resources themselves, sent through Azure Resource Manager.",
     "definedIn": "azure-resource-manager"
+  },
+  {
+    "term": "cool-down",
+    "aliases": [
+      "cooldown"
+    ],
+    "definition": "The wait after a scale action before autoscale takes another.",
+    "definedIn": "autoscaling"
+  },
+  {
+    "term": "Cosmos DB free tier",
+    "aliases": [],
+    "definition": "One Cosmos DB account per subscription with the first 1,000 RU/s and 25 GB free.",
+    "definedIn": "azure-cosmos-db"
   },
   {
     "term": "cost analysis",
@@ -687,12 +1073,33 @@
     "definedIn": "vm-costs"
   },
   {
+    "term": "cross-partition query",
+    "aliases": [],
+    "definition": "A query without the partition key, which checks every partition.",
+    "definedIn": "partition-keys"
+  },
+  {
     "term": "custom domain",
     "aliases": [
       "custom domains"
     ],
     "definition": "A domain name you own, such as orders.cornercafe.example, mapped to a web app.",
     "definedIn": "custom-domains-and-certificates"
+  },
+  {
+    "term": "customer-managed key",
+    "aliases": [
+      "customer-managed keys",
+      "CMK"
+    ],
+    "definition": "An encryption key you control in Key Vault or Managed HSM, which wraps a service's data keys.",
+    "definedIn": "encryption"
+  },
+  {
+    "term": "Dapr",
+    "aliases": [],
+    "definition": "The Distributed Application Runtime, a sidecar with APIs for service calls, state and messaging.",
+    "definedIn": "azure-container-apps"
   },
   {
     "term": "data disk",
@@ -715,6 +1122,14 @@
     "definedIn": "regions"
   },
   {
+    "term": "database savings plan",
+    "aliases": [
+      "savings plan for databases"
+    ],
+    "definition": "A one- or three-year hourly spend commitment that discounts eligible database services.",
+    "definedIn": "reservations-and-savings-plans"
+  },
+  {
     "term": "datacenter",
     "aliases": [
       "datacenters",
@@ -731,6 +1146,22 @@
     ],
     "definition": "A VM power state where the VM has released its hardware; compute isn't billed, disks still are.",
     "definedIn": "vm-costs"
+  },
+  {
+    "term": "declarative",
+    "aliases": [
+      "imperative"
+    ],
+    "definition": "Describing the end state you want and letting a tool work out the steps.",
+    "definedIn": "infrastructure-as-code"
+  },
+  {
+    "term": "decorator",
+    "aliases": [
+      "decorators"
+    ],
+    "definition": "An annotation such as @allowed or @secure that adds rules or documentation to a Bicep element.",
+    "definedIn": "bicep-files"
   },
   {
     "term": "Dedicated plan",
@@ -760,6 +1191,14 @@
     "definedIn": "managed-identities"
   },
   {
+    "term": "defense in depth",
+    "aliases": [
+      "defence in depth"
+    ],
+    "definition": "Layers of security controls around data, so a breach of one layer doesn't expose it.",
+    "definedIn": "zero-trust"
+  },
+  {
     "term": "deployment slot",
     "aliases": [
       "deployment slots",
@@ -768,6 +1207,40 @@
     ],
     "definition": "A live copy of a web app with its own host name, on the same plan, that can be swapped with production.",
     "definedIn": "deployment-slots"
+  },
+  {
+    "term": "deployment stack",
+    "aliases": [
+      "deployment stacks"
+    ],
+    "definition": "A resource that manages a set of resources as one unit and can delete those removed from the template.",
+    "definedIn": "bicep-deployments"
+  },
+  {
+    "term": "diagnostic setting",
+    "aliases": [
+      "diagnostic settings"
+    ],
+    "definition": "A rule on a resource that sends chosen log categories and metrics to a destination.",
+    "definedIn": "log-analytics"
+  },
+  {
+    "term": "disaster recovery",
+    "aliases": [],
+    "definition": "The plan and tools for getting a workload running again after a major outage.",
+    "definedIn": "backup-and-disaster-recovery"
+  },
+  {
+    "term": "distributed tracing",
+    "aliases": [],
+    "definition": "Following one operation across services through telemetry that shares an operation ID.",
+    "definedIn": "application-insights"
+  },
+  {
+    "term": "DNS name label",
+    "aliases": [],
+    "definition": "A name that gives an ACI container group an address <label>.<region>.azurecontainer.io.",
+    "definedIn": "azure-container-instances"
   },
   {
     "term": "domain verification ID",
@@ -819,10 +1292,28 @@
     "definedIn": "cloud-computing"
   },
   {
+    "term": "encryption at rest",
+    "aliases": [],
+    "definition": "Encrypting stored data so it's unreadable without the key.",
+    "definedIn": "encryption"
+  },
+  {
+    "term": "encryption in transit",
+    "aliases": [],
+    "definition": "Encrypting data while it moves across a network, for example with TLS.",
+    "definedIn": "encryption"
+  },
+  {
     "term": "ephemeral session",
     "aliases": [],
     "definition": "A Cloud Shell session without a storage account; its files are deleted when it ends.",
     "definedIn": "azure-portal-and-cloud-shell"
+  },
+  {
+    "term": "eventual consistency",
+    "aliases": [],
+    "definition": "Copies converge over time, with no ordering guarantee for reads.",
+    "definedIn": "consistency-and-global-distribution"
   },
   {
     "term": "eviction",
@@ -849,12 +1340,28 @@
     "definedIn": "storage-redundancy"
   },
   {
+    "term": "fault domain",
+    "aliases": [
+      "fault domains"
+    ],
+    "definition": "A group of hardware sharing a power source and network switch.",
+    "definedIn": "virtual-machine-scale-sets"
+  },
+  {
     "term": "feature flag",
     "aliases": [
       "feature flags"
     ],
     "definition": "A setting that turns a feature of an app on or off without a deployment.",
     "definedIn": "azure-key-vault"
+  },
+  {
+    "term": "federated identity credential",
+    "aliases": [
+      "federated credential"
+    ],
+    "definition": "The trust setting on an identity that names the issuer, audience and subject of accepted tokens.",
+    "definedIn": "workload-identity-federation"
   },
   {
     "term": "firewall rule",
@@ -864,6 +1371,12 @@
     ],
     "definition": "A server-level rule listing the public IP range allowed to try to connect to a database.",
     "definedIn": "azure-database-for-postgresql"
+  },
+  {
+    "term": "flapping",
+    "aliases": [],
+    "definition": "A loop of opposing autoscale actions caused by rules that trigger each other.",
+    "definedIn": "autoscaling"
   },
   {
     "term": "Flex Consumption plan",
@@ -929,6 +1442,23 @@
     "definedIn": "regions"
   },
   {
+    "term": "GitHub Actions",
+    "aliases": [
+      "workflow",
+      "workflows"
+    ],
+    "definition": "GitHub's automation service, which runs YAML workflows stored in the repository.",
+    "definedIn": "delivery-pipelines-on-azure"
+  },
+  {
+    "term": "GitHub environment",
+    "aliases": [
+      "environment secret"
+    ],
+    "definition": "A deployment target in a GitHub repository with its own secrets and protection rules.",
+    "definedIn": "deployment-workflows"
+  },
+  {
     "term": "GRS",
     "aliases": [
       "geo-redundant storage"
@@ -953,6 +1483,14 @@
     "definedIn": "load-balancing"
   },
   {
+    "term": "hierarchical partition keys",
+    "aliases": [
+      "subpartitioning"
+    ],
+    "definition": "Cosmos DB partition keys of up to three levels, such as shop then customer.",
+    "definedIn": "partition-keys"
+  },
+  {
     "term": "horizontal scaling",
     "aliases": [
       "scaling out",
@@ -960,6 +1498,14 @@
     ],
     "definition": "Adding or removing machines that share the work. Also called scaling out or in.",
     "definedIn": "cloud-computing"
+  },
+  {
+    "term": "hot partition",
+    "aliases": [
+      "hot partitions"
+    ],
+    "definition": "A partition receiving a disproportionate share of requests or data.",
+    "definedIn": "partition-keys"
   },
   {
     "term": "hub-and-spoke",
@@ -987,6 +1533,40 @@
     "definedIn": "cloud-service-models"
   },
   {
+    "term": "idempotent",
+    "aliases": [
+      "idempotence",
+      "idempotency"
+    ],
+    "definition": "Giving the same result however many times it's applied.",
+    "definedIn": "infrastructure-as-code"
+  },
+  {
+    "term": "incremental mode",
+    "aliases": [
+      "complete mode"
+    ],
+    "definition": "The default deployment mode, which leaves resources that aren't in the template alone.",
+    "definedIn": "bicep-deployments"
+  },
+  {
+    "term": "infrastructure as code",
+    "aliases": [
+      "IaC"
+    ],
+    "definition": "Keeping the description of infrastructure in versioned files that a tool deploys.",
+    "definedIn": "infrastructure-as-code"
+  },
+  {
+    "term": "initiative",
+    "aliases": [
+      "policy initiative",
+      "policy set"
+    ],
+    "definition": "A group of policy definitions assigned together; also called a policy set.",
+    "definedIn": "azure-policy"
+  },
+  {
     "term": "IP flow verify",
     "aliases": [],
     "definition": "A Network Watcher tool that tests whether a packet is allowed or denied, and by which rule.",
@@ -997,6 +1577,12 @@
     "aliases": [],
     "definition": "A query language for JSON, used by the --query parameter of the Azure CLI.",
     "definedIn": "azure-cli"
+  },
+  {
+    "term": "KEDA",
+    "aliases": [],
+    "definition": "Kubernetes Event-driven Autoscaling, which scales container apps by HTTP load or events.",
+    "definedIn": "azure-container-apps"
   },
   {
     "term": "Key Vault reference",
@@ -1017,6 +1603,28 @@
     "aliases": [],
     "definition": "A role that can read the contents of secrets in a key vault.",
     "definedIn": "azure-key-vault"
+  },
+  {
+    "term": "Kubernetes control plane",
+    "aliases": [],
+    "definition": "The API server, etcd, scheduler and controllers that decide what runs where.",
+    "definedIn": "azure-kubernetes-service"
+  },
+  {
+    "term": "Kusto Query Language",
+    "aliases": [
+      "KQL"
+    ],
+    "definition": "The read-only query language of Log Analytics.",
+    "definedIn": "kql"
+  },
+  {
+    "term": "Last Write Wins",
+    "aliases": [
+      "LWW"
+    ],
+    "definition": "Cosmos DB's default conflict policy: the version with the highest timestamp is kept.",
+    "definedIn": "consistency-and-global-distribution"
   },
   {
     "term": "latency",
@@ -1076,10 +1684,35 @@
     "definedIn": "function-apps"
   },
   {
+    "term": "Log Analytics workspace",
+    "aliases": [
+      "Log Analytics"
+    ],
+    "definition": "An Azure Monitor data store for logs, organized in tables and queried with KQL.",
+    "definedIn": "log-analytics"
+  },
+  {
+    "term": "log search alert",
+    "aliases": [
+      "log search alerts",
+      "log alert"
+    ],
+    "definition": "An alert rule that runs a KQL query on a schedule.",
+    "definedIn": "alerts"
+  },
+  {
     "term": "log stream",
     "aliases": [],
     "definition": "Live output from an App Service app, shown with az webapp log tail.",
     "definedIn": "web-apps"
+  },
+  {
+    "term": "logical partition",
+    "aliases": [
+      "logical partitions"
+    ],
+    "definition": "All Cosmos DB items with the same partition key value; up to 20 GB.",
+    "definedIn": "partition-keys"
   },
   {
     "term": "logical server",
@@ -1149,6 +1782,20 @@
     "definedIn": "resource-hierarchy"
   },
   {
+    "term": "metric alert",
+    "aliases": [
+      "metric alerts"
+    ],
+    "definition": "An alert rule that evaluates a metric at regular intervals.",
+    "definedIn": "alerts"
+  },
+  {
+    "term": "metrics explorer",
+    "aliases": [],
+    "definition": "The Azure Monitor tool for charting metrics.",
+    "definedIn": "azure-monitor"
+  },
+  {
     "term": "Microsoft 365",
     "aliases": [],
     "definition": "Microsoft's software-as-a-service suite for email, documents and meetings. It isn't Azure, though it can share Azure's accounts.",
@@ -1161,6 +1808,28 @@
     ],
     "definition": "Microsoft's public cloud: hundreds of services run in Microsoft's datacenters around the world.",
     "definedIn": "microsoft-azure"
+  },
+  {
+    "term": "Microsoft cloud security benchmark",
+    "aliases": [],
+    "definition": "Microsoft's built-in set of security recommendations that Defender for Cloud checks resources against.",
+    "definedIn": "microsoft-defender-for-cloud"
+  },
+  {
+    "term": "Microsoft Defender for Cloud",
+    "aliases": [
+      "Defender for Cloud"
+    ],
+    "definition": "Azure's cloud security service for posture management, workload protection and DevSecOps.",
+    "definedIn": "microsoft-defender-for-cloud"
+  },
+  {
+    "term": "Microsoft Defender for Containers",
+    "aliases": [
+      "Defender for Containers"
+    ],
+    "definition": "A Defender for Cloud plan that scans container images and protects clusters.",
+    "definedIn": "azure-container-registry"
   },
   {
     "term": "Microsoft Entra Domain Services",
@@ -1189,6 +1858,30 @@
     ],
     "definition": "A role that controls the directory, such as Global Administrator.",
     "definedIn": "azure-rbac"
+  },
+  {
+    "term": "Microsoft Purview",
+    "aliases": [
+      "Purview"
+    ],
+    "definition": "Microsoft's solutions for governing, protecting and managing data across an organization.",
+    "definedIn": "azure-policy"
+  },
+  {
+    "term": "Microsoft Sentinel",
+    "aliases": [
+      "Sentinel"
+    ],
+    "definition": "Microsoft's cloud SIEM, which gathers and correlates security data into incidents.",
+    "definedIn": "microsoft-defender-for-cloud"
+  },
+  {
+    "term": "multi-region writes",
+    "aliases": [
+      "multiple write regions"
+    ],
+    "definition": "A Cosmos DB setting that lets every region accept writes.",
+    "definedIn": "consistency-and-global-distribution"
   },
   {
     "term": "multicloud",
@@ -1243,6 +1936,16 @@
     "definedIn": "network-security-groups"
   },
   {
+    "term": "node pool",
+    "aliases": [
+      "node pools",
+      "system node pool",
+      "user node pool"
+    ],
+    "definition": "A group of identical Kubernetes nodes, built on a scale set by default.",
+    "definedIn": "azure-kubernetes-service"
+  },
+  {
     "term": "nonregional service",
     "aliases": [
       "nonregional services",
@@ -1276,12 +1979,29 @@
     "definedIn": "cloud-service-models"
   },
   {
+    "term": "OpenTelemetry",
+    "aliases": [
+      "OTel"
+    ],
+    "definition": "A vendor-neutral standard for collecting traces, metrics and logs from applications.",
+    "definedIn": "application-insights"
+  },
+  {
     "term": "OpEx",
     "aliases": [
       "operational expenditure"
     ],
     "definition": "Operational expenditure: money spent over time on services as you use them. Cloud spending is OpEx.",
     "definedIn": "cloud-computing"
+  },
+  {
+    "term": "orchestration mode",
+    "aliases": [
+      "Flexible orchestration",
+      "Uniform orchestration"
+    ],
+    "definition": "How a scale set manages its VMs: Flexible (recommended) or Uniform.",
+    "definedIn": "virtual-machine-scale-sets"
   },
   {
     "term": "OS disk",
@@ -1322,6 +2042,14 @@
     "definedIn": "cloud-service-models"
   },
   {
+    "term": "partition key",
+    "aliases": [
+      "partition keys"
+    ],
+    "definition": "The item property Cosmos DB hashes to decide where each item lives.",
+    "definedIn": "partition-keys"
+  },
+  {
     "term": "passkey",
     "aliases": [
       "passkeys",
@@ -1345,6 +2073,37 @@
     "definedIn": "accounts-tenants-and-subscriptions"
   },
   {
+    "term": "physical partition",
+    "aliases": [
+      "physical partitions"
+    ],
+    "definition": "Cosmos DB's managed storage and compute unit, up to 50 GB and 10,000 RU/s.",
+    "definedIn": "partition-keys"
+  },
+  {
+    "term": "platform landing zone",
+    "aliases": [],
+    "definition": "The central part of a landing zone: shared governance, security and resources for every workload.",
+    "definedIn": "cloud-adoption-framework"
+  },
+  {
+    "term": "platform metrics",
+    "aliases": [
+      "platform metric"
+    ],
+    "definition": "Numeric data Azure collects automatically from resources, kept for 93 days.",
+    "definedIn": "azure-monitor"
+  },
+  {
+    "term": "platform-managed key",
+    "aliases": [
+      "platform-managed keys",
+      "service-managed key"
+    ],
+    "definition": "An encryption key that Azure creates, stores and rotates for you; the default.",
+    "definedIn": "encryption"
+  },
+  {
     "term": "point-in-time restore",
     "aliases": [
       "PITR"
@@ -1360,6 +2119,28 @@
     ],
     "definition": "An encrypted connection from one computer to a VNet through a VPN client.",
     "definedIn": "connecting-networks"
+  },
+  {
+    "term": "policy assignment",
+    "aliases": [
+      "policy assignments"
+    ],
+    "definition": "A policy definition or initiative applied at a scope.",
+    "definedIn": "azure-policy"
+  },
+  {
+    "term": "policy definition",
+    "aliases": [
+      "policy definitions"
+    ],
+    "definition": "A single Azure Policy rule: a condition and an effect, in JSON.",
+    "definedIn": "azure-policy"
+  },
+  {
+    "term": "policy effect",
+    "aliases": [],
+    "definition": "What Azure Policy does when a resource matches a rule, such as deny or audit.",
+    "definedIn": "azure-policy"
   },
   {
     "term": "Premium plan",
@@ -1424,6 +2205,12 @@
     "definedIn": "virtual-networks"
   },
   {
+    "term": "provisioned throughput",
+    "aliases": [],
+    "definition": "Cosmos DB RU/s you set on a container or database and pay for per hour.",
+    "definedIn": "azure-cosmos-db"
+  },
+  {
     "term": "psql",
     "aliases": [],
     "definition": "PostgreSQL's command-line client.",
@@ -1473,12 +2260,28 @@
     "definedIn": "azure-rbac"
   },
   {
+    "term": "ReadOnly",
+    "aliases": [
+      "Read-only lock"
+    ],
+    "definition": "A lock that allows reading a resource but neither changing nor deleting it.",
+    "definedIn": "resource-locks"
+  },
+  {
     "term": "recovery point objective",
     "aliases": [
       "RPO"
     ],
     "definition": "How much recent data could be lost in a disaster; for geo-replication, the writes not yet copied.",
     "definedIn": "storage-redundancy"
+  },
+  {
+    "term": "Recovery Services vault",
+    "aliases": [
+      "Backup vault"
+    ],
+    "definition": "An Azure Backup vault that stores backup data and recovery points.",
+    "definedIn": "backup-and-disaster-recovery"
   },
   {
     "term": "recovery time objective",
@@ -1507,6 +2310,14 @@
     "definedIn": "regions"
   },
   {
+    "term": "registry admin account",
+    "aliases": [
+      "admin user"
+    ],
+    "definition": "A registry's single username and password with full access, off by default.",
+    "definedIn": "azure-container-registry"
+  },
+  {
     "term": "rehydration",
     "aliases": [
       "rehydrate"
@@ -1521,6 +2332,23 @@
     ],
     "definition": "A database that stores rows in tables with defined columns and is queried with SQL.",
     "definedIn": "databases-on-azure"
+  },
+  {
+    "term": "request unit",
+    "aliases": [
+      "request units",
+      "RU",
+      "RUs",
+      "RU/s"
+    ],
+    "definition": "Cosmos DB's measure of an operation's cost; a 1 KB point read costs about 1 RU.",
+    "definedIn": "azure-cosmos-db"
+  },
+  {
+    "term": "required reviewers",
+    "aliases": [],
+    "definition": "An environment protection rule that waits for a listed person's approval.",
+    "definedIn": "deployment-workflows"
   },
   {
     "term": "reservation",
@@ -1549,12 +2377,34 @@
     "definedIn": "resource-groups"
   },
   {
+    "term": "Resource Health",
+    "aliases": [],
+    "definition": "The part of Azure Service Health that reports on one resource.",
+    "definedIn": "azure-monitor"
+  },
+  {
     "term": "resource ID",
     "aliases": [
       "resource IDs"
     ],
     "definition": "A resource's full address: subscription, resource group, provider, type and name.",
     "definedIn": "azure-resource-manager"
+  },
+  {
+    "term": "resource lock",
+    "aliases": [
+      "resource locks"
+    ],
+    "definition": "A setting that prevents deletion (CanNotDelete) or any change (ReadOnly) of a resource.",
+    "definedIn": "resource-locks"
+  },
+  {
+    "term": "resource logs",
+    "aliases": [
+      "resource log"
+    ],
+    "definition": "Logs of operations inside a resource, collected only through a diagnostic setting.",
+    "definedIn": "azure-monitor"
   },
   {
     "term": "resource provider",
@@ -1571,6 +2421,36 @@
     ],
     "definition": "A kind of resource, written {provider}/{type}, such as Microsoft.Storage/storageAccounts.",
     "definedIn": "azure-resource-manager"
+  },
+  {
+    "term": "restart policy",
+    "aliases": [],
+    "definition": "ACI's rule for what happens when a container exits: Always, OnFailure or Never.",
+    "definedIn": "azure-container-instances"
+  },
+  {
+    "term": "reusable workflow",
+    "aliases": [
+      "workflow_call"
+    ],
+    "definition": "A GitHub workflow with a workflow_call trigger that other workflows call like a job.",
+    "definedIn": "deployment-workflows"
+  },
+  {
+    "term": "revision",
+    "aliases": [
+      "revisions"
+    ],
+    "definition": "An immutable snapshot of a container app; image and scale changes create a new one.",
+    "definedIn": "azure-container-apps"
+  },
+  {
+    "term": "right-sizing",
+    "aliases": [
+      "right-size"
+    ],
+    "definition": "Matching resources to their actual usage before committing to them.",
+    "definedIn": "reservations-and-savings-plans"
   },
   {
     "term": "role assignment",
@@ -1620,10 +2500,34 @@
     "definedIn": "cloud-computing"
   },
   {
+    "term": "scale out",
+    "aliases": [
+      "horizontal scaling",
+      "scale in"
+    ],
+    "definition": "Adding instances to share the load; horizontal scaling.",
+    "definedIn": "autoscaling"
+  },
+  {
     "term": "scale to zero",
     "aliases": [],
     "definition": "A serverless app having no instances while idle, so it costs nothing for compute.",
     "definedIn": "functions-hosting-plans"
+  },
+  {
+    "term": "scale to zero",
+    "aliases": [],
+    "definition": "Removing all replicas when idle, so an app isn't billed usage charges.",
+    "definedIn": "azure-container-apps"
+  },
+  {
+    "term": "scale up",
+    "aliases": [
+      "vertical scaling",
+      "scale down"
+    ],
+    "definition": "Giving each instance more capacity, such as a bigger size or tier; vertical scaling.",
+    "definedIn": "autoscaling"
   },
   {
     "term": "scope",
@@ -1644,6 +2548,12 @@
     "aliases": [],
     "definition": "A GitHub feature that finds known secret formats in repositories.",
     "definedIn": "a-leaked-secret"
+  },
+  {
+    "term": "secure score",
+    "aliases": [],
+    "definition": "Defender for Cloud's summary of security posture: higher means less identified risk.",
+    "definedIn": "microsoft-defender-for-cloud"
   },
   {
     "term": "security defaults",
@@ -1681,6 +2591,22 @@
     "definedIn": "azure-sql-database"
   },
   {
+    "term": "service connection",
+    "aliases": [
+      "service connections"
+    ],
+    "definition": "Azure Pipelines' stored connection to Azure or another service.",
+    "definedIn": "delivery-pipelines-on-azure"
+  },
+  {
+    "term": "service credit",
+    "aliases": [
+      "service credits"
+    ],
+    "definition": "Compensation, as a share of the fee, when a provider misses its SLA.",
+    "definedIn": "slas-and-composite-availability"
+  },
+  {
     "term": "service endpoint",
     "aliases": [
       "service endpoints",
@@ -1706,6 +2632,29 @@
     "definedIn": "network-security-groups"
   },
   {
+    "term": "service-level agreement",
+    "aliases": [
+      "SLA",
+      "SLAs"
+    ],
+    "definition": "A provider's commitment to a level of service, with credits if it's missed.",
+    "definedIn": "slas-and-composite-availability"
+  },
+  {
+    "term": "service-level objective",
+    "aliases": [
+      "SLO"
+    ],
+    "definition": "Your own reliability target, set from what users need.",
+    "definedIn": "slas-and-composite-availability"
+  },
+  {
+    "term": "session consistency",
+    "aliases": [],
+    "definition": "The Cosmos DB consistency level that guarantees read-your-writes within a client session.",
+    "definedIn": "consistency-and-global-distribution"
+  },
+  {
     "term": "shared access signature",
     "aliases": [
       "SAS",
@@ -1721,6 +2670,12 @@
     ],
     "definition": "Microsoft's table of which layers you look after and which Microsoft looks after, for each service model.",
     "definedIn": "cloud-service-models"
+  },
+  {
+    "term": "SIEM",
+    "aliases": [],
+    "definition": "Security information and event management: collecting and analysing security events from many sources.",
+    "definedIn": "microsoft-defender-for-cloud"
   },
   {
     "term": "single sign-on",
@@ -1834,6 +2789,14 @@
     "definedIn": "network-security-groups"
   },
   {
+    "term": "stateful alert",
+    "aliases": [
+      "stateless alert"
+    ],
+    "definition": "An alert that fires once and stays quiet until its condition resolves.",
+    "definedIn": "alerts"
+  },
+  {
     "term": "static website",
     "aliases": [
       "static website hosting"
@@ -1873,10 +2836,24 @@
     "definedIn": "azure-functions"
   },
   {
+    "term": "strong consistency",
+    "aliases": [],
+    "definition": "Every read returns the latest committed write, at a cost in latency.",
+    "definedIn": "consistency-and-global-distribution"
+  },
+  {
     "term": "subdomain takeover",
     "aliases": [],
     "definition": "Someone claiming your subdomain because its DNS still points at a deleted resource.",
     "definedIn": "custom-domains-and-certificates"
+  },
+  {
+    "term": "subject claim",
+    "aliases": [
+      "subject"
+    ],
+    "definition": "The part of GitHub's token that names the repository and the branch, tag or environment.",
+    "definedIn": "workload-identity-federation"
   },
   {
     "term": "subnet",
@@ -1918,6 +2895,14 @@
     "definedIn": "names-and-tags"
   },
   {
+    "term": "template spec",
+    "aliases": [
+      "template specs"
+    ],
+    "definition": "An Azure resource that stores a template for others in the organization to deploy.",
+    "definedIn": "bicep-modules"
+  },
+  {
     "term": "temporary disk",
     "aliases": [
       "temp disk"
@@ -1935,6 +2920,14 @@
     "definedIn": "accounts-tenants-and-subscriptions"
   },
   {
+    "term": "Terraform",
+    "aliases": [
+      "HCL"
+    ],
+    "definition": "HashiCorp's open-source infrastructure-as-code tool, which keeps a state file and works across clouds.",
+    "definedIn": "infrastructure-as-code"
+  },
+  {
     "term": "transaction log",
     "aliases": [
       "transaction log backup",
@@ -1942,6 +2935,22 @@
     ],
     "definition": "The record of every change to a database, backed up often so restores can replay it.",
     "definedIn": "database-backups"
+  },
+  {
+    "term": "Transparent Data Encryption",
+    "aliases": [
+      "TDE"
+    ],
+    "definition": "Azure SQL's encryption of database files at rest, on by default for new databases.",
+    "definedIn": "encryption"
+  },
+  {
+    "term": "Transport Layer Security",
+    "aliases": [
+      "TLS"
+    ],
+    "definition": "The protocol that encrypts traffic for HTTPS and other connections.",
+    "definedIn": "encryption"
   },
   {
     "term": "trigger",
@@ -1958,6 +2967,22 @@
     ],
     "definition": "A DNS record that holds text; App Service reads asuid TXT records to verify domain ownership.",
     "definedIn": "custom-domains-and-certificates"
+  },
+  {
+    "term": "update domain",
+    "aliases": [
+      "update domains"
+    ],
+    "definition": "A group of VMs and hardware restarted together during planned maintenance.",
+    "definedIn": "virtual-machine-scale-sets"
+  },
+  {
+    "term": "upgrade policy",
+    "aliases": [
+      "rolling upgrade"
+    ],
+    "definition": "How a scale set applies model changes to running VMs: Manual, Automatic or Rolling.",
+    "definedIn": "virtual-machine-scale-sets"
   },
   {
     "term": "user delegation SAS",
@@ -2020,6 +3045,16 @@
     "definedIn": "cloud-service-models"
   },
   {
+    "term": "Virtual Machine Scale Sets",
+    "aliases": [
+      "scale set",
+      "scale sets",
+      "VMSS"
+    ],
+    "definition": "An Azure service that manages a group of load-balanced VMs as one resource.",
+    "definedIn": "virtual-machine-scale-sets"
+  },
+  {
     "term": "virtual network",
     "aliases": [
       "VNet",
@@ -2063,6 +3098,41 @@
     ],
     "definition": "A firewall that inspects web requests and blocks common attacks such as SQL injection.",
     "definedIn": "load-balancing"
+  },
+  {
+    "term": "what-if",
+    "aliases": [
+      "what-if operation"
+    ],
+    "definition": "A Resource Manager operation that predicts a deployment's changes without making them.",
+    "definedIn": "bicep-deployments"
+  },
+  {
+    "term": "workload",
+    "aliases": [],
+    "definition": "The resources, code and data that together do one job, such as the café's ordering app.",
+    "definedIn": "azure-well-architected-framework"
+  },
+  {
+    "term": "workload identity federation",
+    "aliases": [
+      "OIDC",
+      "OpenID Connect"
+    ],
+    "definition": "Letting an Entra identity trust tokens from an external provider, such as GitHub, instead of a secret.",
+    "definedIn": "workload-identity-federation"
+  },
+  {
+    "term": "workload landing zone",
+    "aliases": [],
+    "definition": "An environment where a workload team deploys its resources within the platform's guardrails.",
+    "definedIn": "cloud-adoption-framework"
+  },
+  {
+    "term": "Zero Trust",
+    "aliases": [],
+    "definition": "A security model that verifies every request explicitly, grants least privilege and assumes compromise.",
+    "definedIn": "zero-trust"
   },
   {
     "term": "zip deploy",

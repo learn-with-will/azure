@@ -249,6 +249,7 @@
     "lessons": [
       "azure-well-architected-framework",
       "cloud-adoption-framework",
+      "project-production-infrastructure",
       "project-cafe-in-production"
     ]
   }

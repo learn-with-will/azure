@@ -170,11 +170,11 @@ _Running the café's container image on Azure._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 15.1 | **Containers on Azure** | `containers-on-azure` | Concept | Container Instances, Container Apps, AKS and App Service for containers compared; which one fits the café's image from the Docker course. | `azure-container-options-decision-guide` | L18 | ⬜ |
-| 15.2 | **Azure Container Registry** | `azure-container-registry` | How-to | A private registry for the café image: push, or build in Azure with `az acr build`; tiers; pulling with a managed identity (AcrPull); image scanning with Defender for Containers. | `azure-container-registry-acr-basics`, `container-security-and-acr-vulnerability-scanning` | L18 | ⬜ |
-| 15.3 | **Azure Container Instances** | `azure-container-instances` | How-to | Run the café API image in one command; restart policy, environment variables, a DNS name; when ACI is enough and when it isn't. | `deploying-single-containers-with-aci` | L18 | ⬜ |
-| 15.4 | **Azure Container Apps** | `azure-container-apps` | How-to | Environment, app, ingress, revisions; scale rules (KEDA) and scale to zero; Dapr in brief; the café API from ACR. | `azure-container-apps-serverless-containers`, `container-apps-dapr-and-keda-integration` | L18 | ⬜ |
-| 15.5 | **Azure Kubernetes Service** | `azure-kubernetes-service` | Concept | What AKS runs for you (control plane) and what is yours (node pools, upgrades); networking (Azure CNI Overlay; kubenet retires 31 March 2028); links to the Kubernetes course. | `azure-kubernetes-service-aks-architecture`, `aks-cluster-networking-and-ingress` | L18 | ⬜ |
+| 15.1 | **Containers on Azure** | `containers-on-azure` | Concept | Container Instances, Container Apps, AKS and App Service for containers compared; which one fits the café's image from the Docker course. | `azure-container-options-decision-guide` | L18 | ✅ |
+| 15.2 | **Azure Container Registry** | `azure-container-registry` | How-to | A private registry for the café image: push, or build in Azure with `az acr build`; tiers; pulling with a managed identity (AcrPull); image scanning with Defender for Containers. | `azure-container-registry-acr-basics`, `container-security-and-acr-vulnerability-scanning` | L18 | ✅ |
+| 15.3 | **Azure Container Instances** | `azure-container-instances` | How-to | Run the café API image in one command; restart policy, environment variables, a DNS name; when ACI is enough and when it isn't. | `deploying-single-containers-with-aci` | L18 | ✅ |
+| 15.4 | **Azure Container Apps** | `azure-container-apps` | How-to | Environment, app, ingress, revisions; scale rules (KEDA) and scale to zero; Dapr in brief; the café API from ACR. | `azure-container-apps-serverless-containers`, `container-apps-dapr-and-keda-integration` | L18 | ✅ |
+| 15.5 | **Azure Kubernetes Service** | `azure-kubernetes-service` | Concept | What AKS runs for you (control plane) and what is yours (node pools, upgrades); networking (Azure CNI Overlay; kubenet retires 31 March 2028); links to the Kubernetes course. | `azure-kubernetes-service-aks-architecture`, `aks-cluster-networking-and-ingress` | L18 | ✅ |
 
 ### 16. Azure Cosmos DB
 
@@ -182,9 +182,9 @@ _A globally distributed NoSQL database, and how to design for it._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 16.1 | **Azure Cosmos DB** | `azure-cosmos-db` | Concept | Accounts, databases, containers and items; the APIs (NoSQL, MongoDB, Cassandra, Gremlin, Table); request units; provisioned, autoscale and serverless throughput; the café's loyalty card history. | `cosmos-db-architecture-and-multi-model-apis`, `request-units-and-capacity-planning` | L14 | ⬜ |
-| 16.2 | **Partition keys** | `partition-keys` | Concept | Logical and physical partitions; a hot partition; choosing a key for the loyalty data (`/customerId` vs. `/shopId` vs. the date). | `cosmos-db-partition-key-selection` | L14 | ⬜ |
-| 16.3 | **Consistency and global distribution** | `consistency-and-global-distribution` | Concept | Adding regions; the five consistency levels from strong to eventual, with Session as the default; multi-region writes and conflicts. | `cosmos-db-five-consistency-levels`, `cosmos-db-global-distribution-and-multi-write` | L14 | ⬜ |
+| 16.1 | **Azure Cosmos DB** | `azure-cosmos-db` | Concept | Accounts, databases, containers and items; the APIs (NoSQL, MongoDB, Cassandra, Gremlin, Table); request units; provisioned, autoscale and serverless throughput; the café's loyalty card history. | `cosmos-db-architecture-and-multi-model-apis`, `request-units-and-capacity-planning` | L14 | ✅ |
+| 16.2 | **Partition keys** | `partition-keys` | Concept | Logical and physical partitions; a hot partition; choosing a key for the loyalty data (`/customerId` vs. `/shopId` vs. the date). | `cosmos-db-partition-key-selection` | L14 | ✅ |
+| 16.3 | **Consistency and global distribution** | `consistency-and-global-distribution` | Concept | Adding regions; the five consistency levels from strong to eventual, with Session as the most widely used; multi-region writes and conflicts. | `cosmos-db-five-consistency-levels`, `cosmos-db-global-distribution-and-multi-write` | L14 | ✅ |
 
 ### 17. Monitoring
 
@@ -192,11 +192,11 @@ _Metrics, logs, queries, traces and alerts for the café._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 17.1 | **Azure Monitor** | `azure-monitor` | Concept | Metrics vs. logs; the activity log; Service Health and Azure Advisor; where each signal goes. | `azure-monitor-architecture-metrics-and-logs` | L17 | ⬜ |
-| 17.2 | **Log Analytics** | `log-analytics` | How-to | A workspace for the café; diagnostic settings that send resource logs there; tables, retention and cost. | `log-analytics-workspaces-and-data-ingestion`, `diagnostic-settings-configuration` | L17 | ⬜ |
-| 17.3 | **KQL** | `kql` | How-to | Kusto Query Language on the café's logs: `where`, `project`, `summarize`, `bin`, `render`; from a query to a workbook or dashboard. | `querying-logs-with-kusto-query-language-kql`, `dashboards-and-workbooks-visualization` | L17 | ⬜ |
-| 17.4 | **Application Insights** | `application-insights` | How-to | The café API with the Azure Monitor OpenTelemetry Distro for Node.js; the connection string; requests, dependencies, exceptions; the application map and a trace across the API and the database. | `application-insights-apm-and-distributed-tracing` | L17 | ⬜ |
-| 17.5 | **Alerts** | `alerts` | How-to | Metric and log alerts, action groups; thresholds that matter (failed orders, not CPU spikes); avoiding alert fatigue. | `azure-monitor-alerts-and-action-groups`, `alert-fatigue-and-threshold-tuning` | L17 | ⬜ |
+| 17.1 | **Azure Monitor** | `azure-monitor` | Concept | Metrics vs. logs; the activity log; Service Health and Azure Advisor; where each signal goes. | `azure-monitor-architecture-metrics-and-logs` | L17 | ✅ |
+| 17.2 | **Log Analytics** | `log-analytics` | How-to | A workspace for the café; diagnostic settings that send resource logs there; tables, retention and cost. | `log-analytics-workspaces-and-data-ingestion`, `diagnostic-settings-configuration` | L17 | ✅ |
+| 17.3 | **KQL** | `kql` | How-to | Kusto Query Language on the café's logs: `where`, `project`, `summarize`, `bin`, `render`; from a query to a workbook or dashboard. | `querying-logs-with-kusto-query-language-kql`, `dashboards-and-workbooks-visualization` | L17 | ✅ |
+| 17.4 | **Application Insights** | `application-insights` | How-to | The café API with the Microsoft OpenTelemetry Distro for Node.js; the connection string; requests, dependencies, exceptions; the application map and a trace across the API and the database. | `application-insights-apm-and-distributed-tracing` | L17 | ✅ |
+| 17.5 | **Alerts** | `alerts` | How-to | Metric and log alerts, action groups; thresholds that matter (failed orders, not CPU spikes); avoiding alert fatigue. | `azure-monitor-alerts-and-action-groups`, `alert-fatigue-and-threshold-tuning` | L17 | ✅ |
 
 ### 18. Infrastructure as code
 
@@ -204,10 +204,10 @@ _Describing the café's resources in Bicep files._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 18.1 | **Infrastructure as code** | `infrastructure-as-code` | Concept | Declarative files instead of clicks; ARM templates and Bicep (Bicep compiles to ARM JSON); idempotent deployments; Terraform in brief. | `infrastructure-as-code-arm-vs-bicep` | L19 | ⬜ |
-| 18.2 | **Bicep files** | `bicep-files` | How-to | Resources, parameters, variables, outputs and decorators: the café's storage account and App Service plan in Bicep; `bicep build` and the linter. | `writing-bicep-declarative-templates`, `bicep-parameters-variables-and-outputs` | L19 | ⬜ |
-| 18.3 | **Bicep deployments** | `bicep-deployments` | How-to | `az deployment group create` with a `.bicepparam` file; what-if before every change; running it twice changes nothing; incremental vs. complete mode. | `deploying-bicep-with-azure-cli`, `what-if-operation-and-idempotency` | L19 | ⬜ |
-| 18.4 | **Bicep modules** | `bicep-modules` | How-to | Split the café's template into modules; module registries; Azure Verified Modules. | `bicep-modules-and-reusable-infrastructure` | L19 | ⬜ |
+| 18.1 | **Infrastructure as code** | `infrastructure-as-code` | Concept | Declarative files instead of clicks; ARM templates and Bicep (Bicep compiles to ARM JSON); idempotent deployments; Terraform in brief. | `infrastructure-as-code-arm-vs-bicep` | L19 | ✅ |
+| 18.2 | **Bicep files** | `bicep-files` | How-to | Resources, parameters, variables, outputs and decorators: the café's storage account and App Service plan in Bicep; `bicep build` and the linter. | `writing-bicep-declarative-templates`, `bicep-parameters-variables-and-outputs` | L19 | ✅ |
+| 18.3 | **Bicep deployments** | `bicep-deployments` | How-to | `az deployment group create` with a `.bicepparam` file; what-if before every change; running it twice changes nothing; incremental vs. complete mode. | `deploying-bicep-with-azure-cli`, `what-if-operation-and-idempotency` | L19 | ✅ |
+| 18.4 | **Bicep modules** | `bicep-modules` | How-to | Split the café's template into modules; module registries; Azure Verified Modules. | `bicep-modules-and-reusable-infrastructure` | L19 | ✅ |
 
 ### 19. CI/CD
 
@@ -215,9 +215,9 @@ _Deploying from GitHub to Azure without stored secrets._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 19.1 | **Delivery pipelines on Azure** | `delivery-pipelines-on-azure` | Concept | Build, test, deploy; GitHub Actions and Azure Pipelines; infrastructure and app in one pipeline; links to the CI/CD Pipelines course. | `cicd-fundamentals-github-actions-and-azure-pipelines` | L20 | ⬜ |
-| 19.2 | **Workload identity federation** | `workload-identity-federation` | How-to | GitHub signs in to Azure without a stored secret: an app registration or user-assigned identity with a federated credential, `permissions: id-token: write`, `azure/login`. | `oidc-workload-identity-federation` | L20 | ⬜ |
-| 19.3 | **Deployment workflows** | `deployment-workflows` | How-to | A workflow that deploys the Bicep files and then the café API; GitHub environments with required reviewers for production. | `github-actions-azure-deployment-workflow`, `deployment-environments-and-manual-approvals` | L20 | ⬜ |
+| 19.1 | **Delivery pipelines on Azure** | `delivery-pipelines-on-azure` | Concept | Build, test, deploy; GitHub Actions and Azure Pipelines; infrastructure and app in one pipeline; links to the CI/CD Pipelines course. | `cicd-fundamentals-github-actions-and-azure-pipelines` | L20 | ✅ |
+| 19.2 | **Workload identity federation** | `workload-identity-federation` | How-to | GitHub signs in to Azure without a stored secret: an app registration or user-assigned identity with a federated credential, `permissions: id-token: write`, `azure/login`. | `oidc-workload-identity-federation` | L20 | ✅ |
+| 19.3 | **Deployment workflows** | `deployment-workflows` | How-to | A workflow that deploys the Bicep files and then the café API; GitHub environments with required reviewers for production. | `github-actions-azure-deployment-workflow`, `deployment-environments-and-manual-approvals` | L20 | ✅ |
 
 ### 20. Security
 
@@ -225,9 +225,9 @@ _Zero Trust, encryption and security monitoring._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 20.1 | **Zero Trust** | `zero-trust` | Concept | Verify explicitly, least privilege, assume breach; defence in depth layer by layer, mapped to what the café already has. | `zero-trust-architecture-in-azure` | L22 | ⬜ |
-| 20.2 | **Encryption** | `encryption` | Concept | Encryption at rest (on by default, platform-managed vs. customer-managed keys) and in transit (TLS versions); where Key Vault fits. | `azure-data-encryption-at-rest-and-in-transit` | L22 | ⬜ |
-| 20.3 | **Microsoft Defender for Cloud** | `microsoft-defender-for-cloud` | How-to | Secure score and recommendations for the café's subscription; Defender plans; Microsoft Sentinel for security teams (SIEM) and its move to the Defender portal. | `microsoft-defender-for-cloud-and-secure-score`, `microsoft-sentinel-cloud-native-siem` | L22 | ⬜ |
+| 20.1 | **Zero Trust** | `zero-trust` | Concept | Verify explicitly, least privilege, assume breach; defence in depth layer by layer, mapped to what the café already has. | `zero-trust-architecture-in-azure` | L22 | ✅ |
+| 20.2 | **Encryption** | `encryption` | Concept | Encryption at rest (on by default, platform-managed vs. customer-managed keys) and in transit (TLS versions); where Key Vault fits. | `azure-data-encryption-at-rest-and-in-transit` | L22 | ✅ |
+| 20.3 | **Microsoft Defender for Cloud** | `microsoft-defender-for-cloud` | How-to | Secure score and recommendations for the café's subscription; Defender plans; Microsoft Sentinel for security teams (SIEM) and its move to the Defender portal. | `microsoft-defender-for-cloud-and-secure-score`, `microsoft-sentinel-cloud-native-siem` | L22 | ✅ |
 
 ### 21. Governance and cost
 
@@ -235,9 +235,9 @@ _Rules, locks and committed-use discounts._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 21.1 | **Azure Policy** | `azure-policy` | How-to | Definitions, initiatives, assignments and effects (deny, audit, modify); "allowed locations" and "require a tag" for the café; compliance results; Microsoft Purview in one line. | `azure-policy-and-compliance-enforcement` | L21 | ⬜ |
-| 21.2 | **Resource locks** | `resource-locks` | How-to | CanNotDelete and ReadOnly on the production resource group; who can remove a lock; what ReadOnly breaks. | `resource-locks-preventing-accidental-deletion` | L21 | ⬜ |
-| 21.3 | **Reservations and savings plans** | `reservations-and-savings-plans` | Concept | Committing for one or three years; reservations vs. savings plans; when the café's steady database and web app qualify and when they don't. | `azure-reservations-and-savings-plans` | L21 | ⬜ |
+| 21.1 | **Azure Policy** | `azure-policy` | How-to | Definitions, initiatives, assignments and effects (deny, audit, modify); "allowed locations" and "require a tag" for the café; compliance results; Microsoft Purview in one line. | `azure-policy-and-compliance-enforcement` | L21 | ✅ |
+| 21.2 | **Resource locks** | `resource-locks` | How-to | CanNotDelete and ReadOnly on the production resource group; who can remove a lock; what ReadOnly breaks. | `resource-locks-preventing-accidental-deletion` | L21 | ✅ |
+| 21.3 | **Reservations and savings plans** | `reservations-and-savings-plans` | Concept | Committing for one or three years; reservations vs. savings plans; when the café's steady database and web app qualify and when they don't. | `azure-reservations-and-savings-plans` | L21 | ✅ |
 
 ### 22. Reliability
 
@@ -245,10 +245,10 @@ _Availability promises, scaling, and recovering from failure._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 22.1 | **SLAs and composite availability** | `slas-and-composite-availability` | Concept | What an SLA promises (and pays back); multiplying SLAs for the café's chain of services; how zones and a second region raise it. | `azure-slas-and-composite-availability` | L23 | ⬜ |
-| 22.2 | **Autoscaling** | `autoscaling` | How-to | Scale up vs. scale out; an App Service autoscale rule for the lunch rush; cool-down and scale-in rules. | `vertical-vs-horizontal-autoscale-rules`, `app-service-scaling-up-and-out` | L10, L23 | ⬜ |
-| 22.3 | **Virtual machine scale sets** | `virtual-machine-scale-sets` | Concept | Identical VMs as one group; autoscale, spreading across zones, rolling upgrades; when the café would need them instead of App Service. | `virtual-machine-scale-sets` | L5 | ⬜ |
-| 22.4 | **Backup and disaster recovery** | `backup-and-disaster-recovery` | Concept | RTO and RPO for the café; Azure Backup (vaults, policies), Azure Site Recovery; a recovery drill. | `recovery-objectives-rto-and-rpo`, `azure-backup-and-azure-site-recovery` | L23 | ⬜ |
+| 22.1 | **SLAs and composite availability** | `slas-and-composite-availability` | Concept | What an SLA promises (and pays back); multiplying SLAs for the café's chain of services; how zones and a second region raise it. | `azure-slas-and-composite-availability` | L23 | ✅ |
+| 22.2 | **Autoscaling** | `autoscaling` | How-to | Scale up vs. scale out; an App Service autoscale rule for the lunch rush; cool-down and scale-in rules. | `vertical-vs-horizontal-autoscale-rules`, `app-service-scaling-up-and-out` | L10, L23 | ✅ |
+| 22.3 | **Virtual machine scale sets** | `virtual-machine-scale-sets` | Concept | Identical VMs as one group; autoscale, spreading across zones, rolling upgrades; when the café would need them instead of App Service. | `virtual-machine-scale-sets` | L5 | ✅ |
+| 22.4 | **Backup and disaster recovery** | `backup-and-disaster-recovery` | Concept | RTO and RPO for the café; Azure Backup (vaults, policies), Azure Site Recovery; a recovery drill. | `recovery-objectives-rto-and-rpo`, `azure-backup-and-azure-site-recovery` | L23 | ✅ |
 
 ### 23. Architecture
 
@@ -256,9 +256,10 @@ _Reviewing the design, and the final project._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 23.1 | **Azure Well-Architected Framework** | `azure-well-architected-framework` | Concept | The five pillars (reliability, security, cost optimization, operational excellence, performance efficiency) as questions to ask about the café; the trade-offs between them; the assessment. | `well-architected-framework-five-pillars` | L24 | ⬜ |
-| 23.2 | **Cloud Adoption Framework** | `cloud-adoption-framework` | Concept | The adoption journey and its methodologies; landing zones; how management groups, policies and naming fit together for a growing business. | `cloud-adoption-framework-guidance` | L24 | ⬜ |
-| 23.3 | **Project: the café in production** | `project-cafe-in-production` | Project | The whole app from Bicep modules: web app with slots and autoscale, PostgreSQL behind a private endpoint, Key Vault, managed identities, Application Insights and alerts, a policy, a budget, backups, and a GitHub workflow with OIDC; a Well-Architected review of the result. | `cloud-architecture-capstone-solution-design` | L24 | ⬜ |
+| 23.1 | **Azure Well-Architected Framework** | `azure-well-architected-framework` | Concept | The five pillars (reliability, security, cost optimization, operational excellence, performance efficiency) as questions to ask about the café; the trade-offs between them; the assessment. | `well-architected-framework-five-pillars` | L24 | ✅ |
+| 23.2 | **Cloud Adoption Framework** | `cloud-adoption-framework` | Concept | The adoption journey and its methodologies; landing zones; how management groups, policies and naming fit together for a growing business. | `cloud-adoption-framework-guidance` | L24 | ✅ |
+| 23.3 | **Project: the café's production infrastructure** | `project-production-infrastructure` | Project | Production as Bicep modules: a VNet, PostgreSQL with zone-redundant HA behind a private endpoint, Key Vault, a zone-redundant web app with VNet integration, a staging slot, autoscale and role assignments; preview with what-if and deploy. | *(new)* | L24 | ✅ |
+| 23.4 | **Project: the café in production** | `project-cafe-in-production` | Project | Monitoring, an alert, an allowed-locations policy and a budget added in Bicep; the API creating its own table; a GitHub workflow with OIDC that deploys the files, refreshes Key Vault references and swaps the staging slot; a delete lock; a Well-Architected review of the result. | `cloud-architecture-capstone-solution-design` | L24 | ✅ |
 
 ## Old React lessons
 
@@ -287,6 +288,6 @@ _Reviewing the design, and the final project._
 | L21 | `cost-management-and-governance` | azure-pricing, budgets-and-cost-alerts, azure-policy, resource-locks, reservations-and-savings-plans |
 | L22 | `security-in-azure` | zero-trust, encryption, microsoft-defender-for-cloud |
 | L23 | `reliability-and-scaling` | slas-and-composite-availability, autoscaling, backup-and-disaster-recovery |
-| L24 | `well-architected-and-capstone` | azure-well-architected-framework, cloud-adoption-framework, project-cafe-in-production |
+| L24 | `well-architected-and-capstone` | azure-well-architected-framework, cloud-adoption-framework, project-production-infrastructure, project-cafe-in-production |
 
-**23 chapters, 84 lessons**, 51 written.
+**23 chapters, 85 lessons**, 85 written.

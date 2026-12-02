@@ -1,0 +1,54 @@
+[
+  {
+    "term": "Azure Well-Architected Framework",
+    "aliases": [
+      "Well-Architected Framework",
+      "WAF pillars"
+    ],
+    "definition": "Microsoft's design framework for improving one workload, built on five pillars.",
+    "definedIn": "azure-well-architected-framework"
+  },
+  {
+    "term": "workload",
+    "aliases": [],
+    "definition": "The resources, code and data that together do one job, such as the café's ordering app.",
+    "definedIn": "azure-well-architected-framework"
+  },
+  {
+    "term": "Azure Well-Architected Review",
+    "aliases": [
+      "Well-Architected Review"
+    ],
+    "definition": "A free Microsoft Learn assessment that asks pillar questions about a workload and suggests improvements.",
+    "definedIn": "azure-well-architected-framework"
+  },
+  {
+    "term": "Azure landing zone",
+    "aliases": [
+      "landing zone",
+      "landing zones"
+    ],
+    "definition": "A prepared multi-subscription environment with governance, security and shared services, where workloads land.",
+    "definedIn": "cloud-adoption-framework"
+  },
+  {
+    "term": "platform landing zone",
+    "aliases": [],
+    "definition": "The central part of a landing zone: shared governance, security and resources for every workload.",
+    "definedIn": "cloud-adoption-framework"
+  },
+  {
+    "term": "workload landing zone",
+    "aliases": [],
+    "definition": "An environment where a workload team deploys its resources within the platform's guardrails.",
+    "definedIn": "cloud-adoption-framework"
+  },
+  {
+    "term": "adoption scenario",
+    "aliases": [
+      "adoption scenarios"
+    ],
+    "definition": "Cloud Adoption Framework guidance for a specific goal, such as migration, modernization or AI.",
+    "definedIn": "cloud-adoption-framework"
+  }
+]

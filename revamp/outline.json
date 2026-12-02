@@ -1242,6 +1242,16 @@
      "content": "The adoption journey and its methodologies; landing zones; how management groups, policies and naming fit together for a growing business."
     },
     {
+     "slug": "project-production-infrastructure",
+     "title": "Project: the café's production infrastructure",
+     "kind": "build",
+     "aliases": [],
+     "from": [
+      24
+     ],
+     "content": "Production as Bicep modules: a VNet, PostgreSQL with zone-redundant HA behind a private endpoint, Key Vault, a zone-redundant web app with VNet integration, a staging slot, autoscale and role assignments; preview with what-if and deploy."
+    },
+    {
      "slug": "project-cafe-in-production",
      "title": "Project: the café in production",
      "kind": "build",
@@ -1251,7 +1261,7 @@
      "from": [
       24
      ],
-     "content": "The whole app from Bicep modules: web app with slots and autoscale, PostgreSQL behind a private endpoint, Key Vault, managed identities, Application Insights and alerts, a policy, a budget, backups, and a GitHub workflow with OIDC; a Well-Architected review of the result."
+     "content": "Monitoring, an alert, an allowed-locations policy and a budget added in Bicep; the API creating its own table; a GitHub workflow with OIDC that deploys the files, refreshes Key Vault references and swaps the staging slot; a delete lock; a Well-Architected review of the result."
     }
    ]
   }
@@ -1507,6 +1517,7 @@
    "lessons": [
     "azure-well-architected-framework",
     "cloud-adoption-framework",
+    "project-production-infrastructure",
     "project-cafe-in-production"
    ]
   }

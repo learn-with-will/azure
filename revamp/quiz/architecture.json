@@ -1,0 +1,436 @@
+[
+  {
+    "id": "ar-01",
+    "topic": "architecture",
+    "lesson": "azure-well-architected-framework",
+    "type": "multiple-choice",
+    "prompt": "Which are pillars of the Azure Well-Architected Framework?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reliability"
+      },
+      {
+        "id": "b",
+        "text": "Security"
+      },
+      {
+        "id": "c",
+        "text": "Cost Optimization"
+      },
+      {
+        "id": "d",
+        "text": "Scalability Assurance"
+      },
+      {
+        "id": "e",
+        "text": "Operational Excellence"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "explanation": "The fifth is Performance Efficiency."
+  },
+  {
+    "id": "ar-02",
+    "topic": "architecture",
+    "lesson": "azure-well-architected-framework",
+    "type": "match-pair",
+    "prompt": "Match each café question to its pillar.",
+    "pairs": [
+      {
+        "left": "What if a zone fails?",
+        "right": "Reliability"
+      },
+      {
+        "left": "Are there secrets in code?",
+        "right": "Security"
+      },
+      {
+        "left": "Is anything running that nobody uses?",
+        "right": "Cost Optimization"
+      },
+      {
+        "left": "Can we deploy safely and see problems?",
+        "right": "Operational Excellence"
+      },
+      {
+        "left": "Does the API keep up at lunch?",
+        "right": "Performance Efficiency"
+      }
+    ],
+    "explanation": "Each pillar becomes questions about your own workload."
+  },
+  {
+    "id": "ar-03",
+    "topic": "architecture",
+    "lesson": "azure-well-architected-framework",
+    "type": "single-choice",
+    "prompt": "Adding a second region raises availability. What does it usually cost?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing"
+      },
+      {
+        "id": "b",
+        "text": "More money: reliability traded against cost"
+      },
+      {
+        "id": "c",
+        "text": "Security"
+      },
+      {
+        "id": "d",
+        "text": "Performance"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Design decisions must be balanced across the pillars."
+  },
+  {
+    "id": "ar-04",
+    "topic": "architecture",
+    "lesson": "azure-well-architected-framework",
+    "type": "single-choice",
+    "prompt": "Which tool analyzes your actual resources and groups recommendations by the same pillars?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Azure Advisor"
+      },
+      {
+        "id": "b",
+        "text": "Azure Policy"
+      },
+      {
+        "id": "c",
+        "text": "Bicep linter"
+      },
+      {
+        "id": "d",
+        "text": "Cost analysis"
+      }
+    ],
+    "answer": "a",
+    "explanation": "The Well-Architected Review asks questions; Advisor looks at what's deployed."
+  },
+  {
+    "id": "ar-05",
+    "topic": "architecture",
+    "lesson": "cloud-adoption-framework",
+    "type": "single-choice",
+    "prompt": "What is the Cloud Adoption Framework for, compared with the Well-Architected Framework?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One workload's design"
+      },
+      {
+        "id": "b",
+        "text": "The whole organization's use of Azure"
+      },
+      {
+        "id": "c",
+        "text": "Only migrations"
+      },
+      {
+        "id": "d",
+        "text": "Only security"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft points teams wanting centralized controls across many workloads to the CAF."
+  },
+  {
+    "id": "ar-06",
+    "topic": "architecture",
+    "lesson": "cloud-adoption-framework",
+    "type": "multiple-choice",
+    "prompt": "Which are foundation areas in Microsoft's current Cloud Adoption Framework overview?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strategy"
+      },
+      {
+        "id": "b",
+        "text": "Governance"
+      },
+      {
+        "id": "c",
+        "text": "Management"
+      },
+      {
+        "id": "d",
+        "text": "Load testing"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "The six are strategy, planning, architecture (Ready), governance, security and management."
+  },
+  {
+    "id": "ar-07",
+    "topic": "architecture",
+    "lesson": "cloud-adoption-framework",
+    "type": "single-choice",
+    "prompt": "What are the two parts of an Azure landing zone?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dev and prod"
+      },
+      {
+        "id": "b",
+        "text": "Platform landing zone and workload landing zones"
+      },
+      {
+        "id": "c",
+        "text": "Hub and spoke"
+      },
+      {
+        "id": "d",
+        "text": "Portal and CLI"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The platform holds shared governance, security and resources; workloads land inside its guardrails."
+  },
+  {
+    "id": "ar-08",
+    "topic": "architecture",
+    "lesson": "cloud-adoption-framework",
+    "type": "single-choice",
+    "prompt": "Where should the café assign its allowed-regions policy so every subscription gets it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "On each resource"
+      },
+      {
+        "id": "b",
+        "text": "At the management group above the subscriptions"
+      },
+      {
+        "id": "c",
+        "text": "In each Bicep file"
+      },
+      {
+        "id": "d",
+        "text": "In Entra ID"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A rule set at a management group applies to everything below it."
+  },
+  {
+    "id": "ar-09",
+    "topic": "architecture",
+    "lesson": "project-production-infrastructure",
+    "type": "single-choice",
+    "prompt": "In the project, how does the web app reach a database with public access disabled?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Through a firewall rule"
+      },
+      {
+        "id": "b",
+        "text": "VNet integration and a private endpoint with a private DNS zone"
+      },
+      {
+        "id": "c",
+        "text": "Through Front Door"
+      },
+      {
+        "id": "d",
+        "text": "It can't"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Private traffic goes into the VNet; the linked zone resolves the server's name to the endpoint."
+  },
+  {
+    "id": "ar-10",
+    "topic": "architecture",
+    "lesson": "project-cafe-in-production",
+    "type": "single-choice",
+    "prompt": "Why does the API create its table at startup?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's faster"
+      },
+      {
+        "id": "b",
+        "text": "Nobody can run psql against a database with no public access"
+      },
+      {
+        "id": "c",
+        "text": "Bicep can't create databases"
+      },
+      {
+        "id": "d",
+        "text": "PostgreSQL requires it"
+      }
+    ],
+    "answer": "b",
+    "explanation": "CREATE TABLE IF NOT EXISTS makes it safe on every start."
+  },
+  {
+    "id": "ar-11",
+    "topic": "architecture",
+    "lesson": "project-cafe-in-production",
+    "type": "single-choice",
+    "prompt": "Why does the production workflow refresh the Key Vault references after deploying the Bicep files?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To rotate the password"
+      },
+      {
+        "id": "b",
+        "text": "The app was created before its identity could read the vault, and references refresh only every 24 hours"
+      },
+      {
+        "id": "c",
+        "text": "To swap slots"
+      },
+      {
+        "id": "d",
+        "text": "GitHub requires it"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Lesson 14.2 used the same refresh request."
+  },
+  {
+    "id": "ar-12",
+    "topic": "architecture",
+    "lesson": "project-cafe-in-production",
+    "type": "single-choice",
+    "prompt": "Which extra role does the pipeline identity need to create the policy assignment?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reader"
+      },
+      {
+        "id": "b",
+        "text": "Resource Policy Contributor"
+      },
+      {
+        "id": "c",
+        "text": "Key Vault Secrets User"
+      },
+      {
+        "id": "d",
+        "text": "Storage Blob Data Reader"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Contributor excludes Microsoft.Authorization writes; RBAC Administrator covers only role assignments."
+  },
+  {
+    "id": "ar-13",
+    "topic": "architecture",
+    "lesson": "project-production-infrastructure",
+    "type": "single-choice",
+    "prompt": "Why does the production plan use Premium v3 with two instances instead of Basic?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Basic can't run Node.js"
+      },
+      {
+        "id": "b",
+        "text": "Zone redundancy needs Premium v2 to v4 and at least two instances"
+      },
+      {
+        "id": "c",
+        "text": "Slots need Premium"
+      },
+      {
+        "id": "d",
+        "text": "Autoscale needs four instances"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Zone redundancy spreads the instances across availability zones, so it needs at least two."
+  },
+  {
+    "id": "ar-14",
+    "topic": "architecture",
+    "lesson": "project-production-infrastructure",
+    "type": "single-choice",
+    "prompt": "How does the database password reach the deployment without being written in a file?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's in main.bicep"
+      },
+      {
+        "id": "b",
+        "text": "readEnvironmentVariable in the parameter file reads it from PG_PASSWORD"
+      },
+      {
+        "id": "c",
+        "text": "GitHub generates it"
+      },
+      {
+        "id": "d",
+        "text": "Key Vault creates it"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The @secure() parameter then passes it to the server and the vault secret."
+  },
+  {
+    "id": "ar-15",
+    "topic": "architecture",
+    "lesson": "project-production-infrastructure",
+    "type": "single-choice",
+    "prompt": "Why does the readers module take an array of principal IDs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Arrays are faster"
+      },
+      {
+        "id": "b",
+        "text": "Both the web app and its staging slot need the same roles, and a for expression makes one assignment per identity"
+      },
+      {
+        "id": "c",
+        "text": "Bicep can't take strings"
+      },
+      {
+        "id": "d",
+        "text": "To assign Owner"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The slot has its own identity, so it needs its own role assignments."
+  },
+  {
+    "id": "ar-16",
+    "topic": "architecture",
+    "lesson": "project-cafe-in-production",
+    "type": "fill-blank",
+    "prompt": "Before deleting the production group, you must first remove its ____ lock.",
+    "answer": [
+      "CanNotDelete",
+      "delete",
+      "CanNotDelete lock"
+    ],
+    "explanation": "A CanNotDelete lock blocks deleting the group and everything in it."
+  }
+]

@@ -6116,5 +6116,3576 @@
       "Reader"
     ],
     "explanation": "Each role sits on one resource, with only the access needed."
+  },
+  {
+    "id": "ct-01",
+    "topic": "containers",
+    "lesson": "containers-on-azure",
+    "type": "match-pair",
+    "prompt": "Match each service to what it is.",
+    "pairs": [
+      {
+        "left": "Container Instances",
+        "right": "One container group, no orchestration"
+      },
+      {
+        "left": "Container Apps",
+        "right": "Serverless apps on managed Kubernetes"
+      },
+      {
+        "left": "AKS",
+        "right": "Managed Kubernetes with your own node pools"
+      },
+      {
+        "left": "Web App for Containers",
+        "right": "App Service running your image"
+      }
+    ],
+    "explanation": "From the least to the most control: ACI and App Service, Container Apps, AKS."
+  },
+  {
+    "id": "ct-02",
+    "topic": "containers",
+    "lesson": "containers-on-azure",
+    "type": "single-choice",
+    "prompt": "The café wants its one small HTTP API to scale with traffic and drop to nothing at night. Which service fits best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AKS"
+      },
+      {
+        "id": "b",
+        "text": "Azure Container Apps"
+      },
+      {
+        "id": "c",
+        "text": "Container Instances"
+      },
+      {
+        "id": "d",
+        "text": "A virtual machine"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Container Apps has HTTP ingress, scale rules and scale to zero, without a cluster to run."
+  },
+  {
+    "id": "ct-03",
+    "topic": "containers",
+    "lesson": "containers-on-azure",
+    "type": "single-choice",
+    "prompt": "Which requirement points to AKS rather than Container Apps?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An HTTPS address"
+      },
+      {
+        "id": "b",
+        "text": "Kubernetes network policies between many components"
+      },
+      {
+        "id": "c",
+        "text": "Scaling to zero"
+      },
+      {
+        "id": "d",
+        "text": "Pulling from ACR"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft's guide notes deny-by-default network controls between components as an AKS-only feature."
+  },
+  {
+    "id": "ct-04",
+    "topic": "containers",
+    "lesson": "azure-container-registry",
+    "type": "single-choice",
+    "prompt": "What does az acr build do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Builds the Dockerfile in Azure and pushes the image to the registry"
+      },
+      {
+        "id": "b",
+        "text": "Creates a registry"
+      },
+      {
+        "id": "c",
+        "text": "Runs the container"
+      },
+      {
+        "id": "d",
+        "text": "Scans the image"
+      }
+    ],
+    "answer": "a",
+    "explanation": "It uses ACR Tasks, so no local Docker is needed."
+  },
+  {
+    "id": "ct-05",
+    "topic": "containers",
+    "lesson": "azure-container-registry",
+    "type": "single-choice",
+    "prompt": "Which ACR tier adds geo-replication and private endpoints?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Basic"
+      },
+      {
+        "id": "b",
+        "text": "Standard"
+      },
+      {
+        "id": "c",
+        "text": "Premium"
+      },
+      {
+        "id": "d",
+        "text": "Free"
+      }
+    ],
+    "answer": "c",
+    "explanation": "All tiers share the same APIs; Premium adds these features and more throughput."
+  },
+  {
+    "id": "ct-06",
+    "topic": "containers",
+    "lesson": "azure-container-registry",
+    "type": "single-choice",
+    "prompt": "How should Container Apps pull a private image from ACR?",
+    "options": [
+      {
+        "id": "a",
+        "text": "With the admin account"
+      },
+      {
+        "id": "b",
+        "text": "With a managed identity that has AcrPull"
+      },
+      {
+        "id": "c",
+        "text": "With a public registry"
+      },
+      {
+        "id": "d",
+        "text": "With a SAS token"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The admin account is off by default and meant for a single user, mainly for testing."
+  },
+  {
+    "id": "ct-07",
+    "topic": "containers",
+    "lesson": "azure-container-registry",
+    "type": "fill-blank",
+    "prompt": "The full name of the café's image is <registry>.____.io/cafe-api:1.0.",
+    "answer": [
+      "azurecr"
+    ],
+    "explanation": "The registry name becomes its login server, <name>.azurecr.io."
+  },
+  {
+    "id": "ct-08",
+    "topic": "containers",
+    "lesson": "azure-container-instances",
+    "type": "single-choice",
+    "prompt": "What kind of identity must Container Instances use to pull from ACR?",
+    "options": [
+      {
+        "id": "a",
+        "text": "System-assigned"
+      },
+      {
+        "id": "b",
+        "text": "User-assigned"
+      },
+      {
+        "id": "c",
+        "text": "The admin account only"
+      },
+      {
+        "id": "d",
+        "text": "None; ACR is public"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft states system-assigned identities aren't supported for ACI image pulls."
+  },
+  {
+    "id": "ct-09",
+    "topic": "containers",
+    "lesson": "azure-container-instances",
+    "type": "match-pair",
+    "prompt": "Match each restart policy to what happens when the process exits.",
+    "pairs": [
+      {
+        "left": "Always",
+        "right": "Restart it (the default)"
+      },
+      {
+        "left": "OnFailure",
+        "right": "Restart only after an error"
+      },
+      {
+        "left": "Never",
+        "right": "Don't restart a clean exit"
+      }
+    ],
+    "explanation": "Servers use Always; one-off jobs use OnFailure or Never."
+  },
+  {
+    "id": "ct-10",
+    "topic": "containers",
+    "lesson": "azure-container-instances",
+    "type": "single-choice",
+    "prompt": "The café's container is up but unreachable on port 3000. What's the likely cause?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The image is private"
+      },
+      {
+        "id": "b",
+        "text": "--ports wasn't set, so only the default 80 is open"
+      },
+      {
+        "id": "c",
+        "text": "The restart policy is Always"
+      },
+      {
+        "id": "d",
+        "text": "ACI needs AKS"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Open the port the app listens on."
+  },
+  {
+    "id": "ct-11",
+    "topic": "containers",
+    "lesson": "azure-container-apps",
+    "type": "single-choice",
+    "prompt": "In Container Apps, which change creates a new revision?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Turning ingress on"
+      },
+      {
+        "id": "b",
+        "text": "Changing a secret value"
+      },
+      {
+        "id": "c",
+        "text": "Changing the container image"
+      },
+      {
+        "id": "d",
+        "text": "Switching the revision mode"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Image, container settings and scale rules are revision-scope; ingress, secrets and revision mode are app-wide."
+  },
+  {
+    "id": "ct-12",
+    "topic": "containers",
+    "lesson": "azure-container-apps",
+    "type": "single-choice",
+    "prompt": "What are Container Apps' default minimum and maximum replicas?",
+    "options": [
+      {
+        "id": "a",
+        "text": "0 and 10"
+      },
+      {
+        "id": "b",
+        "text": "1 and 5"
+      },
+      {
+        "id": "c",
+        "text": "1 and 10"
+      },
+      {
+        "id": "d",
+        "text": "0 and 1,000"
+      }
+    ],
+    "answer": "a",
+    "explanation": "With no scale rule, an HTTP rule scales between 0 and 10 replicas."
+  },
+  {
+    "id": "ct-13",
+    "topic": "containers",
+    "lesson": "azure-container-apps",
+    "type": "single-choice",
+    "prompt": "Why should an app without ingress set a minimum of 1 or a scale rule?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Otherwise it can scale to zero with nothing to wake it"
+      },
+      {
+        "id": "b",
+        "text": "It can't start otherwise"
+      },
+      {
+        "id": "c",
+        "text": "Ingress is required for logs"
+      },
+      {
+        "id": "d",
+        "text": "Revisions need it"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Microsoft warns that such an app scales to zero and has no way of starting back up."
+  },
+  {
+    "id": "ct-14",
+    "topic": "containers",
+    "lesson": "azure-container-apps",
+    "type": "single-choice",
+    "prompt": "What does KEDA do in Container Apps?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Encrypts traffic"
+      },
+      {
+        "id": "b",
+        "text": "Drives event-based scaling of replicas"
+      },
+      {
+        "id": "c",
+        "text": "Stores images"
+      },
+      {
+        "id": "d",
+        "text": "Runs Dapr"
+      }
+    ],
+    "answer": "b",
+    "explanation": "KEDA scale rules watch HTTP, TCP, CPU, memory or event sources such as queues."
+  },
+  {
+    "id": "ct-15",
+    "topic": "containers",
+    "lesson": "azure-kubernetes-service",
+    "type": "single-choice",
+    "prompt": "In AKS, who runs the control plane (API server, etcd, scheduler)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "You, on your own VMs"
+      },
+      {
+        "id": "b",
+        "text": "Azure"
+      },
+      {
+        "id": "c",
+        "text": "The Kubernetes community"
+      },
+      {
+        "id": "d",
+        "text": "Container Apps"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The node pools, their sizes and upgrades remain yours, unless you use AKS Automatic."
+  },
+  {
+    "id": "ct-16",
+    "topic": "containers",
+    "lesson": "azure-kubernetes-service",
+    "type": "single-choice",
+    "prompt": "Which network model does Microsoft recommend for most new AKS clusters?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Kubenet"
+      },
+      {
+        "id": "b",
+        "text": "Azure CNI Overlay"
+      },
+      {
+        "id": "c",
+        "text": "Azure CNI Node Subnet"
+      },
+      {
+        "id": "d",
+        "text": "No networking"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Kubenet is legacy and retires on 31 March 2028."
+  },
+  {
+    "id": "ct-17",
+    "topic": "containers",
+    "lesson": "azure-kubernetes-service",
+    "type": "single-choice",
+    "prompt": "Which AKS pricing tier has no financially backed uptime SLA?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Free"
+      },
+      {
+        "id": "b",
+        "text": "Standard"
+      },
+      {
+        "id": "c",
+        "text": "Premium"
+      },
+      {
+        "id": "d",
+        "text": "Automatic"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Standard adds an uptime SLA; Premium adds long-term support."
+  },
+  {
+    "id": "cs-01",
+    "topic": "azure-cosmos-db",
+    "lesson": "azure-cosmos-db",
+    "type": "ordering",
+    "prompt": "Put Cosmos DB's resources in order, from the outermost.",
+    "items": [
+      {
+        "id": "s2",
+        "text": "Database"
+      },
+      {
+        "id": "s4",
+        "text": "Item"
+      },
+      {
+        "id": "s1",
+        "text": "Account"
+      },
+      {
+        "id": "s3",
+        "text": "Container"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "explanation": "An account holds databases, a database holds containers, a container holds JSON items."
+  },
+  {
+    "id": "cs-02",
+    "topic": "azure-cosmos-db",
+    "lesson": "azure-cosmos-db",
+    "type": "single-choice",
+    "prompt": "Roughly what does reading one 1 KB item by its ID and partition key cost?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1 RU"
+      },
+      {
+        "id": "b",
+        "text": "10 RU"
+      },
+      {
+        "id": "c",
+        "text": "100 RU"
+      },
+      {
+        "id": "d",
+        "text": "Nothing"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Microsoft's reference point; writes and queries cost more."
+  },
+  {
+    "id": "cs-03",
+    "topic": "azure-cosmos-db",
+    "lesson": "azure-cosmos-db",
+    "type": "match-pair",
+    "prompt": "Match each throughput mode to the traffic it suits.",
+    "pairs": [
+      {
+        "left": "Provisioned",
+        "right": "Steady, predictable traffic"
+      },
+      {
+        "left": "Autoscale",
+        "right": "Busy hours and quiet nights"
+      },
+      {
+        "left": "Serverless",
+        "right": "Light, intermittent traffic"
+      }
+    ],
+    "explanation": "Provisioned is billed for what you set; serverless for what you use."
+  },
+  {
+    "id": "cs-04",
+    "topic": "azure-cosmos-db",
+    "lesson": "azure-cosmos-db",
+    "type": "single-choice",
+    "prompt": "Between which values does an autoscale container with a maximum of 4,000 RU/s scale?",
+    "options": [
+      {
+        "id": "a",
+        "text": "0 and 4,000"
+      },
+      {
+        "id": "b",
+        "text": "400 and 4,000"
+      },
+      {
+        "id": "c",
+        "text": "1,000 and 4,000"
+      },
+      {
+        "id": "d",
+        "text": "100 and 4,000"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Autoscale scales between 10% of the maximum and the maximum."
+  },
+  {
+    "id": "cs-05",
+    "topic": "azure-cosmos-db",
+    "lesson": "azure-cosmos-db",
+    "type": "single-choice",
+    "prompt": "Which is true of a serverless Cosmos DB account?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It can't run in more than one region"
+      },
+      {
+        "id": "b",
+        "text": "It needs RU/s set per container"
+      },
+      {
+        "id": "c",
+        "text": "It supports unlimited regions"
+      },
+      {
+        "id": "d",
+        "text": "It has a 1,000 RU/s minimum"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Serverless accounts run in a single region only."
+  },
+  {
+    "id": "cs-06",
+    "topic": "azure-cosmos-db",
+    "lesson": "azure-cosmos-db",
+    "type": "single-choice",
+    "prompt": "What status does Cosmos DB return when requests exceed the available RU/s?",
+    "options": [
+      {
+        "id": "a",
+        "text": "404"
+      },
+      {
+        "id": "b",
+        "text": "429"
+      },
+      {
+        "id": "c",
+        "text": "500"
+      },
+      {
+        "id": "d",
+        "text": "503"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The SDKs retry automatically; sustained 429s mean too little or unevenly used throughput."
+  },
+  {
+    "id": "cs-07",
+    "topic": "azure-cosmos-db",
+    "lesson": "partition-keys",
+    "type": "single-choice",
+    "prompt": "Why is /shopId a poor partition key for the café's stamps?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shop names are too long"
+      },
+      {
+        "id": "b",
+        "text": "Only three values, so few partitions and hot spots"
+      },
+      {
+        "id": "c",
+        "text": "It changes often"
+      },
+      {
+        "id": "d",
+        "text": "It isn't a string"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Low-cardinality keys concentrate storage and requests."
+  },
+  {
+    "id": "cs-08",
+    "topic": "azure-cosmos-db",
+    "lesson": "partition-keys",
+    "type": "single-choice",
+    "prompt": "What is the storage limit of one logical partition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "20 GB"
+      },
+      {
+        "id": "b",
+        "text": "50 GB"
+      },
+      {
+        "id": "c",
+        "text": "10 GB"
+      },
+      {
+        "id": "d",
+        "text": "Unlimited"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Physical partitions hold up to 50 GB; hierarchical keys help when one value could exceed 20 GB."
+  },
+  {
+    "id": "cs-09",
+    "topic": "azure-cosmos-db",
+    "lesson": "partition-keys",
+    "type": "single-choice",
+    "prompt": "The café chose the wrong partition key. How is it changed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Update the container's key"
+      },
+      {
+        "id": "b",
+        "text": "Move the data to a new container with the new key"
+      },
+      {
+        "id": "c",
+        "text": "Change it in the portal"
+      },
+      {
+        "id": "d",
+        "text": "It changes automatically"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A partition key can't be changed in place."
+  },
+  {
+    "id": "cs-10",
+    "topic": "azure-cosmos-db",
+    "lesson": "partition-keys",
+    "type": "multiple-choice",
+    "prompt": "Which make a good partition key?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Many distinct values"
+      },
+      {
+        "id": "b",
+        "text": "Even spread of storage and requests"
+      },
+      {
+        "id": "c",
+        "text": "Used in the most common queries"
+      },
+      {
+        "id": "d",
+        "text": "A value that changes over time"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Partition key values can't be updated in place."
+  },
+  {
+    "id": "cs-11",
+    "topic": "azure-cosmos-db",
+    "lesson": "consistency-and-global-distribution",
+    "type": "single-choice",
+    "prompt": "Which consistency level does Microsoft call the most widely used?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strong"
+      },
+      {
+        "id": "b",
+        "text": "Bounded staleness"
+      },
+      {
+        "id": "c",
+        "text": "Session"
+      },
+      {
+        "id": "d",
+        "text": "Eventual"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Session guarantees read-your-writes within a client session."
+  },
+  {
+    "id": "cs-12",
+    "topic": "azure-cosmos-db",
+    "lesson": "consistency-and-global-distribution",
+    "type": "ordering",
+    "prompt": "Put the consistency levels in order, from strongest to weakest.",
+    "items": [
+      {
+        "id": "s2",
+        "text": "Bounded staleness"
+      },
+      {
+        "id": "s4",
+        "text": "Consistent prefix"
+      },
+      {
+        "id": "s1",
+        "text": "Strong"
+      },
+      {
+        "id": "s3",
+        "text": "Session"
+      },
+      {
+        "id": "s5",
+        "text": "Eventual"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "explanation": "Each step trades freshness for latency, availability and cost."
+  },
+  {
+    "id": "cs-13",
+    "topic": "azure-cosmos-db",
+    "lesson": "consistency-and-global-distribution",
+    "type": "single-choice",
+    "prompt": "Which can't be combined?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Session and multiple regions"
+      },
+      {
+        "id": "b",
+        "text": "Strong and multi-region writes"
+      },
+      {
+        "id": "c",
+        "text": "Eventual and autoscale"
+      },
+      {
+        "id": "d",
+        "text": "Bounded staleness and one region"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Multi-region write accounts can't use Strong consistency."
+  },
+  {
+    "id": "cs-14",
+    "topic": "azure-cosmos-db",
+    "lesson": "consistency-and-global-distribution",
+    "type": "single-choice",
+    "prompt": "Two regions update the same item at once. What happens by default?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both writes fail"
+      },
+      {
+        "id": "b",
+        "text": "Last Write Wins, by the _ts timestamp"
+      },
+      {
+        "id": "c",
+        "text": "A merge procedure runs"
+      },
+      {
+        "id": "d",
+        "text": "The item is deleted"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A custom merge procedure is a NoSQL-only option set when the container is created."
+  },
+  {
+    "id": "mo-01",
+    "topic": "monitoring",
+    "lesson": "azure-monitor",
+    "type": "match-pair",
+    "prompt": "Match each kind of data to what it is.",
+    "pairs": [
+      {
+        "left": "Metrics",
+        "right": "Numbers collected at regular intervals"
+      },
+      {
+        "left": "Logs",
+        "right": "Records with many fields, queried with KQL"
+      },
+      {
+        "left": "Activity log",
+        "right": "Management operations on resources, and who did them"
+      }
+    ],
+    "explanation": "Metrics suit charts and fast alerts; logs suit searching for causes."
+  },
+  {
+    "id": "mo-02",
+    "topic": "monitoring",
+    "lesson": "azure-monitor",
+    "type": "single-choice",
+    "prompt": "Which data does Azure collect without any setup?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Resource logs"
+      },
+      {
+        "id": "b",
+        "text": "Platform metrics and the activity log"
+      },
+      {
+        "id": "c",
+        "text": "Application Insights requests"
+      },
+      {
+        "id": "d",
+        "text": "Console output"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Resource logs need a diagnostic setting; Application Insights needs instrumentation."
+  },
+  {
+    "id": "mo-03",
+    "topic": "monitoring",
+    "lesson": "azure-monitor",
+    "type": "match-pair",
+    "prompt": "Match each part of Azure Service Health to what it shows.",
+    "pairs": [
+      {
+        "left": "Azure status",
+        "right": "Outages for everyone, everywhere"
+      },
+      {
+        "left": "Service Health",
+        "right": "Issues in the services and regions you use"
+      },
+      {
+        "left": "Resource Health",
+        "right": "The health of one resource"
+      }
+    ],
+    "explanation": "Service Health alerts bring the news to you by e-mail."
+  },
+  {
+    "id": "mo-04",
+    "topic": "monitoring",
+    "lesson": "azure-monitor",
+    "type": "multiple-choice",
+    "prompt": "Which are Azure Advisor recommendation categories?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reliability"
+      },
+      {
+        "id": "b",
+        "text": "Cost"
+      },
+      {
+        "id": "c",
+        "text": "Operational excellence"
+      },
+      {
+        "id": "d",
+        "text": "Popularity"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "The five categories are reliability, security, performance, cost and operational excellence, matching the Well-Architected pillars."
+  },
+  {
+    "id": "mo-05",
+    "topic": "monitoring",
+    "lesson": "azure-monitor",
+    "type": "single-choice",
+    "prompt": "What does the Advisor score measure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The café's uptime"
+      },
+      {
+        "id": "b",
+        "text": "How closely assessed resources follow Advisor's recommendations, as a percentage"
+      },
+      {
+        "id": "c",
+        "text": "The monthly bill"
+      },
+      {
+        "id": "d",
+        "text": "The number of alerts"
+      }
+    ],
+    "answer": "b",
+    "explanation": "There's an overall score and one per category, tracked over time."
+  },
+  {
+    "id": "mo-06",
+    "topic": "monitoring",
+    "lesson": "log-analytics",
+    "type": "single-choice",
+    "prompt": "The café created a workspace, but AppServiceHTTPLogs stays empty. What's missing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A diagnostic setting on the web app"
+      },
+      {
+        "id": "b",
+        "text": "A budget"
+      },
+      {
+        "id": "c",
+        "text": "An action group"
+      },
+      {
+        "id": "d",
+        "text": "A KQL licence"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Resource logs are only collected when a diagnostic setting sends them somewhere."
+  },
+  {
+    "id": "mo-07",
+    "topic": "monitoring",
+    "lesson": "log-analytics",
+    "type": "single-choice",
+    "prompt": "What does Log Analytics mainly charge for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The number of queries"
+      },
+      {
+        "id": "b",
+        "text": "Data ingested"
+      },
+      {
+        "id": "c",
+        "text": "The number of tables"
+      },
+      {
+        "id": "d",
+        "text": "Dashboards"
+      }
+    ],
+    "answer": "b",
+    "explanation": "31 days of analytics retention are included in the ingestion price."
+  },
+  {
+    "id": "mo-08",
+    "topic": "monitoring",
+    "lesson": "log-analytics",
+    "type": "fill-blank",
+    "prompt": "A resource can have up to ____ diagnostic settings.",
+    "answer": [
+      "five",
+      "5"
+    ],
+    "explanation": "Each setting has at most one destination of each type."
+  },
+  {
+    "id": "mo-09",
+    "topic": "monitoring",
+    "lesson": "kql",
+    "type": "ordering",
+    "prompt": "Put this KQL query's lines in a working order.",
+    "items": [
+      {
+        "id": "s2",
+        "text": "| where ScStatus >= 500"
+      },
+      {
+        "id": "s4",
+        "text": "| render timechart"
+      },
+      {
+        "id": "s1",
+        "text": "AppServiceHTTPLogs"
+      },
+      {
+        "id": "s3",
+        "text": "| summarize failures = count() by bin(TimeGenerated, 15m)"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "explanation": "Start with the table, filter, summarize, and render last."
+  },
+  {
+    "id": "mo-10",
+    "topic": "monitoring",
+    "lesson": "kql",
+    "type": "single-choice",
+    "prompt": "What does bin(TimeGenerated, 15m) do in a summarize?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deletes old rows"
+      },
+      {
+        "id": "b",
+        "text": "Groups rows into 15-minute slots"
+      },
+      {
+        "id": "c",
+        "text": "Waits 15 minutes"
+      },
+      {
+        "id": "d",
+        "text": "Sorts by time"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Without bin, every distinct timestamp would form its own group."
+  },
+  {
+    "id": "mo-11",
+    "topic": "monitoring",
+    "lesson": "kql",
+    "type": "single-choice",
+    "prompt": "Which operator picks the columns to show?",
+    "options": [
+      {
+        "id": "a",
+        "text": "where"
+      },
+      {
+        "id": "b",
+        "text": "project"
+      },
+      {
+        "id": "c",
+        "text": "summarize"
+      },
+      {
+        "id": "d",
+        "text": "render"
+      }
+    ],
+    "answer": "b",
+    "explanation": "where filters rows; project picks columns; extend adds them."
+  },
+  {
+    "id": "mo-12",
+    "topic": "monitoring",
+    "lesson": "application-insights",
+    "type": "single-choice",
+    "prompt": "Why must telemetry.js be loaded on the first line of server.js?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's alphabetical"
+      },
+      {
+        "id": "b",
+        "text": "The distro must hook into libraries such as http and pg before they load"
+      },
+      {
+        "id": "c",
+        "text": "Node.js requires it"
+      },
+      {
+        "id": "d",
+        "text": "To save memory"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Loaded too late, the libraries aren't instrumented."
+  },
+  {
+    "id": "mo-13",
+    "topic": "monitoring",
+    "lesson": "application-insights",
+    "type": "single-choice",
+    "prompt": "What links the request POST /orders to the INSERT it made?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The same operation ID"
+      },
+      {
+        "id": "b",
+        "text": "The same IP address"
+      },
+      {
+        "id": "c",
+        "text": "The same table"
+      },
+      {
+        "id": "d",
+        "text": "The same severity"
+      }
+    ],
+    "answer": "a",
+    "explanation": "That's distributed tracing: telemetry for one operation shares an ID."
+  },
+  {
+    "id": "mo-14",
+    "topic": "monitoring",
+    "lesson": "application-insights",
+    "type": "single-choice",
+    "prompt": "Where should the Application Insights connection string go for the web app?",
+    "options": [
+      {
+        "id": "a",
+        "text": "In server.js"
+      },
+      {
+        "id": "b",
+        "text": "In the APPLICATIONINSIGHTS_CONNECTION_STRING app setting"
+      },
+      {
+        "id": "c",
+        "text": "In the README"
+      },
+      {
+        "id": "d",
+        "text": "In a blob"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft recommends an environment variable for production; it differs per environment."
+  },
+  {
+    "id": "mo-15",
+    "topic": "monitoring",
+    "lesson": "alerts",
+    "type": "single-choice",
+    "prompt": "What does an action group do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Defines who is notified and what automation runs when an alert fires"
+      },
+      {
+        "id": "b",
+        "text": "Groups resources for billing"
+      },
+      {
+        "id": "c",
+        "text": "Stores logs"
+      },
+      {
+        "id": "d",
+        "text": "Scales the app"
+      }
+    ],
+    "answer": "a",
+    "explanation": "One action group can be reused by many alert rules."
+  },
+  {
+    "id": "mo-16",
+    "topic": "monitoring",
+    "lesson": "alerts",
+    "type": "single-choice",
+    "prompt": "A metric alert fired and the problem continues. Will it e-mail every minute?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, metric alerts are stateless"
+      },
+      {
+        "id": "b",
+        "text": "No, metric alerts are stateful by default and stay quiet until resolved"
+      },
+      {
+        "id": "c",
+        "text": "Only at severity 0"
+      },
+      {
+        "id": "d",
+        "text": "Only for logs"
+      }
+    ],
+    "answer": "b",
+    "explanation": "It's resolved when the condition isn't met for three consecutive checks."
+  },
+  {
+    "id": "mo-17",
+    "topic": "monitoring",
+    "lesson": "alerts",
+    "type": "single-choice",
+    "prompt": "Which rule best avoids alert fatigue for the café?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Alert on every CPU spike above 50%"
+      },
+      {
+        "id": "b",
+        "text": "Alert when more than three orders fail in 15 minutes"
+      },
+      {
+        "id": "c",
+        "text": "Alert on every request"
+      },
+      {
+        "id": "d",
+        "text": "Alert on every log line"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Alert on symptoms customers feel, with a window and a threshold."
+  },
+  {
+    "id": "ic-01",
+    "topic": "infrastructure-as-code",
+    "lesson": "infrastructure-as-code",
+    "type": "single-choice",
+    "prompt": "What does a declarative infrastructure file describe?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The commands to run, in order"
+      },
+      {
+        "id": "b",
+        "text": "The end state the resources should be in"
+      },
+      {
+        "id": "c",
+        "text": "Only the resource names"
+      },
+      {
+        "id": "d",
+        "text": "The cost of each resource"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Resource Manager compares the description with what exists and makes the changes."
+  },
+  {
+    "id": "ic-02",
+    "topic": "infrastructure-as-code",
+    "lesson": "infrastructure-as-code",
+    "type": "single-choice",
+    "prompt": "How does Bicep relate to ARM templates?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bicep replaced Resource Manager"
+      },
+      {
+        "id": "b",
+        "text": "A Bicep file is converted into an ARM JSON template for deployment"
+      },
+      {
+        "id": "c",
+        "text": "Bicep only works with Terraform"
+      },
+      {
+        "id": "d",
+        "text": "ARM templates compile to Bicep"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft calls Bicep a transparent abstraction over ARM JSON templates."
+  },
+  {
+    "id": "ic-03",
+    "topic": "infrastructure-as-code",
+    "lesson": "infrastructure-as-code",
+    "type": "single-choice",
+    "prompt": "The café deploys the same Bicep file twice with no changes. What happens the second time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A second copy of every resource"
+      },
+      {
+        "id": "b",
+        "text": "An 'already exists' error"
+      },
+      {
+        "id": "c",
+        "text": "The resources stay as they are"
+      },
+      {
+        "id": "d",
+        "text": "Everything is deleted and recreated"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Bicep deployments are idempotent."
+  },
+  {
+    "id": "ic-04",
+    "topic": "infrastructure-as-code",
+    "lesson": "infrastructure-as-code",
+    "type": "single-choice",
+    "prompt": "Which is true of Terraform but not of Bicep?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's declarative"
+      },
+      {
+        "id": "b",
+        "text": "It keeps a state file that must be stored and secured"
+      },
+      {
+        "id": "c",
+        "text": "It can deploy Azure resources"
+      },
+      {
+        "id": "d",
+        "text": "It supports modules"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Bicep has no state file; Azure itself is the source of truth."
+  },
+  {
+    "id": "ic-05",
+    "topic": "infrastructure-as-code",
+    "lesson": "bicep-files",
+    "type": "match-pair",
+    "prompt": "Match each Bicep keyword to its job.",
+    "pairs": [
+      {
+        "left": "param",
+        "right": "A value passed in at deployment"
+      },
+      {
+        "left": "var",
+        "right": "A value computed in the file"
+      },
+      {
+        "left": "resource",
+        "right": "Something to deploy"
+      },
+      {
+        "left": "output",
+        "right": "A value returned after deployment"
+      }
+    ],
+    "explanation": "Elements can appear in any order in the file."
+  },
+  {
+    "id": "ic-06",
+    "topic": "infrastructure-as-code",
+    "lesson": "bicep-files",
+    "type": "single-choice",
+    "prompt": "Why does the café's file use uniqueString(resourceGroup().id) in names?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's random each time"
+      },
+      {
+        "id": "b",
+        "text": "It's a stable 13-character hash, the same for the same resource group"
+      },
+      {
+        "id": "c",
+        "text": "It's required by Azure"
+      },
+      {
+        "id": "d",
+        "text": "It encrypts the name"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Names stay the same between deployments but differ between groups."
+  },
+  {
+    "id": "ic-07",
+    "topic": "infrastructure-as-code",
+    "lesson": "bicep-files",
+    "type": "single-choice",
+    "prompt": "What does @allowed(['dev', 'prod']) above a parameter do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sets a default"
+      },
+      {
+        "id": "b",
+        "text": "Rejects any value other than dev or prod"
+      },
+      {
+        "id": "c",
+        "text": "Marks the value as secret"
+      },
+      {
+        "id": "d",
+        "text": "Creates two deployments"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Decorators add rules or documentation to parameters."
+  },
+  {
+    "id": "ic-08",
+    "topic": "infrastructure-as-code",
+    "lesson": "bicep-files",
+    "type": "single-choice",
+    "prompt": "`az bicep build` warns BCP089 that a property \"is not allowed\". What usually caused it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An old CLI"
+      },
+      {
+        "id": "b",
+        "text": "A misspelled property name"
+      },
+      {
+        "id": "c",
+        "text": "A missing resource group"
+      },
+      {
+        "id": "d",
+        "text": "A secret in a parameter"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Bicep checks property names against the resource type and suggests the right one."
+  },
+  {
+    "id": "ic-09",
+    "topic": "infrastructure-as-code",
+    "lesson": "bicep-files",
+    "type": "fill-blank",
+    "prompt": "A parameter for a password should have the @____() decorator, so its value isn't logged.",
+    "answer": [
+      "secure"
+    ],
+    "explanation": "Secure values aren't saved to the deployment history."
+  },
+  {
+    "id": "ic-10",
+    "topic": "infrastructure-as-code",
+    "lesson": "bicep-deployments",
+    "type": "single-choice",
+    "prompt": "Why doesn't the deployment command pass --template-file with main.dev.bicepparam?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's optional and slow"
+      },
+      {
+        "id": "b",
+        "text": "The using line already names the Bicep file; passing both is an error"
+      },
+      {
+        "id": "c",
+        "text": "Parameter files can't be used with Bicep"
+      },
+      {
+        "id": "d",
+        "text": "The CLI finds the newest file"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A .bicepparam file links to its Bicep file with using."
+  },
+  {
+    "id": "ic-11",
+    "topic": "infrastructure-as-code",
+    "lesson": "bicep-deployments",
+    "type": "single-choice",
+    "prompt": "What does the what-if operation do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deploys and rolls back"
+      },
+      {
+        "id": "b",
+        "text": "Predicts creates, modifications and deletions without changing anything"
+      },
+      {
+        "id": "c",
+        "text": "Estimates the monthly cost"
+      },
+      {
+        "id": "d",
+        "text": "Checks the café's budget"
+      }
+    ],
+    "answer": "b",
+    "explanation": "--confirm-with-what-if shows the preview and asks before deploying."
+  },
+  {
+    "id": "ic-12",
+    "topic": "infrastructure-as-code",
+    "lesson": "bicep-deployments",
+    "type": "single-choice",
+    "prompt": "In the default incremental mode, what happens to a resource in the group that isn't in the file?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's deleted"
+      },
+      {
+        "id": "b",
+        "text": "It's left alone"
+      },
+      {
+        "id": "c",
+        "text": "It's locked"
+      },
+      {
+        "id": "d",
+        "text": "It's moved to another group"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Complete mode deletes such resources; Microsoft recommends deployment stacks for deletions instead."
+  },
+  {
+    "id": "ic-13",
+    "topic": "infrastructure-as-code",
+    "lesson": "bicep-deployments",
+    "type": "single-choice",
+    "prompt": "In incremental mode, what happens to properties of a resource that you leave out of the file?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They stay as they were"
+      },
+      {
+        "id": "b",
+        "text": "They're reset to their defaults"
+      },
+      {
+        "id": "c",
+        "text": "They're copied from another resource"
+      },
+      {
+        "id": "d",
+        "text": "The deployment fails"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft warns that all properties are reapplied, so describe each resource completely."
+  },
+  {
+    "id": "ic-14",
+    "topic": "infrastructure-as-code",
+    "lesson": "bicep-modules",
+    "type": "single-choice",
+    "prompt": "How does a main file get a value out of a module?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Through a global variable"
+      },
+      {
+        "id": "b",
+        "text": "Through the module's outputs, as name.outputs.x"
+      },
+      {
+        "id": "c",
+        "text": "By reading the deployment history"
+      },
+      {
+        "id": "d",
+        "text": "Modules can't return values"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Using an output also tells Bicep to deploy the module first."
+  },
+  {
+    "id": "ic-15",
+    "topic": "infrastructure-as-code",
+    "lesson": "bicep-modules",
+    "type": "single-choice",
+    "prompt": "Why does the role assignment use guid(photos.id, principalId, roleId) as its name?",
+    "options": [
+      {
+        "id": "a",
+        "text": "GUIDs are shorter"
+      },
+      {
+        "id": "b",
+        "text": "The same inputs always give the same name, so a redeploy finds the existing assignment"
+      },
+      {
+        "id": "c",
+        "text": "Azure requires a random name"
+      },
+      {
+        "id": "d",
+        "text": "It hides the role"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A new random name would try to add a duplicate assignment."
+  },
+  {
+    "id": "ic-16",
+    "topic": "infrastructure-as-code",
+    "lesson": "bicep-modules",
+    "type": "single-choice",
+    "prompt": "What are Azure Verified Modules?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Community modules anyone can publish"
+      },
+      {
+        "id": "b",
+        "text": "Microsoft-owned, versioned modules in the public registry under br/public:avm"
+      },
+      {
+        "id": "c",
+        "text": "Templates in the portal"
+      },
+      {
+        "id": "d",
+        "text": "Terraform providers"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Pin a version tag so an update never surprises you."
+  },
+  {
+    "id": "ic-17",
+    "topic": "infrastructure-as-code",
+    "lesson": "bicep-modules",
+    "type": "single-choice",
+    "prompt": "How does the café share its own modules privately?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Email the files"
+      },
+      {
+        "id": "b",
+        "text": "Publish them to its container registry with az bicep publish and reference them with br:"
+      },
+      {
+        "id": "c",
+        "text": "Put them in a storage account's public container"
+      },
+      {
+        "id": "d",
+        "text": "Copy them into each repository"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Template specs are the alternative, and also work for JSON templates."
+  },
+  {
+    "id": "cd-01",
+    "topic": "ci-cd",
+    "lesson": "delivery-pipelines-on-azure",
+    "type": "match-pair",
+    "prompt": "Match each term to what it does.",
+    "pairs": [
+      {
+        "left": "Continuous integration",
+        "right": "Builds and tests every change"
+      },
+      {
+        "left": "Continuous delivery",
+        "right": "Deploys a tested build to each environment"
+      },
+      {
+        "left": "Approval",
+        "right": "A person's yes before production"
+      }
+    ],
+    "explanation": "CI catches mistakes early; CD delivers the result."
+  },
+  {
+    "id": "cd-02",
+    "topic": "ci-cd",
+    "lesson": "delivery-pipelines-on-azure",
+    "type": "single-choice",
+    "prompt": "How does an Azure Pipelines pipeline usually sign in to Azure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "With the azure/login action"
+      },
+      {
+        "id": "b",
+        "text": "Through a service connection, preferably using workload identity federation"
+      },
+      {
+        "id": "c",
+        "text": "With the owner's password"
+      },
+      {
+        "id": "d",
+        "text": "It can't"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft recommends workload identity federation for new service connections."
+  },
+  {
+    "id": "cd-03",
+    "topic": "ci-cd",
+    "lesson": "delivery-pipelines-on-azure",
+    "type": "single-choice",
+    "prompt": "Why does the café deploy its Bicep files and its API in the same pipeline?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's faster to type"
+      },
+      {
+        "id": "b",
+        "text": "They change together, so a new app setting exists before the app needs it"
+      },
+      {
+        "id": "c",
+        "text": "GitHub requires it"
+      },
+      {
+        "id": "d",
+        "text": "Bicep can't run alone"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Infrastructure first, then the app, for each environment."
+  },
+  {
+    "id": "cd-04",
+    "topic": "ci-cd",
+    "lesson": "workload-identity-federation",
+    "type": "single-choice",
+    "prompt": "What does a federated identity credential do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stores a client secret"
+      },
+      {
+        "id": "b",
+        "text": "Tells Entra ID which external tokens to trust, by issuer, audience and subject"
+      },
+      {
+        "id": "c",
+        "text": "Creates a GitHub account"
+      },
+      {
+        "id": "d",
+        "text": "Assigns a role"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A matching token from GitHub can be exchanged for an Azure access token."
+  },
+  {
+    "id": "cd-05",
+    "topic": "ci-cd",
+    "lesson": "workload-identity-federation",
+    "type": "single-choice",
+    "prompt": "What subject does a job on the main branch, with no environment, present?",
+    "options": [
+      {
+        "id": "a",
+        "text": "repo:cornercafe/cafe:environment:main"
+      },
+      {
+        "id": "b",
+        "text": "repo:cornercafe/cafe:ref:refs/heads/main"
+      },
+      {
+        "id": "c",
+        "text": "cornercafe/cafe"
+      },
+      {
+        "id": "d",
+        "text": "main"
+      }
+    ],
+    "answer": "b",
+    "explanation": "With an environment, the subject names the environment instead."
+  },
+  {
+    "id": "cd-06",
+    "topic": "ci-cd",
+    "lesson": "workload-identity-federation",
+    "type": "single-choice",
+    "prompt": "Which workflow permission lets a job request GitHub's OIDC token?",
+    "options": [
+      {
+        "id": "a",
+        "text": "contents: write"
+      },
+      {
+        "id": "b",
+        "text": "id-token: write"
+      },
+      {
+        "id": "c",
+        "text": "actions: read"
+      },
+      {
+        "id": "d",
+        "text": "deployments: write"
+      }
+    ],
+    "answer": "b",
+    "explanation": "GitHub notes it grants nothing beyond fetching the token."
+  },
+  {
+    "id": "cd-07",
+    "topic": "ci-cd",
+    "lesson": "workload-identity-federation",
+    "type": "single-choice",
+    "prompt": "The café's Bicep creates a role assignment. Why isn't Contributor enough for the pipeline's identity?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Contributor can't create resources"
+      },
+      {
+        "id": "b",
+        "text": "Contributor can't write role assignments"
+      },
+      {
+        "id": "c",
+        "text": "Contributor is for users only"
+      },
+      {
+        "id": "d",
+        "text": "Role assignments need Global Administrator"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The café adds Role Based Access Control Administrator on the same group."
+  },
+  {
+    "id": "cd-08",
+    "topic": "ci-cd",
+    "lesson": "workload-identity-federation",
+    "type": "single-choice",
+    "prompt": "Sign-in fails with AADSTS700213, no matching federated identity record. What's the likely fix?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Create a client secret"
+      },
+      {
+        "id": "b",
+        "text": "Make the credential's subject match the token's subject exactly, including case"
+      },
+      {
+        "id": "c",
+        "text": "Use Owner"
+      },
+      {
+        "id": "d",
+        "text": "Remove id-token: write"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The run log shows the real subject under Federated token details."
+  },
+  {
+    "id": "cd-09",
+    "topic": "ci-cd",
+    "lesson": "deployment-workflows",
+    "type": "single-choice",
+    "prompt": "What happens when a job references an environment with required reviewers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It runs, then asks for review"
+      },
+      {
+        "id": "b",
+        "text": "It waits until one reviewer approves, before running or reading the environment's secrets"
+      },
+      {
+        "id": "c",
+        "text": "It skips the environment"
+      },
+      {
+        "id": "d",
+        "text": "It deploys to dev instead"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Up to six people or teams can be listed; one approval is enough."
+  },
+  {
+    "id": "cd-10",
+    "topic": "ci-cd",
+    "lesson": "deployment-workflows",
+    "type": "single-choice",
+    "prompt": "Where does `environment:` go when deployment happens in a reusable workflow?",
+    "options": [
+      {
+        "id": "a",
+        "text": "On the calling job"
+      },
+      {
+        "id": "b",
+        "text": "On the job inside the reusable workflow"
+      },
+      {
+        "id": "c",
+        "text": "In the trigger"
+      },
+      {
+        "id": "d",
+        "text": "In a secret"
+      }
+    ],
+    "answer": "b",
+    "explanation": "GitHub doesn't allow the environment keyword on a job that calls a reusable workflow."
+  },
+  {
+    "id": "cd-11",
+    "topic": "ci-cd",
+    "lesson": "deployment-workflows",
+    "type": "single-choice",
+    "prompt": "An environment secret and a repository secret are both called AZURE_CLIENT_ID. Which does a job in that environment get?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The repository secret"
+      },
+      {
+        "id": "b",
+        "text": "The environment secret"
+      },
+      {
+        "id": "c",
+        "text": "Neither; it's an error"
+      },
+      {
+        "id": "d",
+        "text": "Whichever was created last"
+      }
+    ],
+    "answer": "b",
+    "explanation": "That's how each environment gets its own identity's client ID."
+  },
+  {
+    "id": "cd-12",
+    "topic": "ci-cd",
+    "lesson": "deployment-workflows",
+    "type": "single-choice",
+    "prompt": "Why does the café give dev and production separate identities?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Identities are free"
+      },
+      {
+        "id": "b",
+        "text": "So a development workflow can't get a token that changes production"
+      },
+      {
+        "id": "c",
+        "text": "GitHub requires it"
+      },
+      {
+        "id": "d",
+        "text": "To use different regions"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Each identity has roles only on its own resource group."
+  },
+  {
+    "id": "se-01",
+    "topic": "security",
+    "lesson": "zero-trust",
+    "type": "multiple-choice",
+    "prompt": "Which are the three Zero Trust principles?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Verify explicitly"
+      },
+      {
+        "id": "b",
+        "text": "Use least privilege access"
+      },
+      {
+        "id": "c",
+        "text": "Assume compromise"
+      },
+      {
+        "id": "d",
+        "text": "Trust the internal network"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Microsoft previously called the third one \"assume breach\"."
+  },
+  {
+    "id": "se-02",
+    "topic": "security",
+    "lesson": "zero-trust",
+    "type": "single-choice",
+    "prompt": "The café's API calls Key Vault with a token for its own managed identity, not a shared key. Which principle does that apply most directly?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Verify explicitly"
+      },
+      {
+        "id": "b",
+        "text": "Assume compromise"
+      },
+      {
+        "id": "c",
+        "text": "Physical security"
+      },
+      {
+        "id": "d",
+        "text": "Perimeter defense"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Each request is authenticated from the caller's identity, not trusted because of where it comes from."
+  },
+  {
+    "id": "se-03",
+    "topic": "security",
+    "lesson": "zero-trust",
+    "type": "ordering",
+    "prompt": "Put the defense-in-depth layers in order, from the outside in.",
+    "items": [
+      {
+        "id": "s2",
+        "text": "Identity and access"
+      },
+      {
+        "id": "s4",
+        "text": "Network"
+      },
+      {
+        "id": "s6",
+        "text": "Application"
+      },
+      {
+        "id": "s1",
+        "text": "Physical"
+      },
+      {
+        "id": "s3",
+        "text": "Perimeter"
+      },
+      {
+        "id": "s5",
+        "text": "Compute"
+      },
+      {
+        "id": "s7",
+        "text": "Data"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7"
+    ],
+    "explanation": "Data sits at the centre; every other layer protects it."
+  },
+  {
+    "id": "se-04",
+    "topic": "security",
+    "lesson": "zero-trust",
+    "type": "match-pair",
+    "prompt": "Match each café control to its defense-in-depth layer.",
+    "pairs": [
+      {
+        "left": "MFA and RBAC",
+        "right": "Identity and access"
+      },
+      {
+        "left": "NSGs and private endpoints",
+        "right": "Network"
+      },
+      {
+        "left": "Key Vault and managed identities",
+        "right": "Application"
+      },
+      {
+        "left": "DDoS protection",
+        "right": "Perimeter"
+      }
+    ],
+    "explanation": "Several layers, so one failure doesn't expose the data."
+  },
+  {
+    "id": "se-05",
+    "topic": "security",
+    "lesson": "encryption",
+    "type": "single-choice",
+    "prompt": "What does a new Azure Storage account need for encryption at rest?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing: it's always on and can't be turned off"
+      },
+      {
+        "id": "b",
+        "text": "A customer-managed key"
+      },
+      {
+        "id": "c",
+        "text": "TDE turned on"
+      },
+      {
+        "id": "d",
+        "text": "A Premium Key Vault"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Azure Storage encrypts with 256-bit AES by default, using platform-managed keys."
+  },
+  {
+    "id": "se-06",
+    "topic": "security",
+    "lesson": "encryption",
+    "type": "single-choice",
+    "prompt": "What happens if the key encryption key behind a storage account's customer-managed keys is disabled?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing; Azure falls back to its own key"
+      },
+      {
+        "id": "b",
+        "text": "The account's data becomes inaccessible"
+      },
+      {
+        "id": "c",
+        "text": "Only new data is affected"
+      },
+      {
+        "id": "d",
+        "text": "The account is deleted"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The KEK wraps the data keys; without it, the service can't decrypt the data."
+  },
+  {
+    "id": "se-07",
+    "topic": "security",
+    "lesson": "encryption",
+    "type": "single-choice",
+    "prompt": "A storage account was created with the Azure CLI. What should the café do about TLS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing: the CLI sets TLS 1.2"
+      },
+      {
+        "id": "b",
+        "text": "Set --min-tls-version TLS1_2 explicitly"
+      },
+      {
+        "id": "c",
+        "text": "Turn off HTTPS"
+      },
+      {
+        "id": "d",
+        "text": "Use TLS 1.0 for old tills"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft documents that the CLI doesn't set the property until you do."
+  },
+  {
+    "id": "se-08",
+    "topic": "security",
+    "lesson": "encryption",
+    "type": "single-choice",
+    "prompt": "How does Microsoft protect traffic between its datacenters on links it doesn't physically control?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It doesn't"
+      },
+      {
+        "id": "b",
+        "text": "MACsec encryption at the network hardware"
+      },
+      {
+        "id": "c",
+        "text": "Only with your VPN"
+      },
+      {
+        "id": "d",
+        "text": "With customer-managed keys"
+      }
+    ],
+    "answer": "b",
+    "explanation": "MACsec (IEEE 802.1AE) is on by default for Azure traffic within and between regions."
+  },
+  {
+    "id": "se-09",
+    "topic": "security",
+    "lesson": "microsoft-defender-for-cloud",
+    "type": "single-choice",
+    "prompt": "What does the free Foundational CSPM tier give the café?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Threat detection on every resource"
+      },
+      {
+        "id": "b",
+        "text": "Recommendations and a secure score"
+      },
+      {
+        "id": "c",
+        "text": "A SIEM"
+      },
+      {
+        "id": "d",
+        "text": "Automatic patching"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Threat detection needs paid Defender plans."
+  },
+  {
+    "id": "se-10",
+    "topic": "security",
+    "lesson": "microsoft-defender-for-cloud",
+    "type": "single-choice",
+    "prompt": "The secure score reaches 100%. What does that mean?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The café can't be attacked"
+      },
+      {
+        "id": "b",
+        "text": "The built-in recommendations are met"
+      },
+      {
+        "id": "c",
+        "text": "All Defender plans are on"
+      },
+      {
+        "id": "d",
+        "text": "Sentinel is configured"
+      }
+    ],
+    "answer": "b",
+    "explanation": "It doesn't cover the café's own code, a phished password, or anything the benchmark doesn't check."
+  },
+  {
+    "id": "se-11",
+    "topic": "security",
+    "lesson": "microsoft-defender-for-cloud",
+    "type": "single-choice",
+    "prompt": "Which service is a SIEM that correlates signals from many sources into incidents?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Microsoft Sentinel"
+      },
+      {
+        "id": "b",
+        "text": "Azure Policy"
+      },
+      {
+        "id": "c",
+        "text": "Azure Advisor"
+      },
+      {
+        "id": "d",
+        "text": "Key Vault"
+      }
+    ],
+    "answer": "a",
+    "explanation": "After 31 March 2027, Sentinel is available only in the Microsoft Defender portal."
+  },
+  {
+    "id": "se-12",
+    "topic": "security",
+    "lesson": "microsoft-defender-for-cloud",
+    "type": "fill-blank",
+    "prompt": "Paid ____ plans, such as the one for Storage, add threat detection and security alerts.",
+    "answer": [
+      "Defender",
+      "Microsoft Defender"
+    ],
+    "explanation": "Each plan covers a kind of resource and is billed per resource."
+  },
+  {
+    "id": "gv-01",
+    "topic": "governance-and-cost",
+    "lesson": "azure-policy",
+    "type": "single-choice",
+    "prompt": "How does Azure Policy differ from Azure RBAC?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They're the same"
+      },
+      {
+        "id": "b",
+        "text": "Policy checks what resources look like; RBAC decides who may act"
+      },
+      {
+        "id": "c",
+        "text": "Policy replaces RBAC"
+      },
+      {
+        "id": "d",
+        "text": "RBAC checks tags"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Policy evaluates resource properties regardless of who makes the change."
+  },
+  {
+    "id": "gv-02",
+    "topic": "governance-and-cost",
+    "lesson": "azure-policy",
+    "type": "match-pair",
+    "prompt": "Match each Azure Policy part to what it is.",
+    "pairs": [
+      {
+        "left": "Policy definition",
+        "right": "One rule, in JSON"
+      },
+      {
+        "left": "Initiative",
+        "right": "A group of definitions"
+      },
+      {
+        "left": "Assignment",
+        "right": "A rule or group applied at a scope"
+      }
+    ],
+    "explanation": "An initiative is also called a policy set."
+  },
+  {
+    "id": "gv-03",
+    "topic": "governance-and-cost",
+    "lesson": "azure-policy",
+    "type": "match-pair",
+    "prompt": "Match each effect to what it does.",
+    "pairs": [
+      {
+        "left": "deny",
+        "right": "Blocks the request"
+      },
+      {
+        "left": "audit",
+        "right": "Allows it and marks it non-compliant"
+      },
+      {
+        "left": "modify",
+        "right": "Adds or changes properties such as tags"
+      },
+      {
+        "left": "deployIfNotExists",
+        "right": "Deploys a missing related resource"
+      }
+    ],
+    "explanation": "Each definition has exactly one effect."
+  },
+  {
+    "id": "gv-04",
+    "topic": "governance-and-cost",
+    "lesson": "azure-policy",
+    "type": "single-choice",
+    "prompt": "The café assigns a deny policy for allowed locations. What happens to an existing storage account in East US?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's deleted"
+      },
+      {
+        "id": "b",
+        "text": "It's moved"
+      },
+      {
+        "id": "c",
+        "text": "It's marked non-compliant"
+      },
+      {
+        "id": "d",
+        "text": "Nothing is recorded"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Deny blocks new requests; existing resources are flagged."
+  },
+  {
+    "id": "gv-05",
+    "topic": "governance-and-cost",
+    "lesson": "azure-policy",
+    "type": "single-choice",
+    "prompt": "Which error code does a deployment get when a policy blocks it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AuthorizationFailed"
+      },
+      {
+        "id": "b",
+        "text": "RequestDisallowedByPolicy"
+      },
+      {
+        "id": "c",
+        "text": "ResourceGroupNotFound"
+      },
+      {
+        "id": "d",
+        "text": "QuotaExceeded"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The message names the policy assignment and definition."
+  },
+  {
+    "id": "gv-06",
+    "topic": "governance-and-cost",
+    "lesson": "azure-policy",
+    "type": "single-choice",
+    "prompt": "What is Microsoft Purview for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Governing and protecting data across the organization's estate"
+      },
+      {
+        "id": "b",
+        "text": "Assigning roles"
+      },
+      {
+        "id": "c",
+        "text": "Autoscaling apps"
+      },
+      {
+        "id": "d",
+        "text": "Encrypting disks"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Azure Policy governs resources; Purview governs the data in them."
+  },
+  {
+    "id": "gv-07",
+    "topic": "governance-and-cost",
+    "lesson": "resource-locks",
+    "type": "single-choice",
+    "prompt": "Which lock lets people change a resource but not delete it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ReadOnly"
+      },
+      {
+        "id": "b",
+        "text": "CanNotDelete"
+      },
+      {
+        "id": "c",
+        "text": "Deny"
+      },
+      {
+        "id": "d",
+        "text": "Audit"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The portal calls it a Delete lock."
+  },
+  {
+    "id": "gv-08",
+    "topic": "governance-and-cost",
+    "lesson": "resource-locks",
+    "type": "single-choice",
+    "prompt": "A developer with Contributor wants to remove a lock. Can they?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes"
+      },
+      {
+        "id": "b",
+        "text": "No: managing locks needs Owner, User Access Administrator or a role with Microsoft.Authorization/locks/*"
+      },
+      {
+        "id": "c",
+        "text": "Only in the portal"
+      },
+      {
+        "id": "d",
+        "text": "Only on weekends"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Contributor's notActions exclude Microsoft.Authorization writes and deletes."
+  },
+  {
+    "id": "gv-09",
+    "topic": "governance-and-cost",
+    "lesson": "resource-locks",
+    "type": "multiple-choice",
+    "prompt": "Which actions does a ReadOnly lock on a resource group block?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Scaling an App Service plan out"
+      },
+      {
+        "id": "b",
+        "text": "Restarting a VM"
+      },
+      {
+        "id": "c",
+        "text": "Listing a storage account's keys"
+      },
+      {
+        "id": "d",
+        "text": "Reading a blob with a data role"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Locks apply to the control plane; reading blob data is a data-plane request."
+  },
+  {
+    "id": "gv-10",
+    "topic": "governance-and-cost",
+    "lesson": "resource-locks",
+    "type": "single-choice",
+    "prompt": "Does a CanNotDelete lock on a storage account stop someone deleting a blob?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes"
+      },
+      {
+        "id": "b",
+        "text": "No: locks only protect control-plane operations"
+      },
+      {
+        "id": "c",
+        "text": "Only for archive blobs"
+      },
+      {
+        "id": "d",
+        "text": "Only with RBAC"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Use soft delete and backups for the data."
+  },
+  {
+    "id": "gv-11",
+    "topic": "governance-and-cost",
+    "lesson": "reservations-and-savings-plans",
+    "type": "single-choice",
+    "prompt": "What does a savings plan commit you to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A specific VM size in one region"
+      },
+      {
+        "id": "b",
+        "text": "A fixed hourly spend on eligible services"
+      },
+      {
+        "id": "c",
+        "text": "A monthly budget alert"
+      },
+      {
+        "id": "d",
+        "text": "Unlimited usage"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The discount applies across eligible services and regions; unused hourly commitment expires."
+  },
+  {
+    "id": "gv-12",
+    "topic": "governance-and-cost",
+    "lesson": "reservations-and-savings-plans",
+    "type": "single-choice",
+    "prompt": "The café's production database has a settled size and runs all the time. What saves the most?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pay-as-you-go"
+      },
+      {
+        "id": "b",
+        "text": "A reservation"
+      },
+      {
+        "id": "c",
+        "text": "Spot pricing"
+      },
+      {
+        "id": "d",
+        "text": "Turning it off at night"
+      }
+    ],
+    "answer": "b",
+    "explanation": "When fully used, reservations save more than savings plans for stable workloads."
+  },
+  {
+    "id": "gv-13",
+    "topic": "governance-and-cost",
+    "lesson": "reservations-and-savings-plans",
+    "type": "single-choice",
+    "prompt": "What should the café do before buying any commitment?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Right-size: remove unused and oversized resources"
+      },
+      {
+        "id": "b",
+        "text": "Buy the longest term available"
+      },
+      {
+        "id": "c",
+        "text": "Commit for development too"
+      },
+      {
+        "id": "d",
+        "text": "Delete its budget"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Discounts reduce rates, not waste."
+  },
+  {
+    "id": "gv-14",
+    "topic": "governance-and-cost",
+    "lesson": "reservations-and-savings-plans",
+    "type": "fill-blank",
+    "prompt": "Reservations and savings plans are available for one or ____ years.",
+    "answer": [
+      "three",
+      "3"
+    ],
+    "explanation": "Both are billing offers and don't change how resources run."
+  },
+  {
+    "id": "rl-01",
+    "topic": "reliability",
+    "lesson": "slas-and-composite-availability",
+    "type": "single-choice",
+    "prompt": "What does a provider owe you when it misses its SLA?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Your lost revenue"
+      },
+      {
+        "id": "b",
+        "text": "Service credits, if you claim them"
+      },
+      {
+        "id": "c",
+        "text": "A free upgrade"
+      },
+      {
+        "id": "d",
+        "text": "Nothing"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Credits are a share of the affected service's fee and usually must be claimed."
+  },
+  {
+    "id": "rl-02",
+    "topic": "reliability",
+    "lesson": "slas-and-composite-availability",
+    "type": "single-choice",
+    "prompt": "Using example figures, the app needs a web app at 99.95% and a database at 99.99%. What's the rough composite?",
+    "options": [
+      {
+        "id": "a",
+        "text": "About 99.99%"
+      },
+      {
+        "id": "b",
+        "text": "About 99.95%"
+      },
+      {
+        "id": "c",
+        "text": "About 99.94%"
+      },
+      {
+        "id": "d",
+        "text": "About 99.97%"
+      }
+    ],
+    "answer": "c",
+    "explanation": "0.9995 × 0.9999 ≈ 0.9994: lower than either service alone."
+  },
+  {
+    "id": "rl-03",
+    "topic": "reliability",
+    "lesson": "slas-and-composite-availability",
+    "type": "single-choice",
+    "prompt": "Why does Microsoft call a multiplied composite SLA only an approximate upper limit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It ignores credits"
+      },
+      {
+        "id": "b",
+        "text": "It assumes services fail independently and ignores each SLA's definitions"
+      },
+      {
+        "id": "c",
+        "text": "It's always too low"
+      },
+      {
+        "id": "d",
+        "text": "It only applies to VMs"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Real failures are often correlated."
+  },
+  {
+    "id": "rl-04",
+    "topic": "reliability",
+    "lesson": "slas-and-composite-availability",
+    "type": "single-choice",
+    "prompt": "What is an SLO?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Microsoft's published SLA"
+      },
+      {
+        "id": "b",
+        "text": "Your own reliability target, based on what users need"
+      },
+      {
+        "id": "c",
+        "text": "A service credit"
+      },
+      {
+        "id": "d",
+        "text": "A type of availability zone"
+      }
+    ],
+    "answer": "b",
+    "explanation": "SLAs are one input to it."
+  },
+  {
+    "id": "rl-05",
+    "topic": "reliability",
+    "lesson": "autoscaling",
+    "type": "single-choice",
+    "prompt": "What does scaling out mean?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Moving to a bigger instance size"
+      },
+      {
+        "id": "b",
+        "text": "Adding more instances"
+      },
+      {
+        "id": "c",
+        "text": "Moving to another region"
+      },
+      {
+        "id": "d",
+        "text": "Adding disks"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Scaling up changes the size; Azure autoscale only scales out and in."
+  },
+  {
+    "id": "rl-06",
+    "topic": "reliability",
+    "lesson": "autoscaling",
+    "type": "single-choice",
+    "prompt": "The café's plan has a scale-out rule on CPU but no scale-in rule. What happens?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Instances never drop back after a rush"
+      },
+      {
+        "id": "b",
+        "text": "Autoscale refuses to start"
+      },
+      {
+        "id": "c",
+        "text": "It scales in on memory"
+      },
+      {
+        "id": "d",
+        "text": "It deletes the plan"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Autoscale scales in only if all scale-in rules match; with none, it never scales in."
+  },
+  {
+    "id": "rl-07",
+    "topic": "reliability",
+    "lesson": "autoscaling",
+    "type": "single-choice",
+    "prompt": "Which App Service tier is the lowest that supports autoscale rules?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Free"
+      },
+      {
+        "id": "b",
+        "text": "Basic"
+      },
+      {
+        "id": "c",
+        "text": "Standard"
+      },
+      {
+        "id": "d",
+        "text": "Premium v3"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Basic supports manual scaling only; automatic scaling needs Premium v2 to v4."
+  },
+  {
+    "id": "rl-08",
+    "topic": "reliability",
+    "lesson": "autoscaling",
+    "type": "single-choice",
+    "prompt": "What is flapping?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A loop of opposing scale-out and scale-in actions"
+      },
+      {
+        "id": "b",
+        "text": "A failed deployment"
+      },
+      {
+        "id": "c",
+        "text": "A cold start"
+      },
+      {
+        "id": "d",
+        "text": "A cool-down period"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Keep a gap between thresholds and use the same metric for both directions."
+  },
+  {
+    "id": "rl-09",
+    "topic": "reliability",
+    "lesson": "virtual-machine-scale-sets",
+    "type": "single-choice",
+    "prompt": "Which orchestration mode does Microsoft recommend for new scale sets?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uniform"
+      },
+      {
+        "id": "b",
+        "text": "Flexible"
+      },
+      {
+        "id": "c",
+        "text": "Classic"
+      },
+      {
+        "id": "d",
+        "text": "Manual"
+      }
+    ],
+    "answer": "b",
+    "explanation": "It's also the CLI's default, and the mode can't be changed later."
+  },
+  {
+    "id": "rl-10",
+    "topic": "reliability",
+    "lesson": "virtual-machine-scale-sets",
+    "type": "single-choice",
+    "prompt": "Which upgrade policy suits a production scale set?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Automatic"
+      },
+      {
+        "id": "b",
+        "text": "Rolling"
+      },
+      {
+        "id": "c",
+        "text": "None"
+      },
+      {
+        "id": "d",
+        "text": "Manual only"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Rolling upgrades update instances in batches; with Flexible mode they need the Application Health extension."
+  },
+  {
+    "id": "rl-11",
+    "topic": "reliability",
+    "lesson": "virtual-machine-scale-sets",
+    "type": "match-pair",
+    "prompt": "Match each term to what it groups.",
+    "pairs": [
+      {
+        "left": "Fault domain",
+        "right": "Hardware sharing power and a network switch"
+      },
+      {
+        "left": "Update domain",
+        "right": "VMs restarted together during maintenance"
+      },
+      {
+        "left": "Availability zone",
+        "right": "A separate datacenter in the region"
+      }
+    ],
+    "explanation": "An availability set spreads VMs over up to 3 fault domains and 20 update domains."
+  },
+  {
+    "id": "rl-12",
+    "topic": "reliability",
+    "lesson": "virtual-machine-scale-sets",
+    "type": "single-choice",
+    "prompt": "Why doesn't an availability set protect against a datacenter failure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It lives in one datacenter"
+      },
+      {
+        "id": "b",
+        "text": "It only holds one VM"
+      },
+      {
+        "id": "c",
+        "text": "It has no fault domains"
+      },
+      {
+        "id": "d",
+        "text": "It's deprecated"
+      }
+    ],
+    "answer": "a",
+    "explanation": "VMs in different availability zones survive a datacenter failing."
+  },
+  {
+    "id": "rl-13",
+    "topic": "reliability",
+    "lesson": "backup-and-disaster-recovery",
+    "type": "match-pair",
+    "prompt": "Match each café part to the protection that fits.",
+    "pairs": [
+      {
+        "left": "Orders database",
+        "right": "Point-in-time restore"
+      },
+      {
+        "left": "Menu photos",
+        "right": "Blob soft delete and versioning"
+      },
+      {
+        "left": "A till server VM",
+        "right": "Azure Site Recovery"
+      },
+      {
+        "left": "Web app",
+        "right": "Redeploy from Git"
+      }
+    ],
+    "explanation": "Each part gets the protection that matches what it can lose."
+  },
+  {
+    "id": "rl-14",
+    "topic": "reliability",
+    "lesson": "backup-and-disaster-recovery",
+    "type": "single-choice",
+    "prompt": "Why isn't geo-redundant storage a backup?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's too slow"
+      },
+      {
+        "id": "b",
+        "text": "It replicates deletions and corruption too"
+      },
+      {
+        "id": "c",
+        "text": "It's only in one zone"
+      },
+      {
+        "id": "d",
+        "text": "It's read-only"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A backup is a separate copy from before the damage."
+  },
+  {
+    "id": "rl-15",
+    "topic": "reliability",
+    "lesson": "backup-and-disaster-recovery",
+    "type": "single-choice",
+    "prompt": "What's the difference between Azure Backup and Azure Site Recovery?",
+    "options": [
+      {
+        "id": "a",
+        "text": "None"
+      },
+      {
+        "id": "b",
+        "text": "Backup restores data; Site Recovery replicates machines for failover"
+      },
+      {
+        "id": "c",
+        "text": "Site Recovery is only for databases"
+      },
+      {
+        "id": "d",
+        "text": "Backup only works on-premises"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft points to Site Recovery for disaster recovery and failover."
+  },
+  {
+    "id": "rl-16",
+    "topic": "reliability",
+    "lesson": "backup-and-disaster-recovery",
+    "type": "fill-blank",
+    "prompt": "A restore must finish within the ____ , so drills time each step.",
+    "answer": [
+      "RTO",
+      "recovery time objective"
+    ],
+    "explanation": "A backup you've never restored is a hope, not a plan."
+  },
+  {
+    "id": "ar-01",
+    "topic": "architecture",
+    "lesson": "azure-well-architected-framework",
+    "type": "multiple-choice",
+    "prompt": "Which are pillars of the Azure Well-Architected Framework?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reliability"
+      },
+      {
+        "id": "b",
+        "text": "Security"
+      },
+      {
+        "id": "c",
+        "text": "Cost Optimization"
+      },
+      {
+        "id": "d",
+        "text": "Scalability Assurance"
+      },
+      {
+        "id": "e",
+        "text": "Operational Excellence"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "explanation": "The fifth is Performance Efficiency."
+  },
+  {
+    "id": "ar-02",
+    "topic": "architecture",
+    "lesson": "azure-well-architected-framework",
+    "type": "match-pair",
+    "prompt": "Match each café question to its pillar.",
+    "pairs": [
+      {
+        "left": "What if a zone fails?",
+        "right": "Reliability"
+      },
+      {
+        "left": "Are there secrets in code?",
+        "right": "Security"
+      },
+      {
+        "left": "Is anything running that nobody uses?",
+        "right": "Cost Optimization"
+      },
+      {
+        "left": "Can we deploy safely and see problems?",
+        "right": "Operational Excellence"
+      },
+      {
+        "left": "Does the API keep up at lunch?",
+        "right": "Performance Efficiency"
+      }
+    ],
+    "explanation": "Each pillar becomes questions about your own workload."
+  },
+  {
+    "id": "ar-03",
+    "topic": "architecture",
+    "lesson": "azure-well-architected-framework",
+    "type": "single-choice",
+    "prompt": "Adding a second region raises availability. What does it usually cost?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing"
+      },
+      {
+        "id": "b",
+        "text": "More money: reliability traded against cost"
+      },
+      {
+        "id": "c",
+        "text": "Security"
+      },
+      {
+        "id": "d",
+        "text": "Performance"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Design decisions must be balanced across the pillars."
+  },
+  {
+    "id": "ar-04",
+    "topic": "architecture",
+    "lesson": "azure-well-architected-framework",
+    "type": "single-choice",
+    "prompt": "Which tool analyzes your actual resources and groups recommendations by the same pillars?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Azure Advisor"
+      },
+      {
+        "id": "b",
+        "text": "Azure Policy"
+      },
+      {
+        "id": "c",
+        "text": "Bicep linter"
+      },
+      {
+        "id": "d",
+        "text": "Cost analysis"
+      }
+    ],
+    "answer": "a",
+    "explanation": "The Well-Architected Review asks questions; Advisor looks at what's deployed."
+  },
+  {
+    "id": "ar-05",
+    "topic": "architecture",
+    "lesson": "cloud-adoption-framework",
+    "type": "single-choice",
+    "prompt": "What is the Cloud Adoption Framework for, compared with the Well-Architected Framework?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One workload's design"
+      },
+      {
+        "id": "b",
+        "text": "The whole organization's use of Azure"
+      },
+      {
+        "id": "c",
+        "text": "Only migrations"
+      },
+      {
+        "id": "d",
+        "text": "Only security"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft points teams wanting centralized controls across many workloads to the CAF."
+  },
+  {
+    "id": "ar-06",
+    "topic": "architecture",
+    "lesson": "cloud-adoption-framework",
+    "type": "multiple-choice",
+    "prompt": "Which are foundation areas in Microsoft's current Cloud Adoption Framework overview?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strategy"
+      },
+      {
+        "id": "b",
+        "text": "Governance"
+      },
+      {
+        "id": "c",
+        "text": "Management"
+      },
+      {
+        "id": "d",
+        "text": "Load testing"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "The six are strategy, planning, architecture (Ready), governance, security and management."
+  },
+  {
+    "id": "ar-07",
+    "topic": "architecture",
+    "lesson": "cloud-adoption-framework",
+    "type": "single-choice",
+    "prompt": "What are the two parts of an Azure landing zone?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dev and prod"
+      },
+      {
+        "id": "b",
+        "text": "Platform landing zone and workload landing zones"
+      },
+      {
+        "id": "c",
+        "text": "Hub and spoke"
+      },
+      {
+        "id": "d",
+        "text": "Portal and CLI"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The platform holds shared governance, security and resources; workloads land inside its guardrails."
+  },
+  {
+    "id": "ar-08",
+    "topic": "architecture",
+    "lesson": "cloud-adoption-framework",
+    "type": "single-choice",
+    "prompt": "Where should the café assign its allowed-regions policy so every subscription gets it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "On each resource"
+      },
+      {
+        "id": "b",
+        "text": "At the management group above the subscriptions"
+      },
+      {
+        "id": "c",
+        "text": "In each Bicep file"
+      },
+      {
+        "id": "d",
+        "text": "In Entra ID"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A rule set at a management group applies to everything below it."
+  },
+  {
+    "id": "ar-09",
+    "topic": "architecture",
+    "lesson": "project-production-infrastructure",
+    "type": "single-choice",
+    "prompt": "In the project, how does the web app reach a database with public access disabled?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Through a firewall rule"
+      },
+      {
+        "id": "b",
+        "text": "VNet integration and a private endpoint with a private DNS zone"
+      },
+      {
+        "id": "c",
+        "text": "Through Front Door"
+      },
+      {
+        "id": "d",
+        "text": "It can't"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Private traffic goes into the VNet; the linked zone resolves the server's name to the endpoint."
+  },
+  {
+    "id": "ar-10",
+    "topic": "architecture",
+    "lesson": "project-cafe-in-production",
+    "type": "single-choice",
+    "prompt": "Why does the API create its table at startup?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's faster"
+      },
+      {
+        "id": "b",
+        "text": "Nobody can run psql against a database with no public access"
+      },
+      {
+        "id": "c",
+        "text": "Bicep can't create databases"
+      },
+      {
+        "id": "d",
+        "text": "PostgreSQL requires it"
+      }
+    ],
+    "answer": "b",
+    "explanation": "CREATE TABLE IF NOT EXISTS makes it safe on every start."
+  },
+  {
+    "id": "ar-11",
+    "topic": "architecture",
+    "lesson": "project-cafe-in-production",
+    "type": "single-choice",
+    "prompt": "Why does the production workflow refresh the Key Vault references after deploying the Bicep files?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To rotate the password"
+      },
+      {
+        "id": "b",
+        "text": "The app was created before its identity could read the vault, and references refresh only every 24 hours"
+      },
+      {
+        "id": "c",
+        "text": "To swap slots"
+      },
+      {
+        "id": "d",
+        "text": "GitHub requires it"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Lesson 14.2 used the same refresh request."
+  },
+  {
+    "id": "ar-12",
+    "topic": "architecture",
+    "lesson": "project-cafe-in-production",
+    "type": "single-choice",
+    "prompt": "Which extra role does the pipeline identity need to create the policy assignment?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reader"
+      },
+      {
+        "id": "b",
+        "text": "Resource Policy Contributor"
+      },
+      {
+        "id": "c",
+        "text": "Key Vault Secrets User"
+      },
+      {
+        "id": "d",
+        "text": "Storage Blob Data Reader"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Contributor excludes Microsoft.Authorization writes; RBAC Administrator covers only role assignments."
+  },
+  {
+    "id": "ar-13",
+    "topic": "architecture",
+    "lesson": "project-production-infrastructure",
+    "type": "single-choice",
+    "prompt": "Why does the production plan use Premium v3 with two instances instead of Basic?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Basic can't run Node.js"
+      },
+      {
+        "id": "b",
+        "text": "Zone redundancy needs Premium v2 to v4 and at least two instances"
+      },
+      {
+        "id": "c",
+        "text": "Slots need Premium"
+      },
+      {
+        "id": "d",
+        "text": "Autoscale needs four instances"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Zone redundancy spreads the instances across availability zones, so it needs at least two."
+  },
+  {
+    "id": "ar-14",
+    "topic": "architecture",
+    "lesson": "project-production-infrastructure",
+    "type": "single-choice",
+    "prompt": "How does the database password reach the deployment without being written in a file?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's in main.bicep"
+      },
+      {
+        "id": "b",
+        "text": "readEnvironmentVariable in the parameter file reads it from PG_PASSWORD"
+      },
+      {
+        "id": "c",
+        "text": "GitHub generates it"
+      },
+      {
+        "id": "d",
+        "text": "Key Vault creates it"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The @secure() parameter then passes it to the server and the vault secret."
+  },
+  {
+    "id": "ar-15",
+    "topic": "architecture",
+    "lesson": "project-production-infrastructure",
+    "type": "single-choice",
+    "prompt": "Why does the readers module take an array of principal IDs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Arrays are faster"
+      },
+      {
+        "id": "b",
+        "text": "Both the web app and its staging slot need the same roles, and a for expression makes one assignment per identity"
+      },
+      {
+        "id": "c",
+        "text": "Bicep can't take strings"
+      },
+      {
+        "id": "d",
+        "text": "To assign Owner"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The slot has its own identity, so it needs its own role assignments."
+  },
+  {
+    "id": "ar-16",
+    "topic": "architecture",
+    "lesson": "project-cafe-in-production",
+    "type": "fill-blank",
+    "prompt": "Before deleting the production group, you must first remove its ____ lock.",
+    "answer": [
+      "CanNotDelete",
+      "delete",
+      "CanNotDelete lock"
+    ],
+    "explanation": "A CanNotDelete lock blocks deleting the group and everything in it."
   }
 ]

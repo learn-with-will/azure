@@ -126,7 +126,7 @@ az consumption budget list --query "[].{name:name, amount:amount, period:timeGra
 ```
 
 The CLI prints a preview warning, then a row for `budget-cafe-dev`. For creating budgets from code,
-the final project (lesson 23.3) uses a Bicep file instead.
+the final project (lesson 23.4) uses a Bicep file instead.
 
 ## Common mistakes
 
