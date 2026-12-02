@@ -1,0 +1,127 @@
+[
+  {
+    "term": "request unit",
+    "aliases": [
+      "request units",
+      "RU",
+      "RUs",
+      "RU/s"
+    ],
+    "definition": "Cosmos DB's measure of an operation's cost; a 1 KB point read costs about 1 RU.",
+    "definedIn": "azure-cosmos-db"
+  },
+  {
+    "term": "provisioned throughput",
+    "aliases": [],
+    "definition": "Cosmos DB RU/s you set on a container or database and pay for per hour.",
+    "definedIn": "azure-cosmos-db"
+  },
+  {
+    "term": "autoscale throughput",
+    "aliases": [
+      "autoscale (Cosmos DB)"
+    ],
+    "definition": "Cosmos DB throughput that scales between 10% of a maximum and the maximum.",
+    "definedIn": "azure-cosmos-db"
+  },
+  {
+    "term": "Cosmos DB free tier",
+    "aliases": [],
+    "definition": "One Cosmos DB account per subscription with the first 1,000 RU/s and 25 GB free.",
+    "definedIn": "azure-cosmos-db"
+  },
+  {
+    "term": "Azure DocumentDB",
+    "aliases": [],
+    "definition": "Azure's MongoDB-compatible vCore service, previously vCore-based Azure Cosmos DB for MongoDB.",
+    "definedIn": "azure-cosmos-db"
+  },
+  {
+    "term": "partition key",
+    "aliases": [
+      "partition keys"
+    ],
+    "definition": "The item property Cosmos DB hashes to decide where each item lives.",
+    "definedIn": "partition-keys"
+  },
+  {
+    "term": "logical partition",
+    "aliases": [
+      "logical partitions"
+    ],
+    "definition": "All Cosmos DB items with the same partition key value; up to 20 GB.",
+    "definedIn": "partition-keys"
+  },
+  {
+    "term": "physical partition",
+    "aliases": [
+      "physical partitions"
+    ],
+    "definition": "Cosmos DB's managed storage and compute unit, up to 50 GB and 10,000 RU/s.",
+    "definedIn": "partition-keys"
+  },
+  {
+    "term": "hot partition",
+    "aliases": [
+      "hot partitions"
+    ],
+    "definition": "A partition receiving a disproportionate share of requests or data.",
+    "definedIn": "partition-keys"
+  },
+  {
+    "term": "cross-partition query",
+    "aliases": [],
+    "definition": "A query without the partition key, which checks every partition.",
+    "definedIn": "partition-keys"
+  },
+  {
+    "term": "hierarchical partition keys",
+    "aliases": [
+      "subpartitioning"
+    ],
+    "definition": "Cosmos DB partition keys of up to three levels, such as shop then customer.",
+    "definedIn": "partition-keys"
+  },
+  {
+    "term": "consistency level",
+    "aliases": [
+      "consistency levels"
+    ],
+    "definition": "How fresh and ordered reads are in Cosmos DB: Strong to Eventual.",
+    "definedIn": "consistency-and-global-distribution"
+  },
+  {
+    "term": "session consistency",
+    "aliases": [],
+    "definition": "The Cosmos DB consistency level that guarantees read-your-writes within a client session.",
+    "definedIn": "consistency-and-global-distribution"
+  },
+  {
+    "term": "strong consistency",
+    "aliases": [],
+    "definition": "Every read returns the latest committed write, at a cost in latency.",
+    "definedIn": "consistency-and-global-distribution"
+  },
+  {
+    "term": "eventual consistency",
+    "aliases": [],
+    "definition": "Copies converge over time, with no ordering guarantee for reads.",
+    "definedIn": "consistency-and-global-distribution"
+  },
+  {
+    "term": "multi-region writes",
+    "aliases": [
+      "multiple write regions"
+    ],
+    "definition": "A Cosmos DB setting that lets every region accept writes.",
+    "definedIn": "consistency-and-global-distribution"
+  },
+  {
+    "term": "Last Write Wins",
+    "aliases": [
+      "LWW"
+    ],
+    "definition": "Cosmos DB's default conflict policy: the version with the highest timestamp is kept.",
+    "definedIn": "consistency-and-global-distribution"
+  }
+]

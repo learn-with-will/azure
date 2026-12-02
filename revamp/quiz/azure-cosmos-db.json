@@ -1,0 +1,394 @@
+[
+  {
+    "id": "cs-01",
+    "topic": "azure-cosmos-db",
+    "lesson": "azure-cosmos-db",
+    "type": "ordering",
+    "prompt": "Put Cosmos DB's resources in order, from the outermost.",
+    "items": [
+      {
+        "id": "s2",
+        "text": "Database"
+      },
+      {
+        "id": "s4",
+        "text": "Item"
+      },
+      {
+        "id": "s1",
+        "text": "Account"
+      },
+      {
+        "id": "s3",
+        "text": "Container"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "explanation": "An account holds databases, a database holds containers, a container holds JSON items."
+  },
+  {
+    "id": "cs-02",
+    "topic": "azure-cosmos-db",
+    "lesson": "azure-cosmos-db",
+    "type": "single-choice",
+    "prompt": "Roughly what does reading one 1 KB item by its ID and partition key cost?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1 RU"
+      },
+      {
+        "id": "b",
+        "text": "10 RU"
+      },
+      {
+        "id": "c",
+        "text": "100 RU"
+      },
+      {
+        "id": "d",
+        "text": "Nothing"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Microsoft's reference point; writes and queries cost more."
+  },
+  {
+    "id": "cs-03",
+    "topic": "azure-cosmos-db",
+    "lesson": "azure-cosmos-db",
+    "type": "match-pair",
+    "prompt": "Match each throughput mode to the traffic it suits.",
+    "pairs": [
+      {
+        "left": "Provisioned",
+        "right": "Steady, predictable traffic"
+      },
+      {
+        "left": "Autoscale",
+        "right": "Busy hours and quiet nights"
+      },
+      {
+        "left": "Serverless",
+        "right": "Light, intermittent traffic"
+      }
+    ],
+    "explanation": "Provisioned is billed for what you set; serverless for what you use."
+  },
+  {
+    "id": "cs-04",
+    "topic": "azure-cosmos-db",
+    "lesson": "azure-cosmos-db",
+    "type": "single-choice",
+    "prompt": "Between which values does an autoscale container with a maximum of 4,000 RU/s scale?",
+    "options": [
+      {
+        "id": "a",
+        "text": "0 and 4,000"
+      },
+      {
+        "id": "b",
+        "text": "400 and 4,000"
+      },
+      {
+        "id": "c",
+        "text": "1,000 and 4,000"
+      },
+      {
+        "id": "d",
+        "text": "100 and 4,000"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Autoscale scales between 10% of the maximum and the maximum."
+  },
+  {
+    "id": "cs-05",
+    "topic": "azure-cosmos-db",
+    "lesson": "azure-cosmos-db",
+    "type": "single-choice",
+    "prompt": "Which is true of a serverless Cosmos DB account?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It can't run in more than one region"
+      },
+      {
+        "id": "b",
+        "text": "It needs RU/s set per container"
+      },
+      {
+        "id": "c",
+        "text": "It supports unlimited regions"
+      },
+      {
+        "id": "d",
+        "text": "It has a 1,000 RU/s minimum"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Serverless accounts run in a single region only."
+  },
+  {
+    "id": "cs-06",
+    "topic": "azure-cosmos-db",
+    "lesson": "azure-cosmos-db",
+    "type": "single-choice",
+    "prompt": "What status does Cosmos DB return when requests exceed the available RU/s?",
+    "options": [
+      {
+        "id": "a",
+        "text": "404"
+      },
+      {
+        "id": "b",
+        "text": "429"
+      },
+      {
+        "id": "c",
+        "text": "500"
+      },
+      {
+        "id": "d",
+        "text": "503"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The SDKs retry automatically; sustained 429s mean too little or unevenly used throughput."
+  },
+  {
+    "id": "cs-07",
+    "topic": "azure-cosmos-db",
+    "lesson": "partition-keys",
+    "type": "single-choice",
+    "prompt": "Why is /shopId a poor partition key for the café's stamps?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shop names are too long"
+      },
+      {
+        "id": "b",
+        "text": "Only three values, so few partitions and hot spots"
+      },
+      {
+        "id": "c",
+        "text": "It changes often"
+      },
+      {
+        "id": "d",
+        "text": "It isn't a string"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Low-cardinality keys concentrate storage and requests."
+  },
+  {
+    "id": "cs-08",
+    "topic": "azure-cosmos-db",
+    "lesson": "partition-keys",
+    "type": "single-choice",
+    "prompt": "What is the storage limit of one logical partition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "20 GB"
+      },
+      {
+        "id": "b",
+        "text": "50 GB"
+      },
+      {
+        "id": "c",
+        "text": "10 GB"
+      },
+      {
+        "id": "d",
+        "text": "Unlimited"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Physical partitions hold up to 50 GB; hierarchical keys help when one value could exceed 20 GB."
+  },
+  {
+    "id": "cs-09",
+    "topic": "azure-cosmos-db",
+    "lesson": "partition-keys",
+    "type": "single-choice",
+    "prompt": "The café chose the wrong partition key. How is it changed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Update the container's key"
+      },
+      {
+        "id": "b",
+        "text": "Move the data to a new container with the new key"
+      },
+      {
+        "id": "c",
+        "text": "Change it in the portal"
+      },
+      {
+        "id": "d",
+        "text": "It changes automatically"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A partition key can't be changed in place."
+  },
+  {
+    "id": "cs-10",
+    "topic": "azure-cosmos-db",
+    "lesson": "partition-keys",
+    "type": "multiple-choice",
+    "prompt": "Which make a good partition key?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Many distinct values"
+      },
+      {
+        "id": "b",
+        "text": "Even spread of storage and requests"
+      },
+      {
+        "id": "c",
+        "text": "Used in the most common queries"
+      },
+      {
+        "id": "d",
+        "text": "A value that changes over time"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Partition key values can't be updated in place."
+  },
+  {
+    "id": "cs-11",
+    "topic": "azure-cosmos-db",
+    "lesson": "consistency-and-global-distribution",
+    "type": "single-choice",
+    "prompt": "Which consistency level does Microsoft call the most widely used?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strong"
+      },
+      {
+        "id": "b",
+        "text": "Bounded staleness"
+      },
+      {
+        "id": "c",
+        "text": "Session"
+      },
+      {
+        "id": "d",
+        "text": "Eventual"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Session guarantees read-your-writes within a client session."
+  },
+  {
+    "id": "cs-12",
+    "topic": "azure-cosmos-db",
+    "lesson": "consistency-and-global-distribution",
+    "type": "ordering",
+    "prompt": "Put the consistency levels in order, from strongest to weakest.",
+    "items": [
+      {
+        "id": "s2",
+        "text": "Bounded staleness"
+      },
+      {
+        "id": "s4",
+        "text": "Consistent prefix"
+      },
+      {
+        "id": "s1",
+        "text": "Strong"
+      },
+      {
+        "id": "s3",
+        "text": "Session"
+      },
+      {
+        "id": "s5",
+        "text": "Eventual"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "explanation": "Each step trades freshness for latency, availability and cost."
+  },
+  {
+    "id": "cs-13",
+    "topic": "azure-cosmos-db",
+    "lesson": "consistency-and-global-distribution",
+    "type": "single-choice",
+    "prompt": "Which can't be combined?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Session and multiple regions"
+      },
+      {
+        "id": "b",
+        "text": "Strong and multi-region writes"
+      },
+      {
+        "id": "c",
+        "text": "Eventual and autoscale"
+      },
+      {
+        "id": "d",
+        "text": "Bounded staleness and one region"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Multi-region write accounts can't use Strong consistency."
+  },
+  {
+    "id": "cs-14",
+    "topic": "azure-cosmos-db",
+    "lesson": "consistency-and-global-distribution",
+    "type": "single-choice",
+    "prompt": "Two regions update the same item at once. What happens by default?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both writes fail"
+      },
+      {
+        "id": "b",
+        "text": "Last Write Wins, by the _ts timestamp"
+      },
+      {
+        "id": "c",
+        "text": "A merge procedure runs"
+      },
+      {
+        "id": "d",
+        "text": "The item is deleted"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A custom merge procedure is a NoSQL-only option set when the container is created."
+  }
+]
