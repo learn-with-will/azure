@@ -54,9 +54,9 @@ _Estimating and watching the bill, then a first small project._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 5.1 | **Azure pricing** | `azure-pricing` | Concept | What decides the bill (resource type and size, time running, region, data leaving Azure, tier); free services; estimating the café's costs with the Pricing calculator; the TCO calculator in brief. | `cloud-cost-estimation-and-pricing-calculator` | L21 | ⬜ |
-| 5.2 | **Budgets and cost alerts** | `budgets-and-cost-alerts` | How-to | Cost Management: cost analysis by resource group and tag; a budget with alert e-mails for the café's subscription; a budget warns, it doesn't stop spending; the free account's spending limit. | `azure-cost-management-and-budget-alerts` | L21 | ⬜ |
-| 5.3 | **Project: the café's menu page on Azure** | `project-menu-page` | Project | A tagged resource group, a storage account, the static website feature, upload `index.html`, open the page, look at its cost, delete the group. | `static-website-hosting-in-blob-storage` | L12 | ⬜ |
+| 5.1 | **Azure pricing** | `azure-pricing` | Concept | What decides the bill (resource type and size, time running, region, data leaving Azure, tier); free services; estimating the café's costs with the Pricing calculator; the TCO calculator in brief. | `cloud-cost-estimation-and-pricing-calculator` | L21 | ✅ |
+| 5.2 | **Budgets and cost alerts** | `budgets-and-cost-alerts` | How-to | Cost Management: cost analysis by resource group and tag; a budget with alert e-mails for the café's subscription; a budget warns, it doesn't stop spending; the free account's spending limit. | `azure-cost-management-and-budget-alerts` | L21 | ✅ |
+| 5.3 | **Project: the café's menu page on Azure** | `project-menu-page` | Project | A tagged resource group, a storage account, the static website feature, upload `index.html`, open the page, look at its cost, delete the group. | `static-website-hosting-in-blob-storage` | L12 | ✅ |
 
 ## Track: Building on Azure (intermediate)
 
@@ -289,4 +289,4 @@ _Reviewing the design, and the final project._
 | L23 | `reliability-and-scaling` | slas-and-composite-availability, autoscaling, backup-and-disaster-recovery |
 | L24 | `well-architected-and-capstone` | azure-well-architected-framework, cloud-adoption-framework, project-cafe-in-production |
 
-**23 chapters, 84 lessons**, 14 written.
+**23 chapters, 84 lessons**, 17 written.

@@ -1,5 +1,21 @@
 [
   {
+    "term": "$web container",
+    "aliases": [
+      "$web"
+    ],
+    "definition": "The container whose files a storage account's static website serves.",
+    "definedIn": "project-menu-page"
+  },
+  {
+    "term": "action group",
+    "aliases": [
+      "action groups"
+    ],
+    "definition": "A set of actions, such as e-mails or automation, that an Azure alert or budget can trigger.",
+    "definedIn": "budgets-and-cost-alerts"
+  },
+  {
     "term": "active subscription",
     "aliases": [],
     "definition": "The subscription that az commands use until you choose another with az account set.",
@@ -61,6 +77,14 @@
     "definedIn": "regions"
   },
   {
+    "term": "Azure Marketplace",
+    "aliases": [
+      "Marketplace"
+    ],
+    "definition": "A store of third-party products for Azure, which can add the vendor's own charges.",
+    "definedIn": "azure-pricing"
+  },
+  {
     "term": "Azure mobile app",
     "aliases": [],
     "definition": "An app for checking and managing Azure resources from a phone.",
@@ -91,6 +115,31 @@
     ],
     "definition": "Azure's deployment and management service; every request to create, change or delete resources goes through it.",
     "definedIn": "azure-resource-manager"
+  },
+  {
+    "term": "Azure savings plan for compute",
+    "aliases": [
+      "savings plan",
+      "savings plans"
+    ],
+    "definition": "A one- or three-year commitment to a steady hourly spend on compute, applied across eligible services.",
+    "definedIn": "azure-pricing"
+  },
+  {
+    "term": "billing zone",
+    "aliases": [
+      "billing zones"
+    ],
+    "definition": "A group of Azure regions used only for pricing data transfer. Not the same as an availability zone.",
+    "definedIn": "azure-pricing"
+  },
+  {
+    "term": "budget",
+    "aliases": [
+      "budgets"
+    ],
+    "definition": "A planned amount of spending for a scope and period, with alerts at chosen percentages. It never stops resources.",
+    "definedIn": "budgets-and-cost-alerts"
   },
   {
     "term": "CapEx",
@@ -139,6 +188,20 @@
     "definedIn": "azure-resource-manager"
   },
   {
+    "term": "cost analysis",
+    "aliases": [],
+    "definition": "The part of Cost Management that breaks costs down by subscription, resource group, resource, service, region or tag.",
+    "definedIn": "budgets-and-cost-alerts"
+  },
+  {
+    "term": "Cost Management",
+    "aliases": [
+      "Microsoft Cost Management"
+    ],
+    "definition": "Azure's tools for analysing, monitoring and controlling cloud costs: cost analysis, budgets and cost alerts.",
+    "definedIn": "budgets-and-cost-alerts"
+  },
+  {
     "term": "data plane",
     "aliases": [],
     "definition": "Operations that use what a resource offers, such as reading files or querying data, sent to the resource's own address.",
@@ -172,6 +235,14 @@
     "aliases": [],
     "definition": "A Cloud Shell session without a storage account; its files are deleted when it ends.",
     "definedIn": "azure-portal-and-cloud-shell"
+  },
+  {
+    "term": "forecasted alert",
+    "aliases": [
+      "forecasted alerts"
+    ],
+    "definition": "A budget alert that fires when Azure predicts spending will reach a threshold by the end of the period.",
+    "definedIn": "budgets-and-cost-alerts"
   },
   {
     "term": "geography",
@@ -231,6 +302,15 @@
     ],
     "definition": "The zone number (1, 2, 3) your subscription sees, mapped to a physical zone separately for each subscription.",
     "definedIn": "availability-zones"
+  },
+  {
+    "term": "LRS",
+    "aliases": [
+      "Standard_LRS",
+      "locally redundant storage"
+    ],
+    "definition": "Locally redundant storage: three copies of the data in one datacenter, the cheapest redundancy option.",
+    "definedIn": "project-menu-page"
   },
   {
     "term": "management group",
@@ -318,6 +398,15 @@
     "definedIn": "cloud-computing"
   },
   {
+    "term": "outbound data transfer",
+    "aliases": [
+      "egress",
+      "outbound data"
+    ],
+    "definition": "Data leaving Azure datacenters, which is charged. Some inbound transfer is free.",
+    "definedIn": "azure-pricing"
+  },
+  {
     "term": "PaaS",
     "aliases": [
       "platform as a service"
@@ -330,6 +419,12 @@
     "aliases": [],
     "definition": "Paying for Azure use as you go, with no credit and no spending limit. Upgrading the free account switches to it.",
     "definedIn": "accounts-tenants-and-subscriptions"
+  },
+  {
+    "term": "Pricing calculator",
+    "aliases": [],
+    "definition": "Microsoft's website for estimating the monthly cost of Azure services before creating them.",
+    "definedIn": "azure-pricing"
   },
   {
     "term": "private cloud",
@@ -360,6 +455,15 @@
     ],
     "definition": "Two regions, usually in the same geography, that Microsoft has associated for recovery order, staggered updates and some replication.",
     "definedIn": "regions"
+  },
+  {
+    "term": "reservation",
+    "aliases": [
+      "reservations",
+      "Azure Reservations"
+    ],
+    "definition": "A one- or three-year commitment to a specific resource, such as a VM size in a region, in exchange for a lower price.",
+    "definedIn": "azure-pricing"
   },
   {
     "term": "resource",
@@ -460,6 +564,23 @@
     "aliases": [],
     "definition": "A cap equal to a subscription's credit; when it is reached, services are disabled instead of charged.",
     "definedIn": "accounts-tenants-and-subscriptions"
+  },
+  {
+    "term": "Spot virtual machine",
+    "aliases": [
+      "Spot VM",
+      "Spot VMs"
+    ],
+    "definition": "A VM that uses spare Azure capacity at a lower price and can be evicted when Azure needs it back.",
+    "definedIn": "azure-pricing"
+  },
+  {
+    "term": "static website",
+    "aliases": [
+      "static website hosting"
+    ],
+    "definition": "A feature of Azure Storage that serves the files in the $web container as a website, with no server to run.",
+    "definedIn": "project-menu-page"
   },
   {
     "term": "subscription",

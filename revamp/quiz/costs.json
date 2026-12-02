@@ -1,0 +1,328 @@
+[
+  {
+    "id": "co-01",
+    "topic": "costs",
+    "lesson": "azure-pricing",
+    "type": "multiple-choice",
+    "prompt": "Which of these affect what an Azure resource costs? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Its type, size and tier"
+      },
+      {
+        "id": "b",
+        "text": "The region it runs in"
+      },
+      {
+        "id": "c",
+        "text": "How long it runs"
+      },
+      {
+        "id": "d",
+        "text": "The name you give it"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Type and settings, region, consumption, network traffic, subscription type and Marketplace products affect cost. Names don't."
+  },
+  {
+    "id": "co-02",
+    "topic": "costs",
+    "lesson": "azure-pricing",
+    "type": "single-choice",
+    "prompt": "Which data transfer is usually charged?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Data going into Azure"
+      },
+      {
+        "id": "b",
+        "text": "Data leaving Azure"
+      },
+      {
+        "id": "c",
+        "text": "Data between availability zones in one region"
+      },
+      {
+        "id": "d",
+        "text": "None; all transfer is free"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Some inbound transfer is free; outbound transfer is charged by billing zone. Transfer between zones in one region isn't charged."
+  },
+  {
+    "id": "co-03",
+    "topic": "costs",
+    "lesson": "azure-pricing",
+    "type": "single-choice",
+    "prompt": "The café deletes a test virtual machine but leaves its resource group. Why might costs continue?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deleting a VM always fails"
+      },
+      {
+        "id": "b",
+        "text": "Resources created with it, such as disks, can stay behind"
+      },
+      {
+        "id": "c",
+        "text": "Azure charges for empty resource groups"
+      },
+      {
+        "id": "d",
+        "text": "Tags keep billing running"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A VM comes with other resources, such as disks and network parts. Deleting the whole resource group avoids leftovers."
+  },
+  {
+    "id": "co-04",
+    "topic": "costs",
+    "lesson": "azure-pricing",
+    "type": "match-pair",
+    "prompt": "Match each way of paying to when it fits.",
+    "pairs": [
+      {
+        "left": "Pay-as-you-go",
+        "right": "Usage you can't predict"
+      },
+      {
+        "left": "Reservation",
+        "right": "A specific VM that runs all year"
+      },
+      {
+        "left": "Savings plan for compute",
+        "right": "Steady compute spend across services"
+      },
+      {
+        "left": "Spot VM",
+        "right": "A batch job that can be interrupted"
+      }
+    ],
+    "explanation": "Commitments lower the price of steady use; Spot is cheap but can be evicted."
+  },
+  {
+    "id": "co-05",
+    "topic": "costs",
+    "lesson": "azure-pricing",
+    "type": "single-choice",
+    "prompt": "What does the Pricing calculator do when you add an App Service plan to an estimate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Creates the plan in your subscription"
+      },
+      {
+        "id": "b",
+        "text": "Shows an estimated cost; nothing is created or charged"
+      },
+      {
+        "id": "c",
+        "text": "Reserves capacity for a year"
+      },
+      {
+        "id": "d",
+        "text": "Sets a budget"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The calculator is for planning only. Microsoft has retired the separate TCO calculator."
+  },
+  {
+    "id": "co-06",
+    "topic": "costs",
+    "lesson": "budgets-and-cost-alerts",
+    "type": "single-choice",
+    "prompt": "The café's monthly budget reaches 100% on the 20th. What does Azure do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stops all resources in the subscription"
+      },
+      {
+        "id": "b",
+        "text": "Sends the configured alert e-mails; resources keep running"
+      },
+      {
+        "id": "c",
+        "text": "Deletes the newest resources"
+      },
+      {
+        "id": "d",
+        "text": "Moves resources to a free tier"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Budgets only alert. Microsoft: resources aren't affected and consumption isn't stopped."
+  },
+  {
+    "id": "co-07",
+    "topic": "costs",
+    "lesson": "budgets-and-cost-alerts",
+    "type": "multiple-choice",
+    "prompt": "Which can you set on a budget? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A reset period: monthly, quarterly or yearly"
+      },
+      {
+        "id": "b",
+        "text": "Forecasted alerts"
+      },
+      {
+        "id": "c",
+        "text": "Up to five thresholds"
+      },
+      {
+        "id": "d",
+        "text": "A hard limit that blocks new resources"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Budgets have a scope, period, amount, expiration and up to five actual or forecasted thresholds. There's no blocking."
+  },
+  {
+    "id": "co-08",
+    "topic": "costs",
+    "lesson": "budgets-and-cost-alerts",
+    "type": "fill-blank",
+    "prompt": "A ____ alert warns you that spending is predicted to exceed a threshold by the end of the period.",
+    "answer": [
+      "forecasted",
+      "forecast"
+    ],
+    "explanation": "Forecasted alerts give you time to act; actual alerts fire once spending has happened."
+  },
+  {
+    "id": "co-09",
+    "topic": "costs",
+    "lesson": "budgets-and-cost-alerts",
+    "type": "single-choice",
+    "prompt": "You created a storage account an hour ago and cost analysis shows nothing. Why?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The account is free forever"
+      },
+      {
+        "id": "b",
+        "text": "Cost data takes time to arrive: typically 8–24 hours, up to 72 for pay-as-you-go"
+      },
+      {
+        "id": "c",
+        "text": "Cost analysis only shows last year"
+      },
+      {
+        "id": "d",
+        "text": "You need a budget first"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Cost data isn't live, so check costs after a day or more."
+  },
+  {
+    "id": "co-10",
+    "topic": "costs",
+    "lesson": "project-menu-page",
+    "type": "single-choice",
+    "prompt": "In the menu-page project, why is --sku Standard_LRS passed to az storage account create?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The default, Standard_RAGRS, copies data to a second region and costs more"
+      },
+      {
+        "id": "b",
+        "text": "Static websites only work with LRS"
+      },
+      {
+        "id": "c",
+        "text": "LRS is required for tags"
+      },
+      {
+        "id": "d",
+        "text": "Without it the name isn't unique"
+      }
+    ],
+    "answer": "a",
+    "explanation": "LRS keeps three copies in one datacenter, the cheapest option; the CLI's default is geo-redundant."
+  },
+  {
+    "id": "co-11",
+    "topic": "costs",
+    "lesson": "project-menu-page",
+    "type": "single-choice",
+    "prompt": "Why is $web written in single quotes in --destination '$web'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Azure requires quotes on all container names"
+      },
+      {
+        "id": "b",
+        "text": "In double quotes or no quotes, the shell would read $web as an empty variable"
+      },
+      {
+        "id": "c",
+        "text": "Single quotes make the upload faster"
+      },
+      {
+        "id": "d",
+        "text": "It marks the container as public"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Bash and PowerShell expand $web inside double quotes; single quotes pass it literally."
+  },
+  {
+    "id": "co-12",
+    "topic": "costs",
+    "lesson": "project-menu-page",
+    "type": "ordering",
+    "prompt": "Order the project's steps.",
+    "items": [
+      {
+        "id": "s2",
+        "text": "Create the storage account"
+      },
+      {
+        "id": "s4",
+        "text": "Upload the pages to $web"
+      },
+      {
+        "id": "s1",
+        "text": "Create a tagged resource group"
+      },
+      {
+        "id": "s3",
+        "text": "Turn on the static website"
+      },
+      {
+        "id": "s5",
+        "text": "Delete the resource group"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "explanation": "Group first, then the account, the feature, the content, and finally one command to clean up."
+  }
+]
