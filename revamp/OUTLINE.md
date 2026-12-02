@@ -113,10 +113,10 @@ _Managed PostgreSQL and Azure SQL, and getting data back._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 10.1 | **Databases on Azure** | `databases-on-azure` | Concept | Managed vs. running your own; relational vs. NoSQL; the Azure SQL family (SQL Database, Managed Instance, SQL Server on a VM), Azure Database for PostgreSQL and MySQL, Cosmos DB; what the café picks. | `azure-sql-service-tiers-and-deployment-options` | L13 | ⬜ |
-| 10.2 | **Azure Database for PostgreSQL** | `azure-database-for-postgresql` | How-to | A flexible server for the café's orders: compute tiers, `az postgres flexible-server create`, firewall rules vs. private access, connecting with `psql`, the API's connection settings. | `azure-sql-firewall-and-connectivity` | L13 | ⬜ |
-| 10.3 | **Azure SQL Database** | `azure-sql-database` | Concept | DTU vs. vCore, service tiers, the serverless tier that pauses when idle; when the café would choose it instead. | `azure-sql-dtu-vs-vcore-purchasing-models`, `azure-sql-serverless-and-auto-pause` | L13 | ⬜ |
-| 10.4 | **Database backups** | `database-backups` | Concept | Automatic backups and how long they are kept; point-in-time restore to a new server; geo-restore; the same ideas for PostgreSQL and Azure SQL. | `azure-sql-automated-backups-and-recovery` | L13 | ⬜ |
+| 10.1 | **Databases on Azure** | `databases-on-azure` | Concept | Managed vs. running your own; relational vs. NoSQL; the Azure SQL family (SQL Database, Managed Instance, SQL Server on a VM), Azure Database for PostgreSQL and MySQL, Cosmos DB; what the café picks. | `azure-sql-service-tiers-and-deployment-options` | L13 | ✅ |
+| 10.2 | **Azure Database for PostgreSQL** | `azure-database-for-postgresql` | How-to | A flexible server for the café's orders: compute tiers, `az postgres flexible-server create`, firewall rules vs. private access, connecting with `psql`, the API's connection settings. | `azure-sql-firewall-and-connectivity` | L13 | ✅ |
+| 10.3 | **Azure SQL Database** | `azure-sql-database` | Concept | DTU vs. vCore, service tiers, the serverless tier that pauses when idle; when the café would choose it instead. | `azure-sql-dtu-vs-vcore-purchasing-models`, `azure-sql-serverless-and-auto-pause` | L13 | ✅ |
+| 10.4 | **Database backups** | `database-backups` | Concept | Automatic backups and how long they are kept; point-in-time restore to a new server; geo-restore; the same ideas for PostgreSQL and Azure SQL. | `azure-sql-automated-backups-and-recovery` | L13 | ✅ |
 
 ### 11. Virtual networks
 
@@ -289,4 +289,4 @@ _Reviewing the design, and the final project._
 | L23 | `reliability-and-scaling` | slas-and-composite-availability, autoscaling, backup-and-disaster-recovery |
 | L24 | `well-architected-and-capstone` | azure-well-architected-framework, cloud-adoption-framework, project-cafe-in-production |
 
-**23 chapters, 84 lessons**, 33 written.
+**23 chapters, 84 lessons**, 37 written.

@@ -1,0 +1,207 @@
+[
+  {
+    "term": "managed database",
+    "aliases": [
+      "managed database service"
+    ],
+    "definition": "A database service where Azure runs, patches and backs up the server, and you manage the data.",
+    "definedIn": "databases-on-azure"
+  },
+  {
+    "term": "relational database",
+    "aliases": [
+      "relational databases"
+    ],
+    "definition": "A database that stores rows in tables with defined columns and is queried with SQL.",
+    "definedIn": "databases-on-azure"
+  },
+  {
+    "term": "NoSQL database",
+    "aliases": [
+      "NoSQL"
+    ],
+    "definition": "A database that stores data in shapes other than tables, such as documents or key-value pairs.",
+    "definedIn": "databases-on-azure"
+  },
+  {
+    "term": "Azure SQL Database",
+    "aliases": [
+      "SQL Database"
+    ],
+    "definition": "Azure's fully managed SQL Server database, sold by DTU or vCore.",
+    "definedIn": "databases-on-azure"
+  },
+  {
+    "term": "Azure SQL Managed Instance",
+    "aliases": [
+      "SQL Managed Instance"
+    ],
+    "definition": "A managed SQL Server instance with high compatibility for moving existing apps.",
+    "definedIn": "databases-on-azure"
+  },
+  {
+    "term": "SQL Server on Azure VMs",
+    "aliases": [
+      "SQL Server on Azure Virtual Machines"
+    ],
+    "definition": "SQL Server installed on a virtual machine you manage: the IaaS option, with full engine control.",
+    "definedIn": "databases-on-azure"
+  },
+  {
+    "term": "Azure Database for PostgreSQL",
+    "aliases": [
+      "Azure Database for PostgreSQL flexible server"
+    ],
+    "definition": "Azure's managed PostgreSQL service; the current offering is the flexible server.",
+    "definedIn": "databases-on-azure"
+  },
+  {
+    "term": "Azure Database for MySQL",
+    "aliases": [],
+    "definition": "Azure's managed MySQL service.",
+    "definedIn": "databases-on-azure"
+  },
+  {
+    "term": "Azure Cosmos DB",
+    "aliases": [
+      "Cosmos DB"
+    ],
+    "definition": "Azure's managed NoSQL database service.",
+    "definedIn": "databases-on-azure"
+  },
+  {
+    "term": "flexible server",
+    "aliases": [
+      "flexible servers"
+    ],
+    "definition": "A managed PostgreSQL or MySQL server in Azure that holds one or more databases.",
+    "definedIn": "azure-database-for-postgresql"
+  },
+  {
+    "term": "Burstable tier",
+    "aliases": [
+      "Burstable"
+    ],
+    "definition": "A database compute tier using CPU credits, meant for development and testing.",
+    "definedIn": "azure-database-for-postgresql"
+  },
+  {
+    "term": "firewall rule",
+    "aliases": [
+      "firewall rules",
+      "server-level firewall rule"
+    ],
+    "definition": "A server-level rule listing the public IP range allowed to try to connect to a database.",
+    "definedIn": "azure-database-for-postgresql"
+  },
+  {
+    "term": "psql",
+    "aliases": [],
+    "definition": "PostgreSQL's command-line client.",
+    "definedIn": "azure-database-for-postgresql"
+  },
+  {
+    "term": "outbound IP address",
+    "aliases": [
+      "outbound IP addresses",
+      "possibleOutboundIpAddresses"
+    ],
+    "definition": "An address an App Service app uses for its outgoing connections; firewalls must allow it.",
+    "definedIn": "azure-database-for-postgresql"
+  },
+  {
+    "term": "logical server",
+    "aliases": [
+      "SQL logical server"
+    ],
+    "definition": "In Azure SQL Database, an administrative container for databases, logins and firewall rules.",
+    "definedIn": "azure-sql-database"
+  },
+  {
+    "term": "DTU",
+    "aliases": [
+      "database transaction unit",
+      "DTU-based purchasing model"
+    ],
+    "definition": "Database transaction unit: a blended measure of CPU, memory, reads and writes sold in bundles.",
+    "definedIn": "azure-sql-database"
+  },
+  {
+    "term": "vCore",
+    "aliases": [
+      "vCores",
+      "vCore-based purchasing model"
+    ],
+    "definition": "A logical CPU; the vCore model sizes compute and storage separately.",
+    "definedIn": "azure-sql-database"
+  },
+  {
+    "term": "serverless compute tier",
+    "aliases": [
+      "auto-pause"
+    ],
+    "definition": "Azure SQL Database compute that scales automatically and pauses when idle.",
+    "definedIn": "azure-sql-database"
+  },
+  {
+    "term": "elastic pool",
+    "aliases": [
+      "elastic pools"
+    ],
+    "definition": "A group of databases on one server sharing a set amount of resources.",
+    "definedIn": "azure-sql-database"
+  },
+  {
+    "term": "Azure Hybrid Benefit",
+    "aliases": [],
+    "definition": "Using existing on-premises licences, such as SQL Server's, to save on Azure costs.",
+    "definedIn": "azure-sql-database"
+  },
+  {
+    "term": "point-in-time restore",
+    "aliases": [
+      "PITR"
+    ],
+    "definition": "Restoring a database as it was at a chosen moment in the retention period, into a new server or database.",
+    "definedIn": "database-backups"
+  },
+  {
+    "term": "geo-restore",
+    "aliases": [],
+    "definition": "Recovering a database in another region from geo-redundant backups.",
+    "definedIn": "database-backups"
+  },
+  {
+    "term": "backup retention",
+    "aliases": [
+      "retention period"
+    ],
+    "definition": "How long automatic backups are kept, and so how far back you can restore.",
+    "definedIn": "database-backups"
+  },
+  {
+    "term": "long-term retention",
+    "aliases": [
+      "LTR"
+    ],
+    "definition": "Keeping database backups for up to 10 years, for compliance.",
+    "definedIn": "database-backups"
+  },
+  {
+    "term": "recovery time objective",
+    "aliases": [
+      "RTO"
+    ],
+    "definition": "How long recovery from a failure may take.",
+    "definedIn": "database-backups"
+  },
+  {
+    "term": "transaction log",
+    "aliases": [
+      "transaction log backup",
+      "WAL"
+    ],
+    "definition": "The record of every change to a database, backed up often so restores can replay it.",
+    "definedIn": "database-backups"
+  }
+]

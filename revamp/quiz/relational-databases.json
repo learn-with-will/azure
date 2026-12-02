@@ -1,0 +1,555 @@
+[
+  {
+    "id": "db-01",
+    "topic": "relational-databases",
+    "lesson": "databases-on-azure",
+    "type": "single-choice",
+    "prompt": "What does a managed database service take off your hands, compared with a database on a VM?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Designing the tables"
+      },
+      {
+        "id": "b",
+        "text": "Patching the OS and engine, and taking backups"
+      },
+      {
+        "id": "c",
+        "text": "Choosing who may connect"
+      },
+      {
+        "id": "d",
+        "text": "Writing queries"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Azure runs the server; the data, its design and its security are still yours."
+  },
+  {
+    "id": "db-02",
+    "topic": "relational-databases",
+    "lesson": "databases-on-azure",
+    "type": "match-pair",
+    "prompt": "Match each need to the Azure service that fits it.",
+    "pairs": [
+      {
+        "left": "One SQL Server database, fully managed",
+        "right": "Azure SQL Database"
+      },
+      {
+        "left": "Move a SQL Server app with minimal changes",
+        "right": "Azure SQL Managed Instance"
+      },
+      {
+        "left": "Full control over the SQL Server engine",
+        "right": "SQL Server on Azure VMs"
+      },
+      {
+        "left": "Managed open-source PostgreSQL",
+        "right": "Azure Database for PostgreSQL"
+      }
+    ],
+    "explanation": "The Azure SQL family runs SQL Server; Azure Database for PostgreSQL and MySQL run open-source engines."
+  },
+  {
+    "id": "db-03",
+    "topic": "relational-databases",
+    "lesson": "databases-on-azure",
+    "type": "single-choice",
+    "prompt": "Which kind of database suits the café's orders: fixed fields, summed and grouped?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A relational database"
+      },
+      {
+        "id": "b",
+        "text": "A NoSQL key-value store"
+      },
+      {
+        "id": "c",
+        "text": "Blob Storage"
+      },
+      {
+        "id": "d",
+        "text": "A storage queue"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Data with a fixed shape that you query with SQL fits a relational database."
+  },
+  {
+    "id": "db-04",
+    "topic": "relational-databases",
+    "lesson": "databases-on-azure",
+    "type": "single-choice",
+    "prompt": "Which is Azure's NoSQL database service?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Azure SQL Database"
+      },
+      {
+        "id": "b",
+        "text": "Azure Cosmos DB"
+      },
+      {
+        "id": "c",
+        "text": "Azure Database for MySQL"
+      },
+      {
+        "id": "d",
+        "text": "SQL Managed Instance"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Cosmos DB stores data in other shapes, such as JSON documents, and scales out; chapter 16 covers it."
+  },
+  {
+    "id": "db-05",
+    "topic": "relational-databases",
+    "lesson": "azure-database-for-postgresql",
+    "type": "single-choice",
+    "prompt": "Which compute tier does Microsoft design for development and testing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Burstable"
+      },
+      {
+        "id": "b",
+        "text": "General Purpose"
+      },
+      {
+        "id": "c",
+        "text": "Memory Optimized"
+      },
+      {
+        "id": "d",
+        "text": "Business Critical"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Burstable uses CPU credits; under steady load they run out and performance drops sharply."
+  },
+  {
+    "id": "db-06",
+    "topic": "relational-databases",
+    "lesson": "azure-database-for-postgresql",
+    "type": "single-choice",
+    "prompt": "You create a server with public access. Who can connect before you add any firewall rules?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anyone with the password"
+      },
+      {
+        "id": "b",
+        "text": "Nobody: the firewall blocks everything by default"
+      },
+      {
+        "id": "c",
+        "text": "Any Azure service"
+      },
+      {
+        "id": "d",
+        "text": "Only the Azure portal"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Firewall rules list the IP ranges allowed to try to connect."
+  },
+  {
+    "id": "db-07",
+    "topic": "relational-databases",
+    "lesson": "azure-database-for-postgresql",
+    "type": "single-choice",
+    "prompt": "Your address is in a firewall rule. What else does a client need to connect?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing"
+      },
+      {
+        "id": "b",
+        "text": "A valid user name and password"
+      },
+      {
+        "id": "c",
+        "text": "A SAS token"
+      },
+      {
+        "id": "d",
+        "text": "A private endpoint"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A rule only gives a client the opportunity to connect; it must still authenticate."
+  },
+  {
+    "id": "db-08",
+    "topic": "relational-databases",
+    "lesson": "azure-database-for-postgresql",
+    "type": "single-choice",
+    "prompt": "What does a firewall rule from 0.0.0.0 to 0.0.0.0 allow?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing"
+      },
+      {
+        "id": "b",
+        "text": "Connections from all of Azure, including other customers' subscriptions"
+      },
+      {
+        "id": "c",
+        "text": "Only your web app"
+      },
+      {
+        "id": "d",
+        "text": "Only your own computer"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft warns about this; allow your app's outbound addresses instead."
+  },
+  {
+    "id": "db-09",
+    "topic": "relational-databases",
+    "lesson": "azure-database-for-postgresql",
+    "type": "multiple-choice",
+    "prompt": "Which environment variables does the pg package read for its connection? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "PGHOST"
+      },
+      {
+        "id": "b",
+        "text": "PGPASSWORD"
+      },
+      {
+        "id": "c",
+        "text": "PGSSLMODE"
+      },
+      {
+        "id": "d",
+        "text": "SHOP_NAME"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "psql reads the same PG variables, so no connection details sit in the code."
+  },
+  {
+    "id": "db-10",
+    "topic": "relational-databases",
+    "lesson": "azure-database-for-postgresql",
+    "type": "single-choice",
+    "prompt": "What happens to a stopped flexible server after seven days?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's deleted"
+      },
+      {
+        "id": "b",
+        "text": "It starts again automatically"
+      },
+      {
+        "id": "c",
+        "text": "It moves to Burstable"
+      },
+      {
+        "id": "d",
+        "text": "Its backups are removed"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Stopping ends compute billing at once; storage is still billed."
+  },
+  {
+    "id": "db-11",
+    "topic": "relational-databases",
+    "lesson": "azure-sql-database",
+    "type": "single-choice",
+    "prompt": "What is a logical server in Azure SQL Database?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A VM you patch"
+      },
+      {
+        "id": "b",
+        "text": "An administrative container for databases, their logins and firewall rules"
+      },
+      {
+        "id": "c",
+        "text": "A SQL Server licence"
+      },
+      {
+        "id": "d",
+        "text": "An elastic pool"
+      }
+    ],
+    "answer": "b",
+    "explanation": "It's not a SQL Server instance; there's no machine behind it to manage."
+  },
+  {
+    "id": "db-12",
+    "topic": "relational-databases",
+    "lesson": "azure-sql-database",
+    "type": "match-pair",
+    "prompt": "Match each term to its meaning.",
+    "pairs": [
+      {
+        "left": "DTU",
+        "right": "A bundled measure of CPU, memory, reads and writes"
+      },
+      {
+        "left": "vCore",
+        "right": "A logical CPU you choose separately from storage"
+      },
+      {
+        "left": "Serverless",
+        "right": "Compute that scales automatically and pauses when idle"
+      },
+      {
+        "left": "Elastic pool",
+        "right": "Databases sharing one set of resources"
+      }
+    ],
+    "explanation": "Microsoft recommends the vCore model; serverless is one of its compute tiers."
+  },
+  {
+    "id": "db-13",
+    "topic": "relational-databases",
+    "lesson": "azure-sql-database",
+    "type": "single-choice",
+    "prompt": "What does a serverless database cost while it's paused?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing at all"
+      },
+      {
+        "id": "b",
+        "text": "Only storage"
+      },
+      {
+        "id": "c",
+        "text": "Its maximum vCores"
+      },
+      {
+        "id": "d",
+        "text": "Its minimum vCores"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Compute cost is zero while paused; storage is still billed."
+  },
+  {
+    "id": "db-14",
+    "topic": "relational-databases",
+    "lesson": "azure-sql-database",
+    "type": "single-choice",
+    "prompt": "Which database suits serverless best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A database busy all day"
+      },
+      {
+        "id": "b",
+        "text": "A development database used now and then"
+      },
+      {
+        "id": "c",
+        "text": "Many databases in a pool"
+      },
+      {
+        "id": "d",
+        "text": "A database that can't tolerate any delay"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Serverless suits intermittent, unpredictable use; steady load suits provisioned compute."
+  },
+  {
+    "id": "db-15",
+    "topic": "relational-databases",
+    "lesson": "azure-sql-database",
+    "type": "fill-blank",
+    "prompt": "The default auto-pause delay for a General Purpose serverless database is ____ minutes.",
+    "answer": [
+      "60",
+      "sixty"
+    ],
+    "explanation": "The minimum is 15 minutes; -1 disables auto-pause."
+  },
+  {
+    "id": "db-16",
+    "topic": "relational-databases",
+    "lesson": "azure-sql-database",
+    "type": "single-choice",
+    "prompt": "Which vCore tier adds three replicas and low-latency local SSD storage?",
+    "options": [
+      {
+        "id": "a",
+        "text": "General Purpose"
+      },
+      {
+        "id": "b",
+        "text": "Business Critical"
+      },
+      {
+        "id": "c",
+        "text": "Hyperscale"
+      },
+      {
+        "id": "d",
+        "text": "Basic"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft puts its cost at about 2.7 times General Purpose."
+  },
+  {
+    "id": "db-17",
+    "topic": "relational-databases",
+    "lesson": "database-backups",
+    "type": "single-choice",
+    "prompt": "What is the default backup retention for both PostgreSQL flexible server and Azure SQL Database?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1 day"
+      },
+      {
+        "id": "b",
+        "text": "7 days"
+      },
+      {
+        "id": "c",
+        "text": "35 days"
+      },
+      {
+        "id": "d",
+        "text": "10 years"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Both can keep up to 35 days; long-term retention keeps backups up to 10 years."
+  },
+  {
+    "id": "db-18",
+    "topic": "relational-databases",
+    "lesson": "database-backups",
+    "type": "single-choice",
+    "prompt": "Where does a point-in-time restore of a PostgreSQL flexible server go?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Over the original server"
+      },
+      {
+        "id": "b",
+        "text": "To a new server in the same region"
+      },
+      {
+        "id": "c",
+        "text": "To a blob container"
+      },
+      {
+        "id": "d",
+        "text": "To the paired region only"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Azure SQL also restores into a new database; neither overwrites the original."
+  },
+  {
+    "id": "db-19",
+    "topic": "relational-databases",
+    "lesson": "database-backups",
+    "type": "single-choice",
+    "prompt": "When can you turn on geo-redundant backup for a PostgreSQL flexible server?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Any time"
+      },
+      {
+        "id": "b",
+        "text": "Only when you create the server"
+      },
+      {
+        "id": "c",
+        "text": "After the first backup"
+      },
+      {
+        "id": "d",
+        "text": "Only after a failover"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Azure SQL Database uses geo-redundant backup storage by default."
+  },
+  {
+    "id": "db-20",
+    "topic": "relational-databases",
+    "lesson": "database-backups",
+    "type": "match-pair",
+    "prompt": "Match each term to its meaning.",
+    "pairs": [
+      {
+        "left": "RPO",
+        "right": "How much recent data a recovery might lose"
+      },
+      {
+        "left": "RTO",
+        "right": "How long recovery takes"
+      },
+      {
+        "left": "PITR",
+        "right": "Restoring data as it was at a chosen moment"
+      },
+      {
+        "left": "Geo-restore",
+        "right": "Recovering in another region from geo-redundant backups"
+      }
+    ],
+    "explanation": "The café can lose five minutes of orders and be down for an hour."
+  },
+  {
+    "id": "db-21",
+    "topic": "relational-databases",
+    "lesson": "database-backups",
+    "type": "single-choice",
+    "prompt": "A script deleted all orders in a ZRS-backed database. What recovers them?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The zone copies"
+      },
+      {
+        "id": "b",
+        "text": "A point-in-time restore to just before the script ran"
+      },
+      {
+        "id": "c",
+        "text": "Failover to another zone"
+      },
+      {
+        "id": "d",
+        "text": "Nothing"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Redundancy copies the delete too; backups let you go back in time."
+  }
+]

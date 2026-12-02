@@ -170,12 +170,34 @@
     "definedIn": "azure-portal-and-cloud-shell"
   },
   {
+    "term": "Azure Cosmos DB",
+    "aliases": [
+      "Cosmos DB"
+    ],
+    "definition": "Azure's managed NoSQL database service.",
+    "definedIn": "databases-on-azure"
+  },
+  {
     "term": "Azure Data Box",
     "aliases": [
       "Data Box"
     ],
     "definition": "A physical device Microsoft ships to you for moving very large amounts of data into Azure.",
     "definedIn": "storage-accounts"
+  },
+  {
+    "term": "Azure Database for MySQL",
+    "aliases": [],
+    "definition": "Azure's managed MySQL service.",
+    "definedIn": "databases-on-azure"
+  },
+  {
+    "term": "Azure Database for PostgreSQL",
+    "aliases": [
+      "Azure Database for PostgreSQL flexible server"
+    ],
+    "definition": "Azure's managed PostgreSQL service; the current offering is the flexible server.",
+    "definedIn": "databases-on-azure"
   },
   {
     "term": "Azure DNS",
@@ -230,6 +252,12 @@
     "definedIn": "regions"
   },
   {
+    "term": "Azure Hybrid Benefit",
+    "aliases": [],
+    "definition": "Using existing on-premises licences, such as SQL Server's, to save on Azure costs.",
+    "definedIn": "azure-sql-database"
+  },
+  {
     "term": "Azure Marketplace",
     "aliases": [
       "Marketplace"
@@ -279,6 +307,22 @@
     "definedIn": "azure-pricing"
   },
   {
+    "term": "Azure SQL Database",
+    "aliases": [
+      "SQL Database"
+    ],
+    "definition": "Azure's fully managed SQL Server database, sold by DTU or vCore.",
+    "definedIn": "databases-on-azure"
+  },
+  {
+    "term": "Azure SQL Managed Instance",
+    "aliases": [
+      "SQL Managed Instance"
+    ],
+    "definition": "A managed SQL Server instance with high compatibility for moving existing apps.",
+    "definedIn": "databases-on-azure"
+  },
+  {
     "term": "Azure Virtual Desktop",
     "aliases": [
       "AVD"
@@ -291,6 +335,14 @@
     "aliases": [],
     "definition": "Microsoft's local emulator for Azure Blob, Queue and Table storage.",
     "definedIn": "function-apps"
+  },
+  {
+    "term": "backup retention",
+    "aliases": [
+      "retention period"
+    ],
+    "definition": "How long automatic backups are kept, and so how far back you can restore.",
+    "definedIn": "database-backups"
   },
   {
     "term": "billing zone",
@@ -334,6 +386,14 @@
     ],
     "definition": "A planned amount of spending for a scope and period, with alerts at chosen percentages. It never stops resources.",
     "definedIn": "budgets-and-cost-alerts"
+  },
+  {
+    "term": "Burstable tier",
+    "aliases": [
+      "Burstable"
+    ],
+    "definition": "A database compute tier using CPU credits, meant for development and testing.",
+    "definedIn": "azure-database-for-postgresql"
   },
   {
     "term": "CapEx",
@@ -531,12 +591,29 @@
     "definedIn": "custom-domains-and-certificates"
   },
   {
+    "term": "DTU",
+    "aliases": [
+      "database transaction unit",
+      "DTU-based purchasing model"
+    ],
+    "definition": "Database transaction unit: a blended measure of CPU, memory, reads and writes sold in bundles.",
+    "definedIn": "azure-sql-database"
+  },
+  {
     "term": "early deletion fee",
     "aliases": [
       "early deletion"
     ],
     "definition": "A charge for the remaining days when a blob leaves cool, cold or archive before the minimum period.",
     "definedIn": "access-tiers-and-lifecycle"
+  },
+  {
+    "term": "elastic pool",
+    "aliases": [
+      "elastic pools"
+    ],
+    "definition": "A group of databases on one server sharing a set amount of resources.",
+    "definedIn": "azure-sql-database"
   },
   {
     "term": "elasticity",
@@ -577,12 +654,29 @@
     "definedIn": "storage-redundancy"
   },
   {
+    "term": "firewall rule",
+    "aliases": [
+      "firewall rules",
+      "server-level firewall rule"
+    ],
+    "definition": "A server-level rule listing the public IP range allowed to try to connect to a database.",
+    "definedIn": "azure-database-for-postgresql"
+  },
+  {
     "term": "Flex Consumption plan",
     "aliases": [
       "Flex Consumption"
     ],
     "definition": "Microsoft's recommended serverless Functions plan: Linux, fast scale-out to 1,000 instances, virtual networks, choice of memory.",
     "definedIn": "functions-hosting-plans"
+  },
+  {
+    "term": "flexible server",
+    "aliases": [
+      "flexible servers"
+    ],
+    "definition": "A managed PostgreSQL or MySQL server in Azure that holds one or more databases.",
+    "definedIn": "azure-database-for-postgresql"
   },
   {
     "term": "forecasted alert",
@@ -616,6 +710,12 @@
     ],
     "definition": "The standard storage account type, supporting all four storage services; --kind StorageV2.",
     "definedIn": "storage-accounts"
+  },
+  {
+    "term": "geo-restore",
+    "aliases": [],
+    "definition": "Recovering a database in another region from geo-redundant backups.",
+    "definedIn": "database-backups"
   },
   {
     "term": "geography",
@@ -714,12 +814,28 @@
     "definedIn": "web-apps"
   },
   {
+    "term": "logical server",
+    "aliases": [
+      "SQL logical server"
+    ],
+    "definition": "In Azure SQL Database, an administrative container for databases, logins and firewall rules.",
+    "definedIn": "azure-sql-database"
+  },
+  {
     "term": "logical zone",
     "aliases": [
       "logical zones"
     ],
     "definition": "The zone number (1, 2, 3) your subscription sees, mapped to a physical zone separately for each subscription.",
     "definedIn": "availability-zones"
+  },
+  {
+    "term": "long-term retention",
+    "aliases": [
+      "LTR"
+    ],
+    "definition": "Keeping database backups for up to 10 years, for compliance.",
+    "definedIn": "database-backups"
   },
   {
     "term": "LRS",
@@ -729,6 +845,14 @@
     ],
     "definition": "Locally redundant storage: three copies of the data in one datacenter, the cheapest redundancy option.",
     "definedIn": "project-menu-page"
+  },
+  {
+    "term": "managed database",
+    "aliases": [
+      "managed database service"
+    ],
+    "definition": "A database service where Azure runs, patches and backs up the server, and you manage the data.",
+    "definedIn": "databases-on-azure"
   },
   {
     "term": "managed disk",
@@ -825,6 +949,14 @@
     "definedIn": "availability-zones"
   },
   {
+    "term": "NoSQL database",
+    "aliases": [
+      "NoSQL"
+    ],
+    "definition": "A database that stores data in shapes other than tables, such as documents or key-value pairs.",
+    "definedIn": "databases-on-azure"
+  },
+  {
     "term": "on-premises",
     "aliases": [
       "on premises"
@@ -856,6 +988,15 @@
     "definedIn": "azure-pricing"
   },
   {
+    "term": "outbound IP address",
+    "aliases": [
+      "outbound IP addresses",
+      "possibleOutboundIpAddresses"
+    ],
+    "definition": "An address an App Service app uses for its outgoing connections; firewalls must allow it.",
+    "definedIn": "azure-database-for-postgresql"
+  },
+  {
     "term": "PaaS",
     "aliases": [
       "platform as a service"
@@ -868,6 +1009,14 @@
     "aliases": [],
     "definition": "Paying for Azure use as you go, with no credit and no spending limit. Upgrading the free account switches to it.",
     "definedIn": "accounts-tenants-and-subscriptions"
+  },
+  {
+    "term": "point-in-time restore",
+    "aliases": [
+      "PITR"
+    ],
+    "definition": "Restoring a database as it was at a chosen moment in the retention period, into a new server or database.",
+    "definedIn": "database-backups"
   },
   {
     "term": "Premium plan",
@@ -900,6 +1049,12 @@
     "definedIn": "cloud-deployment-models"
   },
   {
+    "term": "psql",
+    "aliases": [],
+    "definition": "PostgreSQL's command-line client.",
+    "definedIn": "azure-database-for-postgresql"
+  },
+  {
     "term": "public cloud",
     "aliases": [],
     "definition": "Cloud services built and run by a provider and available to anyone who pays.",
@@ -921,6 +1076,14 @@
     ],
     "definition": "How much recent data could be lost in a disaster; for geo-replication, the writes not yet copied.",
     "definedIn": "storage-redundancy"
+  },
+  {
+    "term": "recovery time objective",
+    "aliases": [
+      "RTO"
+    ],
+    "definition": "How long recovery from a failure may take.",
+    "definedIn": "database-backups"
   },
   {
     "term": "region",
@@ -947,6 +1110,14 @@
     ],
     "definition": "Moving a blob from archive back to an online tier so it can be read; it can take hours.",
     "definedIn": "access-tiers-and-lifecycle"
+  },
+  {
+    "term": "relational database",
+    "aliases": [
+      "relational databases"
+    ],
+    "definition": "A database that stores rows in tables with defined columns and is queried with SQL.",
+    "definedIn": "databases-on-azure"
   },
   {
     "term": "reservation",
@@ -1049,6 +1220,14 @@
     "definedIn": "cloud-service-models"
   },
   {
+    "term": "serverless compute tier",
+    "aliases": [
+      "auto-pause"
+    ],
+    "definition": "Azure SQL Database compute that scales automatically and pauses when idle.",
+    "definedIn": "azure-sql-database"
+  },
+  {
     "term": "shared access signature",
     "aliases": [
       "SAS",
@@ -1112,6 +1291,14 @@
     ],
     "definition": "A VM that uses spare Azure capacity at a lower price and can be evicted when Azure needs it back.",
     "definedIn": "azure-pricing"
+  },
+  {
+    "term": "SQL Server on Azure VMs",
+    "aliases": [
+      "SQL Server on Azure Virtual Machines"
+    ],
+    "definition": "SQL Server installed on a virtual machine you manage: the IaaS option, with full engine control.",
+    "definedIn": "databases-on-azure"
   },
   {
     "term": "SSH",
@@ -1231,6 +1418,15 @@
     "definedIn": "accounts-tenants-and-subscriptions"
   },
   {
+    "term": "transaction log",
+    "aliases": [
+      "transaction log backup",
+      "WAL"
+    ],
+    "definition": "The record of every change to a database, backed up often so restores can replay it.",
+    "definedIn": "database-backups"
+  },
+  {
     "term": "trigger",
     "aliases": [
       "triggers"
@@ -1261,6 +1457,15 @@
     ],
     "definition": "The current Node.js model for Azure Functions, where each function is registered in code with app.http, app.timer and so on.",
     "definedIn": "azure-functions"
+  },
+  {
+    "term": "vCore",
+    "aliases": [
+      "vCores",
+      "vCore-based purchasing model"
+    ],
+    "definition": "A logical CPU; the vCore model sizes compute and storage separately.",
+    "definedIn": "azure-sql-database"
   },
   {
     "term": "vCPU",
