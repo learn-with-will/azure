@@ -13,9 +13,9 @@ _What the cloud is, the ways to use it, and why a small business would._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 1.1 | **Cloud computing** | `cloud-computing` | Concept | The café's back-office server and what goes wrong (it dies at lunch, the holiday rush, buying hardware up front); renting computing over the internet; the five NIST characteristics in plain words; CapEx vs. OpEx and paying for what you use; scalability vs. elasticity; why the cloud isn't automatically cheaper. | `cloud-computing-principles`, `capex-vs-opex-economics` | L1 | ⬜ |
+| 1.1 | **Cloud computing** | `cloud-computing` | Concept | The café's back-office server and what goes wrong (it dies at lunch, the holiday rush, buying hardware up front); renting computing over the internet; the five NIST characteristics in plain words; CapEx vs. OpEx and paying for what you use; scalability vs. elasticity; why the cloud isn't automatically cheaper. | `cloud-computing-principles`, `capex-vs-opex-economics` | L1 | ✅ |
 | 1.2 | **Cloud service models** | `cloud-service-models` | Concept | IaaS, PaaS and SaaS through one question: who looks after what? The shared responsibility table (what moves to Microsoft, what is always yours: data, accounts, devices); serverless as PaaS taken further; where the café's ordering app could run. | `cloud-service-models-iaas-paas-saas`, `shared-responsibility-model` | L1 | ✅ |
-| 1.3 | **Cloud deployment models** | `cloud-deployment-models` | Concept | Public, private, hybrid and multicloud; when each makes sense; Azure Arc in one paragraph; which one the café is choosing. | `cloud-deployment-models` | L1 | ⬜ |
+| 1.3 | **Cloud deployment models** | `cloud-deployment-models` | Concept | Public, private, hybrid and multicloud; when each makes sense; Azure Arc in one paragraph; which one the café is choosing. | `cloud-deployment-models` | L1 | ✅ |
 
 ### 2. Azure
 
@@ -289,4 +289,4 @@ _Reviewing the design, and the final project._
 | L23 | `reliability-and-scaling` | slas-and-composite-availability, autoscaling, backup-and-disaster-recovery |
 | L24 | `well-architected-and-capstone` | azure-well-architected-framework, cloud-adoption-framework, project-cafe-in-production |
 
-**23 chapters, 84 lessons**, 2 written.
+**23 chapters, 84 lessons**, 4 written.

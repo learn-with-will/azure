@@ -1,0 +1,171 @@
+[
+  {
+    "term": "Azure Arc",
+    "aliases": [],
+    "definition": "A set of Microsoft technologies for managing servers and services outside Azure with Azure's tools.",
+    "definedIn": "cloud-deployment-models"
+  },
+  {
+    "term": "CapEx",
+    "aliases": [
+      "capital expenditure"
+    ],
+    "definition": "Capital expenditure: money spent up front on things you own, such as servers and network equipment.",
+    "definedIn": "cloud-computing"
+  },
+  {
+    "term": "cloud computing",
+    "aliases": [
+      "the cloud"
+    ],
+    "definition": "The delivery of computing services, such as servers, storage, databases and networks, over the internet, paid for as you use them.",
+    "definedIn": "cloud-computing"
+  },
+  {
+    "term": "cloud provider",
+    "aliases": [
+      "cloud providers"
+    ],
+    "definition": "A company that runs datacenters and rents computing services from them, such as Microsoft with Azure.",
+    "definedIn": "cloud-computing"
+  },
+  {
+    "term": "consumption-based model",
+    "aliases": [
+      "pay-as-you-go"
+    ],
+    "definition": "Paying for the IT resources you use, and nothing more, instead of buying capacity in advance.",
+    "definedIn": "cloud-computing"
+  },
+  {
+    "term": "datacenter",
+    "aliases": [
+      "datacenters",
+      "data center"
+    ],
+    "definition": "A building full of servers, with its own power, cooling, network and security.",
+    "definedIn": "cloud-computing"
+  },
+  {
+    "term": "elasticity",
+    "aliases": [
+      "rapid elasticity"
+    ],
+    "definition": "Capacity that follows demand up and down quickly, often automatically.",
+    "definedIn": "cloud-computing"
+  },
+  {
+    "term": "horizontal scaling",
+    "aliases": [
+      "scaling out",
+      "scale out"
+    ],
+    "definition": "Adding or removing machines that share the work. Also called scaling out or in.",
+    "definedIn": "cloud-computing"
+  },
+  {
+    "term": "hybrid cloud",
+    "aliases": [
+      "hybrid"
+    ],
+    "definition": "An environment that connects public and private clouds so they work together.",
+    "definedIn": "cloud-deployment-models"
+  },
+  {
+    "term": "IaaS",
+    "aliases": [
+      "infrastructure as a service"
+    ],
+    "definition": "Infrastructure as a service: renting virtual machines, disks and networks, and managing the operating system and everything above it yourself.",
+    "definedIn": "cloud-service-models"
+  },
+  {
+    "term": "multicloud",
+    "aliases": [],
+    "definition": "Using services from more than one public cloud provider.",
+    "definedIn": "cloud-deployment-models"
+  },
+  {
+    "term": "on-premises",
+    "aliases": [
+      "on premises"
+    ],
+    "definition": "Run on your own hardware, on your own premises, by your own team.",
+    "definedIn": "cloud-service-models"
+  },
+  {
+    "term": "OpEx",
+    "aliases": [
+      "operational expenditure"
+    ],
+    "definition": "Operational expenditure: money spent over time on services as you use them. Cloud spending is OpEx.",
+    "definedIn": "cloud-computing"
+  },
+  {
+    "term": "PaaS",
+    "aliases": [
+      "platform as a service"
+    ],
+    "definition": "Platform as a service: a platform that runs your app while the provider manages the virtual machines and operating systems.",
+    "definedIn": "cloud-service-models"
+  },
+  {
+    "term": "private cloud",
+    "aliases": [],
+    "definition": "A cloud environment used by a single organization only.",
+    "definedIn": "cloud-deployment-models"
+  },
+  {
+    "term": "public cloud",
+    "aliases": [],
+    "definition": "Cloud services built and run by a provider and available to anyone who pays.",
+    "definedIn": "cloud-deployment-models"
+  },
+  {
+    "term": "SaaS",
+    "aliases": [
+      "software as a service"
+    ],
+    "definition": "Software as a service: a finished application the provider runs, which you only set up and use.",
+    "definedIn": "cloud-service-models"
+  },
+  {
+    "term": "scalability",
+    "aliases": [],
+    "definition": "The ability to adjust resources to meet demand.",
+    "definedIn": "cloud-computing"
+  },
+  {
+    "term": "serverless",
+    "aliases": [],
+    "definition": "Running small pieces of code when something happens, without managing or keeping servers running yourself.",
+    "definedIn": "cloud-service-models"
+  },
+  {
+    "term": "shared responsibility model",
+    "aliases": [
+      "shared responsibility"
+    ],
+    "definition": "Microsoft's table of which layers you look after and which Microsoft looks after, for each service model.",
+    "definedIn": "cloud-service-models"
+  },
+  {
+    "term": "vertical scaling",
+    "aliases": [
+      "scaling up",
+      "scale up"
+    ],
+    "definition": "Making one machine bigger or smaller, with more or fewer processors or memory. Also called scaling up or down.",
+    "definedIn": "cloud-computing"
+  },
+  {
+    "term": "virtual machine",
+    "aliases": [
+      "VM",
+      "VMs",
+      "virtual machines"
+    ],
+    "definition": "A computer made in software on a provider's hardware, used like your own server.",
+    "definedIn": "cloud-service-models"
+  }
+]

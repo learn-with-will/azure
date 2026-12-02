@@ -1,0 +1,323 @@
+[
+  {
+    "id": "cc-01",
+    "topic": "cloud-computing",
+    "lesson": "cloud-computing",
+    "type": "single-choice",
+    "prompt": "Which sentence best describes cloud computing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Buying faster servers for your own office"
+      },
+      {
+        "id": "b",
+        "text": "The delivery of computing services over the internet"
+      },
+      {
+        "id": "c",
+        "text": "Storing files on a USB stick"
+      },
+      {
+        "id": "d",
+        "text": "Any website that uses a database"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft defines cloud computing as the delivery of computing services, such as servers, storage, databases and networks, over the internet."
+  },
+  {
+    "id": "cc-02",
+    "topic": "cloud-computing",
+    "lesson": "cloud-computing",
+    "type": "multiple-choice",
+    "prompt": "Which of these are among NIST's five essential characteristics of cloud computing? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "On-demand self-service"
+      },
+      {
+        "id": "b",
+        "text": "Resource pooling"
+      },
+      {
+        "id": "c",
+        "text": "A one-year contract"
+      },
+      {
+        "id": "d",
+        "text": "Measured service"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
+    "explanation": "The five are on-demand self-service, broad network access, resource pooling, rapid elasticity and measured service. Contract length is not one of them."
+  },
+  {
+    "id": "cc-03",
+    "topic": "cloud-computing",
+    "lesson": "cloud-computing",
+    "type": "match-pair",
+    "prompt": "Match each term to its meaning.",
+    "pairs": [
+      {
+        "left": "CapEx",
+        "right": "Money spent up front on things you own"
+      },
+      {
+        "left": "OpEx",
+        "right": "Money spent over time on services you use"
+      },
+      {
+        "left": "Vertical scaling",
+        "right": "Making one machine bigger"
+      },
+      {
+        "left": "Horizontal scaling",
+        "right": "Adding more machines that share the work"
+      }
+    ],
+    "explanation": "Cloud services are paid as you use them (OpEx). Scaling up makes a machine bigger; scaling out adds machines."
+  },
+  {
+    "id": "cc-04",
+    "topic": "cloud-computing",
+    "lesson": "cloud-computing",
+    "type": "single-choice",
+    "prompt": "The café runs three copies of its order system at lunchtime and one in the evening. What is this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vertical scaling"
+      },
+      {
+        "id": "b",
+        "text": "Horizontal scaling with elasticity"
+      },
+      {
+        "id": "c",
+        "text": "A private cloud"
+      },
+      {
+        "id": "d",
+        "text": "Measured service"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Adding and removing copies is horizontal scaling; doing it to follow demand, both up and down, is elasticity."
+  },
+  {
+    "id": "cc-05",
+    "topic": "cloud-computing",
+    "lesson": "cloud-computing",
+    "type": "single-choice",
+    "prompt": "A cloud server is left running all year while it does almost nothing. What happens to the bill?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing, idle resources are free"
+      },
+      {
+        "id": "b",
+        "text": "You pay for it, because a running resource counts as used"
+      },
+      {
+        "id": "c",
+        "text": "Azure turns it off automatically"
+      },
+      {
+        "id": "d",
+        "text": "You only pay for the network traffic"
+      }
+    ],
+    "answer": "b",
+    "explanation": "In a consumption-based model you pay while resources run, busy or not. Savings come from switching off and right-sizing."
+  },
+  {
+    "id": "cc-06",
+    "topic": "cloud-computing",
+    "lesson": "cloud-service-models",
+    "type": "ordering",
+    "prompt": "Order these from the MOST you look after yourself to the LEAST.",
+    "items": [
+      {
+        "id": "s2",
+        "text": "IaaS"
+      },
+      {
+        "id": "s4",
+        "text": "SaaS"
+      },
+      {
+        "id": "s1",
+        "text": "On-premises"
+      },
+      {
+        "id": "s3",
+        "text": "PaaS"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "explanation": "On-premises you run everything; IaaS hands over the hardware; PaaS also the operating system; SaaS is a finished app you only set up."
+  },
+  {
+    "id": "cc-07",
+    "topic": "cloud-computing",
+    "lesson": "cloud-service-models",
+    "type": "single-choice",
+    "prompt": "The café deploys its Node.js code to Azure App Service and never signs in to a server. Which service model is this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "IaaS"
+      },
+      {
+        "id": "b",
+        "text": "PaaS"
+      },
+      {
+        "id": "c",
+        "text": "SaaS"
+      },
+      {
+        "id": "d",
+        "text": "On-premises"
+      }
+    ],
+    "answer": "b",
+    "explanation": "PaaS runs your code on a platform where the provider manages the virtual machines and operating systems. Microsoft lists App Service as PaaS."
+  },
+  {
+    "id": "cc-08",
+    "topic": "cloud-computing",
+    "lesson": "cloud-service-models",
+    "type": "multiple-choice",
+    "prompt": "According to Microsoft's shared responsibility model, which stay YOUR responsibility in every service model? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Your data"
+      },
+      {
+        "id": "b",
+        "text": "The physical datacenter"
+      },
+      {
+        "id": "c",
+        "text": "Accounts and who may access what"
+      },
+      {
+        "id": "d",
+        "text": "The devices people use to reach your services"
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d"
+    ],
+    "explanation": "Data, endpoints (devices), accounts and access management always stay with you. The physical datacenter is always Microsoft's job in the cloud."
+  },
+  {
+    "id": "cc-09",
+    "topic": "cloud-computing",
+    "lesson": "cloud-service-models",
+    "type": "fill-blank",
+    "prompt": "In IaaS, who updates the virtual machine's operating system: you or Microsoft? ____",
+    "answer": [
+      "you",
+      "the customer",
+      "customer"
+    ],
+    "explanation": "In IaaS you get a virtual machine and manage its operating system and everything above it yourself."
+  },
+  {
+    "id": "cc-10",
+    "topic": "cloud-computing",
+    "lesson": "cloud-deployment-models",
+    "type": "single-choice",
+    "prompt": "What does \"public\" mean in public cloud?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Your data can be seen by anyone"
+      },
+      {
+        "id": "b",
+        "text": "Anyone can buy and use the provider's services"
+      },
+      {
+        "id": "c",
+        "text": "The cloud is owned by the government"
+      },
+      {
+        "id": "d",
+        "text": "It only hosts public websites"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A public cloud is built and run by a provider and is available to anyone who pays. Each customer's resources are kept apart."
+  },
+  {
+    "id": "cc-11",
+    "topic": "cloud-computing",
+    "lesson": "cloud-deployment-models",
+    "type": "match-pair",
+    "prompt": "Match each cloud model to a situation where it fits.",
+    "pairs": [
+      {
+        "left": "Public",
+        "right": "A small café that wants pay-per-use"
+      },
+      {
+        "left": "Private",
+        "right": "Rules demand hardware used by one organization only"
+      },
+      {
+        "left": "Hybrid",
+        "right": "A private datacenter connected to a public cloud"
+      },
+      {
+        "left": "Multicloud",
+        "right": "Using services from two public providers"
+      }
+    ],
+    "explanation": "Public suits most small businesses; private gives one organization its own cloud; hybrid connects private and public; multicloud uses several providers."
+  },
+  {
+    "id": "cc-12",
+    "topic": "cloud-computing",
+    "lesson": "cloud-deployment-models",
+    "type": "single-choice",
+    "prompt": "What is Azure Arc for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Moving data out of Azure"
+      },
+      {
+        "id": "b",
+        "text": "Managing servers and services outside Azure with Azure's tools"
+      },
+      {
+        "id": "c",
+        "text": "Running VMware in Azure"
+      },
+      {
+        "id": "d",
+        "text": "Creating a private cloud"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Azure Arc helps manage environments in Azure, in your datacenter, in hybrid setups and across other clouds. Azure VMware Solution is the one for VMware workloads."
+  }
+]
