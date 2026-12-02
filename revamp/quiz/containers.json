@@ -1,0 +1,439 @@
+[
+  {
+    "id": "ct-01",
+    "topic": "containers",
+    "lesson": "containers-on-azure",
+    "type": "match-pair",
+    "prompt": "Match each service to what it is.",
+    "pairs": [
+      {
+        "left": "Container Instances",
+        "right": "One container group, no orchestration"
+      },
+      {
+        "left": "Container Apps",
+        "right": "Serverless apps on managed Kubernetes"
+      },
+      {
+        "left": "AKS",
+        "right": "Managed Kubernetes with your own node pools"
+      },
+      {
+        "left": "Web App for Containers",
+        "right": "App Service running your image"
+      }
+    ],
+    "explanation": "From the least to the most control: ACI and App Service, Container Apps, AKS."
+  },
+  {
+    "id": "ct-02",
+    "topic": "containers",
+    "lesson": "containers-on-azure",
+    "type": "single-choice",
+    "prompt": "The café wants its one small HTTP API to scale with traffic and drop to nothing at night. Which service fits best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AKS"
+      },
+      {
+        "id": "b",
+        "text": "Azure Container Apps"
+      },
+      {
+        "id": "c",
+        "text": "Container Instances"
+      },
+      {
+        "id": "d",
+        "text": "A virtual machine"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Container Apps has HTTP ingress, scale rules and scale to zero, without a cluster to run."
+  },
+  {
+    "id": "ct-03",
+    "topic": "containers",
+    "lesson": "containers-on-azure",
+    "type": "single-choice",
+    "prompt": "Which requirement points to AKS rather than Container Apps?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An HTTPS address"
+      },
+      {
+        "id": "b",
+        "text": "Kubernetes network policies between many components"
+      },
+      {
+        "id": "c",
+        "text": "Scaling to zero"
+      },
+      {
+        "id": "d",
+        "text": "Pulling from ACR"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft's guide notes deny-by-default network controls between components as an AKS-only feature."
+  },
+  {
+    "id": "ct-04",
+    "topic": "containers",
+    "lesson": "azure-container-registry",
+    "type": "single-choice",
+    "prompt": "What does az acr build do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Builds the Dockerfile in Azure and pushes the image to the registry"
+      },
+      {
+        "id": "b",
+        "text": "Creates a registry"
+      },
+      {
+        "id": "c",
+        "text": "Runs the container"
+      },
+      {
+        "id": "d",
+        "text": "Scans the image"
+      }
+    ],
+    "answer": "a",
+    "explanation": "It uses ACR Tasks, so no local Docker is needed."
+  },
+  {
+    "id": "ct-05",
+    "topic": "containers",
+    "lesson": "azure-container-registry",
+    "type": "single-choice",
+    "prompt": "Which ACR tier adds geo-replication and private endpoints?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Basic"
+      },
+      {
+        "id": "b",
+        "text": "Standard"
+      },
+      {
+        "id": "c",
+        "text": "Premium"
+      },
+      {
+        "id": "d",
+        "text": "Free"
+      }
+    ],
+    "answer": "c",
+    "explanation": "All tiers share the same APIs; Premium adds these features and more throughput."
+  },
+  {
+    "id": "ct-06",
+    "topic": "containers",
+    "lesson": "azure-container-registry",
+    "type": "single-choice",
+    "prompt": "How should Container Apps pull a private image from ACR?",
+    "options": [
+      {
+        "id": "a",
+        "text": "With the admin account"
+      },
+      {
+        "id": "b",
+        "text": "With a managed identity that has AcrPull"
+      },
+      {
+        "id": "c",
+        "text": "With a public registry"
+      },
+      {
+        "id": "d",
+        "text": "With a SAS token"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The admin account is off by default and meant for a single user, mainly for testing."
+  },
+  {
+    "id": "ct-07",
+    "topic": "containers",
+    "lesson": "azure-container-registry",
+    "type": "fill-blank",
+    "prompt": "The full name of the café's image is <registry>.____.io/cafe-api:1.0.",
+    "answer": [
+      "azurecr"
+    ],
+    "explanation": "The registry name becomes its login server, <name>.azurecr.io."
+  },
+  {
+    "id": "ct-08",
+    "topic": "containers",
+    "lesson": "azure-container-instances",
+    "type": "single-choice",
+    "prompt": "What kind of identity must Container Instances use to pull from ACR?",
+    "options": [
+      {
+        "id": "a",
+        "text": "System-assigned"
+      },
+      {
+        "id": "b",
+        "text": "User-assigned"
+      },
+      {
+        "id": "c",
+        "text": "The admin account only"
+      },
+      {
+        "id": "d",
+        "text": "None; ACR is public"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft states system-assigned identities aren't supported for ACI image pulls."
+  },
+  {
+    "id": "ct-09",
+    "topic": "containers",
+    "lesson": "azure-container-instances",
+    "type": "match-pair",
+    "prompt": "Match each restart policy to what happens when the process exits.",
+    "pairs": [
+      {
+        "left": "Always",
+        "right": "Restart it (the default)"
+      },
+      {
+        "left": "OnFailure",
+        "right": "Restart only after an error"
+      },
+      {
+        "left": "Never",
+        "right": "Don't restart a clean exit"
+      }
+    ],
+    "explanation": "Servers use Always; one-off jobs use OnFailure or Never."
+  },
+  {
+    "id": "ct-10",
+    "topic": "containers",
+    "lesson": "azure-container-instances",
+    "type": "single-choice",
+    "prompt": "The café's container is up but unreachable on port 3000. What's the likely cause?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The image is private"
+      },
+      {
+        "id": "b",
+        "text": "--ports wasn't set, so only the default 80 is open"
+      },
+      {
+        "id": "c",
+        "text": "The restart policy is Always"
+      },
+      {
+        "id": "d",
+        "text": "ACI needs AKS"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Open the port the app listens on."
+  },
+  {
+    "id": "ct-11",
+    "topic": "containers",
+    "lesson": "azure-container-apps",
+    "type": "single-choice",
+    "prompt": "In Container Apps, which change creates a new revision?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Turning ingress on"
+      },
+      {
+        "id": "b",
+        "text": "Changing a secret value"
+      },
+      {
+        "id": "c",
+        "text": "Changing the container image"
+      },
+      {
+        "id": "d",
+        "text": "Switching the revision mode"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Image, container settings and scale rules are revision-scope; ingress, secrets and revision mode are app-wide."
+  },
+  {
+    "id": "ct-12",
+    "topic": "containers",
+    "lesson": "azure-container-apps",
+    "type": "single-choice",
+    "prompt": "What are Container Apps' default minimum and maximum replicas?",
+    "options": [
+      {
+        "id": "a",
+        "text": "0 and 10"
+      },
+      {
+        "id": "b",
+        "text": "1 and 5"
+      },
+      {
+        "id": "c",
+        "text": "1 and 10"
+      },
+      {
+        "id": "d",
+        "text": "0 and 1,000"
+      }
+    ],
+    "answer": "a",
+    "explanation": "With no scale rule, an HTTP rule scales between 0 and 10 replicas."
+  },
+  {
+    "id": "ct-13",
+    "topic": "containers",
+    "lesson": "azure-container-apps",
+    "type": "single-choice",
+    "prompt": "Why should an app without ingress set a minimum of 1 or a scale rule?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Otherwise it can scale to zero with nothing to wake it"
+      },
+      {
+        "id": "b",
+        "text": "It can't start otherwise"
+      },
+      {
+        "id": "c",
+        "text": "Ingress is required for logs"
+      },
+      {
+        "id": "d",
+        "text": "Revisions need it"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Microsoft warns that such an app scales to zero and has no way of starting back up."
+  },
+  {
+    "id": "ct-14",
+    "topic": "containers",
+    "lesson": "azure-container-apps",
+    "type": "single-choice",
+    "prompt": "What does KEDA do in Container Apps?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Encrypts traffic"
+      },
+      {
+        "id": "b",
+        "text": "Drives event-based scaling of replicas"
+      },
+      {
+        "id": "c",
+        "text": "Stores images"
+      },
+      {
+        "id": "d",
+        "text": "Runs Dapr"
+      }
+    ],
+    "answer": "b",
+    "explanation": "KEDA scale rules watch HTTP, TCP, CPU, memory or event sources such as queues."
+  },
+  {
+    "id": "ct-15",
+    "topic": "containers",
+    "lesson": "azure-kubernetes-service",
+    "type": "single-choice",
+    "prompt": "In AKS, who runs the control plane (API server, etcd, scheduler)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "You, on your own VMs"
+      },
+      {
+        "id": "b",
+        "text": "Azure"
+      },
+      {
+        "id": "c",
+        "text": "The Kubernetes community"
+      },
+      {
+        "id": "d",
+        "text": "Container Apps"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The node pools, their sizes and upgrades remain yours, unless you use AKS Automatic."
+  },
+  {
+    "id": "ct-16",
+    "topic": "containers",
+    "lesson": "azure-kubernetes-service",
+    "type": "single-choice",
+    "prompt": "Which network model does Microsoft recommend for most new AKS clusters?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Kubenet"
+      },
+      {
+        "id": "b",
+        "text": "Azure CNI Overlay"
+      },
+      {
+        "id": "c",
+        "text": "Azure CNI Node Subnet"
+      },
+      {
+        "id": "d",
+        "text": "No networking"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Kubenet is legacy and retires on 31 March 2028."
+  },
+  {
+    "id": "ct-17",
+    "topic": "containers",
+    "lesson": "azure-kubernetes-service",
+    "type": "single-choice",
+    "prompt": "Which AKS pricing tier has no financially backed uptime SLA?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Free"
+      },
+      {
+        "id": "b",
+        "text": "Standard"
+      },
+      {
+        "id": "c",
+        "text": "Premium"
+      },
+      {
+        "id": "d",
+        "text": "Automatic"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Standard adds an uptime SLA; Premium adds long-term support."
+  }
+]

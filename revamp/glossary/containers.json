@@ -1,0 +1,146 @@
+[
+  {
+    "term": "Azure Container Registry",
+    "aliases": [
+      "ACR",
+      "container registry"
+    ],
+    "definition": "Azure's private registry for container images, at <name>.azurecr.io.",
+    "definedIn": "containers-on-azure"
+  },
+  {
+    "term": "ACR Tasks",
+    "aliases": [],
+    "definition": "ACR features that build, push and run images in Azure, as az acr build does.",
+    "definedIn": "azure-container-registry"
+  },
+  {
+    "term": "AcrPull",
+    "aliases": [],
+    "definition": "A built-in role that lets an identity pull images from a container registry.",
+    "definedIn": "azure-container-registry"
+  },
+  {
+    "term": "registry admin account",
+    "aliases": [
+      "admin user"
+    ],
+    "definition": "A registry's single username and password with full access, off by default.",
+    "definedIn": "azure-container-registry"
+  },
+  {
+    "term": "Microsoft Defender for Containers",
+    "aliases": [
+      "Defender for Containers"
+    ],
+    "definition": "A Defender for Cloud plan that scans container images and protects clusters.",
+    "definedIn": "azure-container-registry"
+  },
+  {
+    "term": "Azure Container Instances",
+    "aliases": [
+      "ACI",
+      "Container Instances"
+    ],
+    "definition": "A service that runs containers in Azure in seconds, with no VMs or orchestration to manage.",
+    "definedIn": "containers-on-azure"
+  },
+  {
+    "term": "container group",
+    "aliases": [
+      "container groups"
+    ],
+    "definition": "One or more containers in ACI that share a host, network and lifecycle.",
+    "definedIn": "azure-container-instances"
+  },
+  {
+    "term": "restart policy",
+    "aliases": [],
+    "definition": "ACI's rule for what happens when a container exits: Always, OnFailure or Never.",
+    "definedIn": "azure-container-instances"
+  },
+  {
+    "term": "DNS name label",
+    "aliases": [],
+    "definition": "A name that gives an ACI container group an address <label>.<region>.azurecontainer.io.",
+    "definedIn": "azure-container-instances"
+  },
+  {
+    "term": "Azure Container Apps",
+    "aliases": [
+      "Container Apps"
+    ],
+    "definition": "A serverless platform that runs and scales containers on Kubernetes that Azure manages.",
+    "definedIn": "containers-on-azure"
+  },
+  {
+    "term": "Container Apps environment",
+    "aliases": [],
+    "definition": "The boundary around a group of container apps that share a network and logs.",
+    "definedIn": "azure-container-apps"
+  },
+  {
+    "term": "revision",
+    "aliases": [
+      "revisions"
+    ],
+    "definition": "An immutable snapshot of a container app; image and scale changes create a new one.",
+    "definedIn": "azure-container-apps"
+  },
+  {
+    "term": "KEDA",
+    "aliases": [],
+    "definition": "Kubernetes Event-driven Autoscaling, which scales container apps by HTTP load or events.",
+    "definedIn": "azure-container-apps"
+  },
+  {
+    "term": "scale to zero",
+    "aliases": [],
+    "definition": "Removing all replicas when idle, so an app isn't billed usage charges.",
+    "definedIn": "azure-container-apps"
+  },
+  {
+    "term": "Dapr",
+    "aliases": [],
+    "definition": "The Distributed Application Runtime, a sidecar with APIs for service calls, state and messaging.",
+    "definedIn": "azure-container-apps"
+  },
+  {
+    "term": "Azure Kubernetes Service",
+    "aliases": [
+      "AKS"
+    ],
+    "definition": "Azure's managed Kubernetes; Azure runs the control plane, you run the node pools.",
+    "definedIn": "containers-on-azure"
+  },
+  {
+    "term": "Kubernetes control plane",
+    "aliases": [],
+    "definition": "The API server, etcd, scheduler and controllers that decide what runs where.",
+    "definedIn": "azure-kubernetes-service"
+  },
+  {
+    "term": "node pool",
+    "aliases": [
+      "node pools",
+      "system node pool",
+      "user node pool"
+    ],
+    "definition": "A group of identical Kubernetes nodes, built on a scale set by default.",
+    "definedIn": "azure-kubernetes-service"
+  },
+  {
+    "term": "AKS Automatic",
+    "aliases": [],
+    "definition": "An AKS mode that manages nodes, scaling and upgrades for you.",
+    "definedIn": "containers-on-azure"
+  },
+  {
+    "term": "Azure CNI Overlay",
+    "aliases": [
+      "kubenet"
+    ],
+    "definition": "AKS networking that gives pods addresses from a range separate from the VNet.",
+    "definedIn": "azure-kubernetes-service"
+  }
+]
