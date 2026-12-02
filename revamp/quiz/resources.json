@@ -1,0 +1,411 @@
+[
+  {
+    "id": "rs-01",
+    "topic": "resources",
+    "lesson": "resource-hierarchy",
+    "type": "ordering",
+    "prompt": "Order Azure's management levels from the top down.",
+    "items": [
+      {
+        "id": "s2",
+        "text": "Subscription"
+      },
+      {
+        "id": "s4",
+        "text": "Resource"
+      },
+      {
+        "id": "s1",
+        "text": "Management group"
+      },
+      {
+        "id": "s3",
+        "text": "Resource group"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "explanation": "Management groups hold subscriptions, which hold resource groups, which hold resources. Each item has one parent."
+  },
+  {
+    "id": "rs-02",
+    "topic": "resources",
+    "lesson": "resource-hierarchy",
+    "type": "multiple-choice",
+    "prompt": "Which settings applied to a subscription reach the resources inside it? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Access (role assignments)"
+      },
+      {
+        "id": "b",
+        "text": "Policies"
+      },
+      {
+        "id": "c",
+        "text": "Tags"
+      },
+      {
+        "id": "d",
+        "text": "Locks"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
+    "explanation": "Access, policies and locks are inherited downward. Tags are not inherited."
+  },
+  {
+    "id": "rs-03",
+    "topic": "resources",
+    "lesson": "resource-hierarchy",
+    "type": "single-choice",
+    "prompt": "A policy is assigned to resource group A. Does it apply to resource group B in the same subscription?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, policies spread to every group in the subscription"
+      },
+      {
+        "id": "b",
+        "text": "No, inheritance only goes down, never sideways"
+      },
+      {
+        "id": "c",
+        "text": "Only if B is newer than A"
+      },
+      {
+        "id": "d",
+        "text": "Only if both groups have the same tags"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A setting reaches everything below the scope it's applied to, and nothing beside it."
+  },
+  {
+    "id": "rs-04",
+    "topic": "resources",
+    "lesson": "resource-groups",
+    "type": "single-choice",
+    "prompt": "Which resources should share one resource group?",
+    "options": [
+      {
+        "id": "a",
+        "text": "All resources of the same type"
+      },
+      {
+        "id": "b",
+        "text": "Resources created, changed and deleted together"
+      },
+      {
+        "id": "c",
+        "text": "Every resource in the subscription"
+      },
+      {
+        "id": "d",
+        "text": "Resources in the same region only"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft recommends grouping by lifecycle, so you can manage and clean up a solution as one unit."
+  },
+  {
+    "id": "rs-05",
+    "topic": "resources",
+    "lesson": "resource-groups",
+    "type": "single-choice",
+    "prompt": "What does a resource group's own location decide?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Where every resource in it must run"
+      },
+      {
+        "id": "b",
+        "text": "Where Azure stores the group's metadata and routes its management requests"
+      },
+      {
+        "id": "c",
+        "text": "The price of its resources"
+      },
+      {
+        "id": "d",
+        "text": "Nothing; it is ignored"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Resources can be in other regions, but Microsoft recommends keeping the group in the same region as its resources."
+  },
+  {
+    "id": "rs-06",
+    "topic": "resources",
+    "lesson": "resource-groups",
+    "type": "single-choice",
+    "prompt": "You run az group delete --name rg-cafe-scratch --yes. What happens to the storage account inside it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is moved to the default group"
+      },
+      {
+        "id": "b",
+        "text": "It is deleted along with the group"
+      },
+      {
+        "id": "c",
+        "text": "The delete fails because the group isn't empty"
+      },
+      {
+        "id": "d",
+        "text": "It keeps running but loses its tags"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Deleting a group deletes every resource in it. Only a lock (or backup data) stops it."
+  },
+  {
+    "id": "rs-07",
+    "topic": "resources",
+    "lesson": "resource-groups",
+    "type": "fill-blank",
+    "prompt": "To check from a script whether a resource group exists, run az group ____ --name rg-cafe-dev.",
+    "answer": [
+      "exists"
+    ],
+    "explanation": "az group exists answers true or false."
+  },
+  {
+    "id": "rs-08",
+    "topic": "resources",
+    "lesson": "azure-resource-manager",
+    "type": "ordering",
+    "prompt": "Order what happens to a create request sent by the Azure CLI.",
+    "items": [
+      {
+        "id": "s2",
+        "text": "Resource Manager checks who you are"
+      },
+      {
+        "id": "s4",
+        "text": "The resource provider creates the resource"
+      },
+      {
+        "id": "s1",
+        "text": "Resource Manager receives the request"
+      },
+      {
+        "id": "s3",
+        "text": "Resource Manager checks access, policies and locks"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "explanation": "Every tool's requests pass the same checks in Resource Manager before reaching a resource provider."
+  },
+  {
+    "id": "rs-09",
+    "topic": "resources",
+    "lesson": "azure-resource-manager",
+    "type": "single-choice",
+    "prompt": "A command fails saying the subscription isn't registered to use namespace Microsoft.Web. What do you do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Create a new subscription"
+      },
+      {
+        "id": "b",
+        "text": "Run az provider register --namespace Microsoft.Web"
+      },
+      {
+        "id": "c",
+        "text": "Sign in again with MFA"
+      },
+      {
+        "id": "d",
+        "text": "Change the region"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A subscription must be registered for a resource provider before using its resource types."
+  },
+  {
+    "id": "rs-10",
+    "topic": "resources",
+    "lesson": "azure-resource-manager",
+    "type": "multiple-choice",
+    "prompt": "Which of these are control plane operations, sent through Resource Manager? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Creating a storage account"
+      },
+      {
+        "id": "b",
+        "text": "Reading a file from the storage account"
+      },
+      {
+        "id": "c",
+        "text": "Resizing a virtual machine"
+      },
+      {
+        "id": "d",
+        "text": "Querying rows in a database"
+      }
+    ],
+    "answer": [
+      "a",
+      "c"
+    ],
+    "explanation": "Managing resources goes through Resource Manager (control plane); using what's inside goes to the resource's own address (data plane)."
+  },
+  {
+    "id": "rs-11",
+    "topic": "resources",
+    "lesson": "azure-resource-manager",
+    "type": "single-choice",
+    "prompt": "The café puts a delete lock on its database server. What does the lock prevent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deleting the server through Resource Manager"
+      },
+      {
+        "id": "b",
+        "text": "Deleting rows with SQL queries"
+      },
+      {
+        "id": "c",
+        "text": "Reading the data"
+      },
+      {
+        "id": "d",
+        "text": "Both deleting the server and deleting rows"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Locks are a control plane feature. Microsoft notes that a lock doesn't stop users deleting data through queries."
+  },
+  {
+    "id": "rs-12",
+    "topic": "resources",
+    "lesson": "names-and-tags",
+    "type": "multiple-choice",
+    "prompt": "Which are valid storage account names? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "stcafedev"
+      },
+      {
+        "id": "b",
+        "text": "st-cafe-dev"
+      },
+      {
+        "id": "c",
+        "text": "StCafeDev"
+      },
+      {
+        "id": "d",
+        "text": "stcafedev01"
+      }
+    ],
+    "answer": [
+      "a",
+      "d"
+    ],
+    "explanation": "Storage account names are 3–24 characters, lowercase letters and numbers only, and unique across Azure."
+  },
+  {
+    "id": "rs-13",
+    "topic": "resources",
+    "lesson": "names-and-tags",
+    "type": "single-choice",
+    "prompt": "The café tags rg-cafe-dev with environment=dev. Which statement is true?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Every resource in the group now has the tag"
+      },
+      {
+        "id": "b",
+        "text": "Only the resource group has the tag; resources need their own"
+      },
+      {
+        "id": "c",
+        "text": "The tag also renames the group"
+      },
+      {
+        "id": "d",
+        "text": "Tags can't be applied to resource groups"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Resources don't inherit tags. Tag each resource, or use a policy to copy tags down."
+  },
+  {
+    "id": "rs-14",
+    "topic": "resources",
+    "lesson": "names-and-tags",
+    "type": "single-choice",
+    "prompt": "Which command adds tags to a resource group without removing the tags it already has?",
+    "options": [
+      {
+        "id": "a",
+        "text": "az tag update --operation Merge"
+      },
+      {
+        "id": "b",
+        "text": "az tag update --operation Replace"
+      },
+      {
+        "id": "c",
+        "text": "az tag create"
+      },
+      {
+        "id": "d",
+        "text": "az group create --tags"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Merge adds and updates tags; Replace and az tag create replace the whole set."
+  },
+  {
+    "id": "rs-15",
+    "topic": "resources",
+    "lesson": "names-and-tags",
+    "type": "single-choice",
+    "prompt": "Why does the Cloud Adoption Framework advise keeping changeable facts, like an owner's name, out of resource names?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Names are case-sensitive"
+      },
+      {
+        "id": "b",
+        "text": "Most resource names can't be changed after creation"
+      },
+      {
+        "id": "c",
+        "text": "Names can't contain letters"
+      },
+      {
+        "id": "d",
+        "text": "Owners are secret"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Use names for what stays constant and tags for details that can change."
+  }
+]

@@ -1,0 +1,124 @@
+[
+  {
+    "term": "resource",
+    "aliases": [
+      "resources",
+      "Azure resource"
+    ],
+    "definition": "Anything you create, provision or deploy in Azure, such as a virtual machine, a storage account or a database.",
+    "definedIn": "resource-hierarchy"
+  },
+  {
+    "term": "management group",
+    "aliases": [
+      "management groups"
+    ],
+    "definition": "A container above subscriptions that applies access and policies to every subscription inside it.",
+    "definedIn": "resource-hierarchy"
+  },
+  {
+    "term": "root management group",
+    "aliases": [
+      "Tenant Root Group"
+    ],
+    "definition": "The single top-level management group of a tenant, above all other management groups and subscriptions.",
+    "definedIn": "resource-hierarchy"
+  },
+  {
+    "term": "scope",
+    "aliases": [
+      "scopes"
+    ],
+    "definition": "A level of the resource hierarchy (management group, subscription, resource group or resource) where a setting applies.",
+    "definedIn": "resource-hierarchy"
+  },
+  {
+    "term": "resource group",
+    "aliases": [
+      "resource groups"
+    ],
+    "definition": "A container for related resources that share a lifecycle and are managed as one unit.",
+    "definedIn": "resource-groups"
+  },
+  {
+    "term": "lifecycle",
+    "aliases": [],
+    "definition": "When resources are created, changed and deleted. Resources with the same lifecycle belong in one resource group.",
+    "definedIn": "resource-groups"
+  },
+  {
+    "term": "Azure Resource Manager",
+    "aliases": [
+      "Resource Manager",
+      "ARM"
+    ],
+    "definition": "Azure's deployment and management service; every request to create, change or delete resources goes through it.",
+    "definedIn": "azure-resource-manager"
+  },
+  {
+    "term": "resource provider",
+    "aliases": [
+      "resource providers"
+    ],
+    "definition": "The service that supplies a set of resource types, such as Microsoft.Storage or Microsoft.Web.",
+    "definedIn": "azure-resource-manager"
+  },
+  {
+    "term": "resource type",
+    "aliases": [
+      "resource types"
+    ],
+    "definition": "A kind of resource, written {provider}/{type}, such as Microsoft.Storage/storageAccounts.",
+    "definedIn": "azure-resource-manager"
+  },
+  {
+    "term": "resource ID",
+    "aliases": [
+      "resource IDs"
+    ],
+    "definition": "A resource's full address: subscription, resource group, provider, type and name.",
+    "definedIn": "azure-resource-manager"
+  },
+  {
+    "term": "control plane",
+    "aliases": [],
+    "definition": "Operations that manage resources themselves, sent through Azure Resource Manager.",
+    "definedIn": "azure-resource-manager"
+  },
+  {
+    "term": "data plane",
+    "aliases": [],
+    "definition": "Operations that use what a resource offers, such as reading files or querying data, sent to the resource's own address.",
+    "definedIn": "azure-resource-manager"
+  },
+  {
+    "term": "ARM template",
+    "aliases": [
+      "ARM templates"
+    ],
+    "definition": "A JSON file that describes resources for Azure Resource Manager to deploy.",
+    "definedIn": "azure-resource-manager"
+  },
+  {
+    "term": "tag",
+    "aliases": [
+      "tags"
+    ],
+    "definition": "A name-value pair attached to a resource, resource group or subscription, such as environment=dev.",
+    "definedIn": "names-and-tags"
+  },
+  {
+    "term": "Cloud Adoption Framework",
+    "aliases": [
+      "CAF"
+    ],
+    "definition": "Microsoft's guidance for organizations adopting Azure, including naming and tagging conventions.",
+    "definedIn": "names-and-tags"
+  },
+  {
+    "term": "naming convention",
+    "aliases": [],
+    "definition": "An agreed pattern for resource names, such as type-workload-environment.",
+    "definedIn": "names-and-tags"
+  }
+]

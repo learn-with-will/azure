@@ -43,10 +43,10 @@ _How everything in Azure is organised, named and managed._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 4.1 | **The resource hierarchy** | `resource-hierarchy` | Concept | Management groups → subscriptions → resource groups → resources; settings such as access and policies flow down; the café's layout (one subscription per environment). | `azure-resource-hierarchy` | L4 | ⬜ |
-| 4.2 | **Resource groups** | `resource-groups` | How-to | Create `rg-cafe-dev`; group by lifecycle; a resource lives in exactly one group; deleting a group deletes everything in it; the group's own location. | `resource-groups-lifecycle` | L4 | ⬜ |
-| 4.3 | **Azure Resource Manager** | `azure-resource-manager` | Concept | One front door for the portal, the CLI, Bicep and the SDKs (stepped diagram: request → sign-in check → access check → resource provider); resource providers and resource IDs; control plane vs. data plane. | `azure-resource-manager-control-plane` | L4 | ⬜ |
-| 4.4 | **Names and tags** | `names-and-tags` | How-to | Naming rules (storage accounts: lowercase, globally unique) and the Cloud Adoption Framework abbreviations (`rg-`, `st`, `app-`, `kv-`); tags for environment, owner and cost centre; tags are not inherited by default. | `resource-tagging-strategies` | L4 | ⬜ |
+| 4.1 | **The resource hierarchy** | `resource-hierarchy` | Concept | Management groups → subscriptions → resource groups → resources; settings such as access and policies flow down; the café's layout (one subscription per environment). | `azure-resource-hierarchy` | L4 | ✅ |
+| 4.2 | **Resource groups** | `resource-groups` | How-to | Create `rg-cafe-dev`; group by lifecycle; a resource lives in exactly one group; deleting a group deletes everything in it; the group's own location. | `resource-groups-lifecycle` | L4 | ✅ |
+| 4.3 | **Azure Resource Manager** | `azure-resource-manager` | Concept | One front door for the portal, the CLI, Bicep and the SDKs (stepped diagram: request → sign-in check → access check → resource provider); resource providers and resource IDs; control plane vs. data plane. | `azure-resource-manager-control-plane` | L4 | ✅ |
+| 4.4 | **Names and tags** | `names-and-tags` | How-to | Naming rules (storage accounts: lowercase, globally unique) and the Cloud Adoption Framework abbreviations (`rg-`, `st`, `app-`, `kv-`); tags for environment, owner and cost centre; tags are not inherited by default. | `resource-tagging-strategies` | L4 | ✅ |
 
 ### 5. Costs
 
@@ -289,4 +289,4 @@ _Reviewing the design, and the final project._
 | L23 | `reliability-and-scaling` | slas-and-composite-availability, autoscaling, backup-and-disaster-recovery |
 | L24 | `well-architected-and-capstone` | azure-well-architected-framework, cloud-adoption-framework, project-cafe-in-production |
 
-**23 chapters, 84 lessons**, 10 written.
+**23 chapters, 84 lessons**, 14 written.
