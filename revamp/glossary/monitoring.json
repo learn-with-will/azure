@@ -1,0 +1,173 @@
+[
+  {
+    "term": "Azure Monitor",
+    "aliases": [],
+    "definition": "Microsoft's service for collecting, analyzing and acting on telemetry from Azure and hybrid environments.",
+    "definedIn": "azure-monitor"
+  },
+  {
+    "term": "platform metrics",
+    "aliases": [
+      "platform metric"
+    ],
+    "definition": "Numeric data Azure collects automatically from resources, kept for 93 days.",
+    "definedIn": "azure-monitor"
+  },
+  {
+    "term": "metrics explorer",
+    "aliases": [],
+    "definition": "The Azure Monitor tool for charting metrics.",
+    "definedIn": "azure-monitor"
+  },
+  {
+    "term": "activity log",
+    "aliases": [
+      "Azure activity log"
+    ],
+    "definition": "Azure's record of management operations on resources, kept for 90 days.",
+    "definedIn": "azure-monitor"
+  },
+  {
+    "term": "resource logs",
+    "aliases": [
+      "resource log"
+    ],
+    "definition": "Logs of operations inside a resource, collected only through a diagnostic setting.",
+    "definedIn": "azure-monitor"
+  },
+  {
+    "term": "Azure Service Health",
+    "aliases": [
+      "Service Health"
+    ],
+    "definition": "Azure status, Service Health and Resource Health together: the health of Azure and your resources.",
+    "definedIn": "azure-monitor"
+  },
+  {
+    "term": "Resource Health",
+    "aliases": [],
+    "definition": "The part of Azure Service Health that reports on one resource.",
+    "definedIn": "azure-monitor"
+  },
+  {
+    "term": "Azure Advisor",
+    "aliases": [
+      "Advisor"
+    ],
+    "definition": "A service that recommends improvements in reliability, security, performance, cost and operational excellence.",
+    "definedIn": "azure-monitor"
+  },
+  {
+    "term": "Advisor score",
+    "aliases": [],
+    "definition": "A percentage showing how closely your resources follow Azure Advisor's recommendations.",
+    "definedIn": "azure-monitor"
+  },
+  {
+    "term": "Log Analytics workspace",
+    "aliases": [
+      "Log Analytics"
+    ],
+    "definition": "An Azure Monitor data store for logs, organized in tables and queried with KQL.",
+    "definedIn": "log-analytics"
+  },
+  {
+    "term": "diagnostic setting",
+    "aliases": [
+      "diagnostic settings"
+    ],
+    "definition": "A rule on a resource that sends chosen log categories and metrics to a destination.",
+    "definedIn": "log-analytics"
+  },
+  {
+    "term": "Kusto Query Language",
+    "aliases": [
+      "KQL"
+    ],
+    "definition": "The read-only query language of Log Analytics.",
+    "definedIn": "kql"
+  },
+  {
+    "term": "Azure Monitor workbook",
+    "aliases": [
+      "workbooks"
+    ],
+    "definition": "An interactive portal report combining text, log queries, metrics and parameters.",
+    "definedIn": "kql"
+  },
+  {
+    "term": "Application Insights",
+    "aliases": [
+      "App Insights"
+    ],
+    "definition": "Azure Monitor's application performance monitoring feature, based on OpenTelemetry.",
+    "definedIn": "application-insights"
+  },
+  {
+    "term": "OpenTelemetry",
+    "aliases": [
+      "OTel"
+    ],
+    "definition": "A vendor-neutral standard for collecting traces, metrics and logs from applications.",
+    "definedIn": "application-insights"
+  },
+  {
+    "term": "distributed tracing",
+    "aliases": [],
+    "definition": "Following one operation across services through telemetry that shares an operation ID.",
+    "definedIn": "application-insights"
+  },
+  {
+    "term": "application map",
+    "aliases": [],
+    "definition": "An Application Insights view of an app's components and their dependencies.",
+    "definedIn": "application-insights"
+  },
+  {
+    "term": "alert rule",
+    "aliases": [
+      "alert rules"
+    ],
+    "definition": "A rule that watches a signal on resources and fires an alert when its condition is met.",
+    "definedIn": "alerts"
+  },
+  {
+    "term": "metric alert",
+    "aliases": [
+      "metric alerts"
+    ],
+    "definition": "An alert rule that evaluates a metric at regular intervals.",
+    "definedIn": "alerts"
+  },
+  {
+    "term": "log search alert",
+    "aliases": [
+      "log search alerts",
+      "log alert"
+    ],
+    "definition": "An alert rule that runs a KQL query on a schedule.",
+    "definedIn": "alerts"
+  },
+  {
+    "term": "stateful alert",
+    "aliases": [
+      "stateless alert"
+    ],
+    "definition": "An alert that fires once and stays quiet until its condition resolves.",
+    "definedIn": "alerts"
+  },
+  {
+    "term": "alert fatigue",
+    "aliases": [],
+    "definition": "Ignoring alerts because too many of them need no action.",
+    "definedIn": "alerts"
+  },
+  {
+    "term": "alert processing rule",
+    "aliases": [
+      "alert processing rules"
+    ],
+    "definition": "A rule that changes fired alerts, for example suppressing actions during maintenance.",
+    "definedIn": "alerts"
+  }
+]

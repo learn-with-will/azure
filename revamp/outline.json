@@ -880,7 +880,7 @@
      "from": [
       14
      ],
-     "content": "Adding regions; the five consistency levels from strong to eventual, with Session as the default; multi-region writes and conflicts."
+     "content": "Adding regions; the five consistency levels from strong to eventual, with Session as the most widely used; multi-region writes and conflicts."
     }
    ]
   },
@@ -939,7 +939,7 @@
      "from": [
       17
      ],
-     "content": "The café API with the Azure Monitor OpenTelemetry Distro for Node.js; the connection string; requests, dependencies, exceptions; the application map and a trace across the API and the database."
+     "content": "The café API with the Microsoft OpenTelemetry Distro for Node.js; the connection string; requests, dependencies, exceptions; the application map and a trace across the API and the database."
     },
     {
      "slug": "alerts",

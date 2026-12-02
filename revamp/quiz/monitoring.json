@@ -1,0 +1,445 @@
+[
+  {
+    "id": "mo-01",
+    "topic": "monitoring",
+    "lesson": "azure-monitor",
+    "type": "match-pair",
+    "prompt": "Match each kind of data to what it is.",
+    "pairs": [
+      {
+        "left": "Metrics",
+        "right": "Numbers collected at regular intervals"
+      },
+      {
+        "left": "Logs",
+        "right": "Records with many fields, queried with KQL"
+      },
+      {
+        "left": "Activity log",
+        "right": "Management operations on resources, and who did them"
+      }
+    ],
+    "explanation": "Metrics suit charts and fast alerts; logs suit searching for causes."
+  },
+  {
+    "id": "mo-02",
+    "topic": "monitoring",
+    "lesson": "azure-monitor",
+    "type": "single-choice",
+    "prompt": "Which data does Azure collect without any setup?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Resource logs"
+      },
+      {
+        "id": "b",
+        "text": "Platform metrics and the activity log"
+      },
+      {
+        "id": "c",
+        "text": "Application Insights requests"
+      },
+      {
+        "id": "d",
+        "text": "Console output"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Resource logs need a diagnostic setting; Application Insights needs instrumentation."
+  },
+  {
+    "id": "mo-03",
+    "topic": "monitoring",
+    "lesson": "azure-monitor",
+    "type": "match-pair",
+    "prompt": "Match each part of Azure Service Health to what it shows.",
+    "pairs": [
+      {
+        "left": "Azure status",
+        "right": "Outages for everyone, everywhere"
+      },
+      {
+        "left": "Service Health",
+        "right": "Issues in the services and regions you use"
+      },
+      {
+        "left": "Resource Health",
+        "right": "The health of one resource"
+      }
+    ],
+    "explanation": "Service Health alerts bring the news to you by e-mail."
+  },
+  {
+    "id": "mo-04",
+    "topic": "monitoring",
+    "lesson": "azure-monitor",
+    "type": "multiple-choice",
+    "prompt": "Which are Azure Advisor recommendation categories?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reliability"
+      },
+      {
+        "id": "b",
+        "text": "Cost"
+      },
+      {
+        "id": "c",
+        "text": "Operational excellence"
+      },
+      {
+        "id": "d",
+        "text": "Popularity"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "The five categories are reliability, security, performance, cost and operational excellence, matching the Well-Architected pillars."
+  },
+  {
+    "id": "mo-05",
+    "topic": "monitoring",
+    "lesson": "azure-monitor",
+    "type": "single-choice",
+    "prompt": "What does the Advisor score measure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The café's uptime"
+      },
+      {
+        "id": "b",
+        "text": "How closely assessed resources follow Advisor's recommendations, as a percentage"
+      },
+      {
+        "id": "c",
+        "text": "The monthly bill"
+      },
+      {
+        "id": "d",
+        "text": "The number of alerts"
+      }
+    ],
+    "answer": "b",
+    "explanation": "There's an overall score and one per category, tracked over time."
+  },
+  {
+    "id": "mo-06",
+    "topic": "monitoring",
+    "lesson": "log-analytics",
+    "type": "single-choice",
+    "prompt": "The café created a workspace, but AppServiceHTTPLogs stays empty. What's missing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A diagnostic setting on the web app"
+      },
+      {
+        "id": "b",
+        "text": "A budget"
+      },
+      {
+        "id": "c",
+        "text": "An action group"
+      },
+      {
+        "id": "d",
+        "text": "A KQL licence"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Resource logs are only collected when a diagnostic setting sends them somewhere."
+  },
+  {
+    "id": "mo-07",
+    "topic": "monitoring",
+    "lesson": "log-analytics",
+    "type": "single-choice",
+    "prompt": "What does Log Analytics mainly charge for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The number of queries"
+      },
+      {
+        "id": "b",
+        "text": "Data ingested"
+      },
+      {
+        "id": "c",
+        "text": "The number of tables"
+      },
+      {
+        "id": "d",
+        "text": "Dashboards"
+      }
+    ],
+    "answer": "b",
+    "explanation": "31 days of analytics retention are included in the ingestion price."
+  },
+  {
+    "id": "mo-08",
+    "topic": "monitoring",
+    "lesson": "log-analytics",
+    "type": "fill-blank",
+    "prompt": "A resource can have up to ____ diagnostic settings.",
+    "answer": [
+      "five",
+      "5"
+    ],
+    "explanation": "Each setting has at most one destination of each type."
+  },
+  {
+    "id": "mo-09",
+    "topic": "monitoring",
+    "lesson": "kql",
+    "type": "ordering",
+    "prompt": "Put this KQL query's lines in a working order.",
+    "items": [
+      {
+        "id": "s2",
+        "text": "| where ScStatus >= 500"
+      },
+      {
+        "id": "s4",
+        "text": "| render timechart"
+      },
+      {
+        "id": "s1",
+        "text": "AppServiceHTTPLogs"
+      },
+      {
+        "id": "s3",
+        "text": "| summarize failures = count() by bin(TimeGenerated, 15m)"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "explanation": "Start with the table, filter, summarize, and render last."
+  },
+  {
+    "id": "mo-10",
+    "topic": "monitoring",
+    "lesson": "kql",
+    "type": "single-choice",
+    "prompt": "What does bin(TimeGenerated, 15m) do in a summarize?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deletes old rows"
+      },
+      {
+        "id": "b",
+        "text": "Groups rows into 15-minute slots"
+      },
+      {
+        "id": "c",
+        "text": "Waits 15 minutes"
+      },
+      {
+        "id": "d",
+        "text": "Sorts by time"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Without bin, every distinct timestamp would form its own group."
+  },
+  {
+    "id": "mo-11",
+    "topic": "monitoring",
+    "lesson": "kql",
+    "type": "single-choice",
+    "prompt": "Which operator picks the columns to show?",
+    "options": [
+      {
+        "id": "a",
+        "text": "where"
+      },
+      {
+        "id": "b",
+        "text": "project"
+      },
+      {
+        "id": "c",
+        "text": "summarize"
+      },
+      {
+        "id": "d",
+        "text": "render"
+      }
+    ],
+    "answer": "b",
+    "explanation": "where filters rows; project picks columns; extend adds them."
+  },
+  {
+    "id": "mo-12",
+    "topic": "monitoring",
+    "lesson": "application-insights",
+    "type": "single-choice",
+    "prompt": "Why must telemetry.js be loaded on the first line of server.js?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's alphabetical"
+      },
+      {
+        "id": "b",
+        "text": "The distro must hook into libraries such as http and pg before they load"
+      },
+      {
+        "id": "c",
+        "text": "Node.js requires it"
+      },
+      {
+        "id": "d",
+        "text": "To save memory"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Loaded too late, the libraries aren't instrumented."
+  },
+  {
+    "id": "mo-13",
+    "topic": "monitoring",
+    "lesson": "application-insights",
+    "type": "single-choice",
+    "prompt": "What links the request POST /orders to the INSERT it made?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The same operation ID"
+      },
+      {
+        "id": "b",
+        "text": "The same IP address"
+      },
+      {
+        "id": "c",
+        "text": "The same table"
+      },
+      {
+        "id": "d",
+        "text": "The same severity"
+      }
+    ],
+    "answer": "a",
+    "explanation": "That's distributed tracing: telemetry for one operation shares an ID."
+  },
+  {
+    "id": "mo-14",
+    "topic": "monitoring",
+    "lesson": "application-insights",
+    "type": "single-choice",
+    "prompt": "Where should the Application Insights connection string go for the web app?",
+    "options": [
+      {
+        "id": "a",
+        "text": "In server.js"
+      },
+      {
+        "id": "b",
+        "text": "In the APPLICATIONINSIGHTS_CONNECTION_STRING app setting"
+      },
+      {
+        "id": "c",
+        "text": "In the README"
+      },
+      {
+        "id": "d",
+        "text": "In a blob"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft recommends an environment variable for production; it differs per environment."
+  },
+  {
+    "id": "mo-15",
+    "topic": "monitoring",
+    "lesson": "alerts",
+    "type": "single-choice",
+    "prompt": "What does an action group do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Defines who is notified and what automation runs when an alert fires"
+      },
+      {
+        "id": "b",
+        "text": "Groups resources for billing"
+      },
+      {
+        "id": "c",
+        "text": "Stores logs"
+      },
+      {
+        "id": "d",
+        "text": "Scales the app"
+      }
+    ],
+    "answer": "a",
+    "explanation": "One action group can be reused by many alert rules."
+  },
+  {
+    "id": "mo-16",
+    "topic": "monitoring",
+    "lesson": "alerts",
+    "type": "single-choice",
+    "prompt": "A metric alert fired and the problem continues. Will it e-mail every minute?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, metric alerts are stateless"
+      },
+      {
+        "id": "b",
+        "text": "No, metric alerts are stateful by default and stay quiet until resolved"
+      },
+      {
+        "id": "c",
+        "text": "Only at severity 0"
+      },
+      {
+        "id": "d",
+        "text": "Only for logs"
+      }
+    ],
+    "answer": "b",
+    "explanation": "It's resolved when the condition isn't met for three consecutive checks."
+  },
+  {
+    "id": "mo-17",
+    "topic": "monitoring",
+    "lesson": "alerts",
+    "type": "single-choice",
+    "prompt": "Which rule best avoids alert fatigue for the café?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Alert on every CPU spike above 50%"
+      },
+      {
+        "id": "b",
+        "text": "Alert when more than three orders fail in 15 minutes"
+      },
+      {
+        "id": "c",
+        "text": "Alert on every request"
+      },
+      {
+        "id": "d",
+        "text": "Alert on every log line"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Alert on symptoms customers feel, with a window and a threshold."
+  }
+]
