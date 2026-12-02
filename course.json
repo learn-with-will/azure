@@ -92,7 +92,7 @@
   "featuredLesson": "web-apps",
   "featuredCode": {
    "lang": "bicep",
-   "code": "param location string = resourceGroup().location\n\nresource photos 'Microsoft.Storage/storageAccounts@2026-09-01' = {\n  name: 'stcafe${uniqueString(resourceGroup().id)}'\n  location: location\n  sku: { name: 'Standard_LRS' }\n  kind: 'StorageV2'\n  properties: {\n    allowBlobPublicAccess: false\n    allowSharedKeyAccess: false\n  }\n}"
+   "code": "param location string = resourceGroup().location\nresource photos 'Microsoft.Storage/storageAccounts@2026-09-01' = {\n  name: 'stcafe${uniqueString(resourceGroup().id)}'\n  location: location\n  sku: { name: 'Standard_LRS' }\n  kind: 'StorageV2'\n  properties: { allowBlobPublicAccess: false, allowSharedKeyAccess: false }\n}"
   },
   "quizPreview": {
    "topic": "Cloud computing",
