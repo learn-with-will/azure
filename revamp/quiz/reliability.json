@@ -1,0 +1,413 @@
+[
+  {
+    "id": "rl-01",
+    "topic": "reliability",
+    "lesson": "slas-and-composite-availability",
+    "type": "single-choice",
+    "prompt": "What does a provider owe you when it misses its SLA?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Your lost revenue"
+      },
+      {
+        "id": "b",
+        "text": "Service credits, if you claim them"
+      },
+      {
+        "id": "c",
+        "text": "A free upgrade"
+      },
+      {
+        "id": "d",
+        "text": "Nothing"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Credits are a share of the affected service's fee and usually must be claimed."
+  },
+  {
+    "id": "rl-02",
+    "topic": "reliability",
+    "lesson": "slas-and-composite-availability",
+    "type": "single-choice",
+    "prompt": "Using example figures, the app needs a web app at 99.95% and a database at 99.99%. What's the rough composite?",
+    "options": [
+      {
+        "id": "a",
+        "text": "About 99.99%"
+      },
+      {
+        "id": "b",
+        "text": "About 99.95%"
+      },
+      {
+        "id": "c",
+        "text": "About 99.94%"
+      },
+      {
+        "id": "d",
+        "text": "About 99.97%"
+      }
+    ],
+    "answer": "c",
+    "explanation": "0.9995 × 0.9999 ≈ 0.9994: lower than either service alone."
+  },
+  {
+    "id": "rl-03",
+    "topic": "reliability",
+    "lesson": "slas-and-composite-availability",
+    "type": "single-choice",
+    "prompt": "Why does Microsoft call a multiplied composite SLA only an approximate upper limit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It ignores credits"
+      },
+      {
+        "id": "b",
+        "text": "It assumes services fail independently and ignores each SLA's definitions"
+      },
+      {
+        "id": "c",
+        "text": "It's always too low"
+      },
+      {
+        "id": "d",
+        "text": "It only applies to VMs"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Real failures are often correlated."
+  },
+  {
+    "id": "rl-04",
+    "topic": "reliability",
+    "lesson": "slas-and-composite-availability",
+    "type": "single-choice",
+    "prompt": "What is an SLO?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Microsoft's published SLA"
+      },
+      {
+        "id": "b",
+        "text": "Your own reliability target, based on what users need"
+      },
+      {
+        "id": "c",
+        "text": "A service credit"
+      },
+      {
+        "id": "d",
+        "text": "A type of availability zone"
+      }
+    ],
+    "answer": "b",
+    "explanation": "SLAs are one input to it."
+  },
+  {
+    "id": "rl-05",
+    "topic": "reliability",
+    "lesson": "autoscaling",
+    "type": "single-choice",
+    "prompt": "What does scaling out mean?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Moving to a bigger instance size"
+      },
+      {
+        "id": "b",
+        "text": "Adding more instances"
+      },
+      {
+        "id": "c",
+        "text": "Moving to another region"
+      },
+      {
+        "id": "d",
+        "text": "Adding disks"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Scaling up changes the size; Azure autoscale only scales out and in."
+  },
+  {
+    "id": "rl-06",
+    "topic": "reliability",
+    "lesson": "autoscaling",
+    "type": "single-choice",
+    "prompt": "The café's plan has a scale-out rule on CPU but no scale-in rule. What happens?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Instances never drop back after a rush"
+      },
+      {
+        "id": "b",
+        "text": "Autoscale refuses to start"
+      },
+      {
+        "id": "c",
+        "text": "It scales in on memory"
+      },
+      {
+        "id": "d",
+        "text": "It deletes the plan"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Autoscale scales in only if all scale-in rules match; with none, it never scales in."
+  },
+  {
+    "id": "rl-07",
+    "topic": "reliability",
+    "lesson": "autoscaling",
+    "type": "single-choice",
+    "prompt": "Which App Service tier is the lowest that supports autoscale rules?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Free"
+      },
+      {
+        "id": "b",
+        "text": "Basic"
+      },
+      {
+        "id": "c",
+        "text": "Standard"
+      },
+      {
+        "id": "d",
+        "text": "Premium v3"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Basic supports manual scaling only; automatic scaling needs Premium v2 to v4."
+  },
+  {
+    "id": "rl-08",
+    "topic": "reliability",
+    "lesson": "autoscaling",
+    "type": "single-choice",
+    "prompt": "What is flapping?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A loop of opposing scale-out and scale-in actions"
+      },
+      {
+        "id": "b",
+        "text": "A failed deployment"
+      },
+      {
+        "id": "c",
+        "text": "A cold start"
+      },
+      {
+        "id": "d",
+        "text": "A cool-down period"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Keep a gap between thresholds and use the same metric for both directions."
+  },
+  {
+    "id": "rl-09",
+    "topic": "reliability",
+    "lesson": "virtual-machine-scale-sets",
+    "type": "single-choice",
+    "prompt": "Which orchestration mode does Microsoft recommend for new scale sets?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uniform"
+      },
+      {
+        "id": "b",
+        "text": "Flexible"
+      },
+      {
+        "id": "c",
+        "text": "Classic"
+      },
+      {
+        "id": "d",
+        "text": "Manual"
+      }
+    ],
+    "answer": "b",
+    "explanation": "It's also the CLI's default, and the mode can't be changed later."
+  },
+  {
+    "id": "rl-10",
+    "topic": "reliability",
+    "lesson": "virtual-machine-scale-sets",
+    "type": "single-choice",
+    "prompt": "Which upgrade policy suits a production scale set?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Automatic"
+      },
+      {
+        "id": "b",
+        "text": "Rolling"
+      },
+      {
+        "id": "c",
+        "text": "None"
+      },
+      {
+        "id": "d",
+        "text": "Manual only"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Rolling upgrades update instances in batches; with Flexible mode they need the Application Health extension."
+  },
+  {
+    "id": "rl-11",
+    "topic": "reliability",
+    "lesson": "virtual-machine-scale-sets",
+    "type": "match-pair",
+    "prompt": "Match each term to what it groups.",
+    "pairs": [
+      {
+        "left": "Fault domain",
+        "right": "Hardware sharing power and a network switch"
+      },
+      {
+        "left": "Update domain",
+        "right": "VMs restarted together during maintenance"
+      },
+      {
+        "left": "Availability zone",
+        "right": "A separate datacenter in the region"
+      }
+    ],
+    "explanation": "An availability set spreads VMs over up to 3 fault domains and 20 update domains."
+  },
+  {
+    "id": "rl-12",
+    "topic": "reliability",
+    "lesson": "virtual-machine-scale-sets",
+    "type": "single-choice",
+    "prompt": "Why doesn't an availability set protect against a datacenter failure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It lives in one datacenter"
+      },
+      {
+        "id": "b",
+        "text": "It only holds one VM"
+      },
+      {
+        "id": "c",
+        "text": "It has no fault domains"
+      },
+      {
+        "id": "d",
+        "text": "It's deprecated"
+      }
+    ],
+    "answer": "a",
+    "explanation": "VMs in different availability zones survive a datacenter failing."
+  },
+  {
+    "id": "rl-13",
+    "topic": "reliability",
+    "lesson": "backup-and-disaster-recovery",
+    "type": "match-pair",
+    "prompt": "Match each café part to the protection that fits.",
+    "pairs": [
+      {
+        "left": "Orders database",
+        "right": "Point-in-time restore"
+      },
+      {
+        "left": "Menu photos",
+        "right": "Blob soft delete and versioning"
+      },
+      {
+        "left": "A till server VM",
+        "right": "Azure Site Recovery"
+      },
+      {
+        "left": "Web app",
+        "right": "Redeploy from Git"
+      }
+    ],
+    "explanation": "Each part gets the protection that matches what it can lose."
+  },
+  {
+    "id": "rl-14",
+    "topic": "reliability",
+    "lesson": "backup-and-disaster-recovery",
+    "type": "single-choice",
+    "prompt": "Why isn't geo-redundant storage a backup?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's too slow"
+      },
+      {
+        "id": "b",
+        "text": "It replicates deletions and corruption too"
+      },
+      {
+        "id": "c",
+        "text": "It's only in one zone"
+      },
+      {
+        "id": "d",
+        "text": "It's read-only"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A backup is a separate copy from before the damage."
+  },
+  {
+    "id": "rl-15",
+    "topic": "reliability",
+    "lesson": "backup-and-disaster-recovery",
+    "type": "single-choice",
+    "prompt": "What's the difference between Azure Backup and Azure Site Recovery?",
+    "options": [
+      {
+        "id": "a",
+        "text": "None"
+      },
+      {
+        "id": "b",
+        "text": "Backup restores data; Site Recovery replicates machines for failover"
+      },
+      {
+        "id": "c",
+        "text": "Site Recovery is only for databases"
+      },
+      {
+        "id": "d",
+        "text": "Backup only works on-premises"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft points to Site Recovery for disaster recovery and failover."
+  },
+  {
+    "id": "rl-16",
+    "topic": "reliability",
+    "lesson": "backup-and-disaster-recovery",
+    "type": "fill-blank",
+    "prompt": "A restore must finish within the ____ , so drills time each step.",
+    "answer": [
+      "RTO",
+      "recovery time objective"
+    ],
+    "explanation": "A backup you've never restored is a hope, not a plan."
+  }
+]

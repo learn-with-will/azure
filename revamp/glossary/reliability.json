@@ -1,0 +1,174 @@
+[
+  {
+    "term": "service-level agreement",
+    "aliases": [
+      "SLA",
+      "SLAs"
+    ],
+    "definition": "A provider's commitment to a level of service, with credits if it's missed.",
+    "definedIn": "slas-and-composite-availability"
+  },
+  {
+    "term": "service-level objective",
+    "aliases": [
+      "SLO"
+    ],
+    "definition": "Your own reliability target, set from what users need.",
+    "definedIn": "slas-and-composite-availability"
+  },
+  {
+    "term": "service credit",
+    "aliases": [
+      "service credits"
+    ],
+    "definition": "Compensation, as a share of the fee, when a provider misses its SLA.",
+    "definedIn": "slas-and-composite-availability"
+  },
+  {
+    "term": "composite SLA",
+    "aliases": [
+      "composite availability"
+    ],
+    "definition": "A rough availability estimate for a chain of services, found by multiplying their SLAs.",
+    "definedIn": "slas-and-composite-availability"
+  },
+  {
+    "term": "autoscale",
+    "aliases": [
+      "autoscaling",
+      "autoscale rule"
+    ],
+    "definition": "Azure Monitor's rule-based scaling of instance counts by metrics and schedules.",
+    "definedIn": "autoscaling"
+  },
+  {
+    "term": "scale up",
+    "aliases": [
+      "vertical scaling",
+      "scale down"
+    ],
+    "definition": "Giving each instance more capacity, such as a bigger size or tier; vertical scaling.",
+    "definedIn": "autoscaling"
+  },
+  {
+    "term": "scale out",
+    "aliases": [
+      "horizontal scaling",
+      "scale in"
+    ],
+    "definition": "Adding instances to share the load; horizontal scaling.",
+    "definedIn": "autoscaling"
+  },
+  {
+    "term": "automatic scaling",
+    "aliases": [],
+    "definition": "App Service's rule-free scale-out based on HTTP traffic, on Premium v2 to v4 plans.",
+    "definedIn": "autoscaling"
+  },
+  {
+    "term": "flapping",
+    "aliases": [],
+    "definition": "A loop of opposing autoscale actions caused by rules that trigger each other.",
+    "definedIn": "autoscaling"
+  },
+  {
+    "term": "cool-down",
+    "aliases": [
+      "cooldown"
+    ],
+    "definition": "The wait after a scale action before autoscale takes another.",
+    "definedIn": "autoscaling"
+  },
+  {
+    "term": "Virtual Machine Scale Sets",
+    "aliases": [
+      "scale set",
+      "scale sets",
+      "VMSS"
+    ],
+    "definition": "An Azure service that manages a group of load-balanced VMs as one resource.",
+    "definedIn": "virtual-machine-scale-sets"
+  },
+  {
+    "term": "orchestration mode",
+    "aliases": [
+      "Flexible orchestration",
+      "Uniform orchestration"
+    ],
+    "definition": "How a scale set manages its VMs: Flexible (recommended) or Uniform.",
+    "definedIn": "virtual-machine-scale-sets"
+  },
+  {
+    "term": "upgrade policy",
+    "aliases": [
+      "rolling upgrade"
+    ],
+    "definition": "How a scale set applies model changes to running VMs: Manual, Automatic or Rolling.",
+    "definedIn": "virtual-machine-scale-sets"
+  },
+  {
+    "term": "availability set",
+    "aliases": [
+      "availability sets"
+    ],
+    "definition": "A group of VMs spread across fault and update domains in one datacenter.",
+    "definedIn": "virtual-machine-scale-sets"
+  },
+  {
+    "term": "fault domain",
+    "aliases": [
+      "fault domains"
+    ],
+    "definition": "A group of hardware sharing a power source and network switch.",
+    "definedIn": "virtual-machine-scale-sets"
+  },
+  {
+    "term": "update domain",
+    "aliases": [
+      "update domains"
+    ],
+    "definition": "A group of VMs and hardware restarted together during planned maintenance.",
+    "definedIn": "virtual-machine-scale-sets"
+  },
+  {
+    "term": "Azure Backup",
+    "aliases": [],
+    "definition": "Azure's central service for backing up and restoring data, using vaults and backup policies.",
+    "definedIn": "backup-and-disaster-recovery"
+  },
+  {
+    "term": "Recovery Services vault",
+    "aliases": [
+      "Backup vault"
+    ],
+    "definition": "An Azure Backup vault that stores backup data and recovery points.",
+    "definedIn": "backup-and-disaster-recovery"
+  },
+  {
+    "term": "Azure Site Recovery",
+    "aliases": [
+      "Site Recovery",
+      "ASR"
+    ],
+    "definition": "A service that replicates machines to another location so you can fail over and back.",
+    "definedIn": "backup-and-disaster-recovery"
+  },
+  {
+    "term": "disaster recovery",
+    "aliases": [],
+    "definition": "The plan and tools for getting a workload running again after a major outage.",
+    "definedIn": "backup-and-disaster-recovery"
+  },
+  {
+    "term": "blob soft delete",
+    "aliases": [],
+    "definition": "Keeping deleted or overwritten blobs recoverable for 1 to 365 days.",
+    "definedIn": "backup-and-disaster-recovery"
+  },
+  {
+    "term": "blob versioning",
+    "aliases": [],
+    "definition": "Keeping earlier versions of a blob automatically when it changes.",
+    "definedIn": "backup-and-disaster-recovery"
+  }
+]
