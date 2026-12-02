@@ -4252,5 +4252,564 @@
     ],
     "answer": "b",
     "explanation": "Redundancy copies the delete too; backups let you go back in time."
+  },
+  {
+    "id": "vn-01",
+    "topic": "virtual-networks",
+    "lesson": "virtual-networks",
+    "type": "single-choice",
+    "prompt": "How many addresses does 10.10.1.0/24 contain?",
+    "options": [
+      {
+        "id": "a",
+        "text": "24"
+      },
+      {
+        "id": "b",
+        "text": "256"
+      },
+      {
+        "id": "c",
+        "text": "65,536"
+      },
+      {
+        "id": "d",
+        "text": "251"
+      }
+    ],
+    "answer": "b",
+    "explanation": "/24 fixes 24 of the 32 bits, leaving 8 free: 256 addresses. Azure keeps 5, so 251 are usable."
+  },
+  {
+    "id": "vn-02",
+    "topic": "virtual-networks",
+    "lesson": "virtual-networks",
+    "type": "single-choice",
+    "prompt": "Which range is larger?",
+    "options": [
+      {
+        "id": "a",
+        "text": "10.10.0.0/16"
+      },
+      {
+        "id": "b",
+        "text": "10.10.1.0/24"
+      },
+      {
+        "id": "c",
+        "text": "They're the same size"
+      },
+      {
+        "id": "d",
+        "text": "It depends on the region"
+      }
+    ],
+    "answer": "a",
+    "explanation": "A smaller number after the slash leaves more free bits: /16 is 65,536 addresses, /24 is 256."
+  },
+  {
+    "id": "vn-03",
+    "topic": "virtual-networks",
+    "lesson": "virtual-networks",
+    "type": "fill-blank",
+    "prompt": "Azure keeps ____ addresses in every subnet for itself.",
+    "answer": [
+      "5",
+      "five"
+    ],
+    "explanation": "The network address, the default gateway, two for Azure DNS, and the broadcast address."
+  },
+  {
+    "id": "vn-04",
+    "topic": "virtual-networks",
+    "lesson": "virtual-networks",
+    "type": "multiple-choice",
+    "prompt": "Which address ranges does Microsoft recommend for a VNet? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "10.0.0.0/8"
+      },
+      {
+        "id": "b",
+        "text": "172.16.0.0/12"
+      },
+      {
+        "id": "c",
+        "text": "192.168.0.0/16"
+      },
+      {
+        "id": "d",
+        "text": "8.8.8.0/24"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "The RFC 1918 private ranges. Pick one that won't overlap networks you connect later."
+  },
+  {
+    "id": "vn-05",
+    "topic": "virtual-networks",
+    "lesson": "virtual-networks",
+    "type": "single-choice",
+    "prompt": "A VM in a private subnet of a new VNet must download packages. What gives the subnet outbound access without allowing inbound connections?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A NAT gateway"
+      },
+      {
+        "id": "b",
+        "text": "A private endpoint"
+      },
+      {
+        "id": "c",
+        "text": "A service tag"
+      },
+      {
+        "id": "d",
+        "text": "An application security group"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Microsoft notes a NAT gateway doesn't permit unsolicited inbound connections from the internet."
+  },
+  {
+    "id": "vn-06",
+    "topic": "virtual-networks",
+    "lesson": "virtual-networks",
+    "type": "single-choice",
+    "prompt": "Why choose 10.10.0.0/16 rather than accept the CLI's default 10.0.0.0/16?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's faster"
+      },
+      {
+        "id": "b",
+        "text": "To avoid overlapping with other networks you may connect later"
+      },
+      {
+        "id": "c",
+        "text": "The default isn't allowed"
+      },
+      {
+        "id": "d",
+        "text": "Larger ranges cost less"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Overlapping address spaces can't be peered."
+  },
+  {
+    "id": "vn-07",
+    "topic": "virtual-networks",
+    "lesson": "network-security-groups",
+    "type": "single-choice",
+    "prompt": "Two inbound rules match the same traffic: Deny at priority 200 and Allow at 300. What happens?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Allowed"
+      },
+      {
+        "id": "b",
+        "text": "Denied"
+      },
+      {
+        "id": "c",
+        "text": "Both apply"
+      },
+      {
+        "id": "d",
+        "text": "The newest rule wins"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Lower numbers are processed first, and processing stops at the first match."
+  },
+  {
+    "id": "vn-08",
+    "topic": "virtual-networks",
+    "lesson": "network-security-groups",
+    "type": "single-choice",
+    "prompt": "Without any custom rules, can a VM in snet-web reach the database subnet in the same VNet?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No, DenyAllInbound blocks it"
+      },
+      {
+        "id": "b",
+        "text": "Yes, AllowVNetInBound allows traffic within the VNet"
+      },
+      {
+        "id": "c",
+        "text": "Only on port 443"
+      },
+      {
+        "id": "d",
+        "text": "Only with a service tag"
+      }
+    ],
+    "answer": "b",
+    "explanation": "To block it, add your own deny for VirtualNetwork with a lower number than 65000."
+  },
+  {
+    "id": "vn-09",
+    "topic": "virtual-networks",
+    "lesson": "network-security-groups",
+    "type": "single-choice",
+    "prompt": "An inbound rule allows a request in. Is an outbound rule needed for the reply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, always"
+      },
+      {
+        "id": "b",
+        "text": "No, NSGs are stateful"
+      },
+      {
+        "id": "c",
+        "text": "Only for TCP"
+      },
+      {
+        "id": "d",
+        "text": "Only on the network interface"
+      }
+    ],
+    "answer": "b",
+    "explanation": "NSGs track flows, so replies to allowed traffic are allowed automatically."
+  },
+  {
+    "id": "vn-10",
+    "topic": "virtual-networks",
+    "lesson": "network-security-groups",
+    "type": "match-pair",
+    "prompt": "Match each service tag to what it stands for.",
+    "pairs": [
+      {
+        "left": "Internet",
+        "right": "Addresses outside the VNet on the public internet"
+      },
+      {
+        "left": "VirtualNetwork",
+        "right": "The VNet's ranges and connected networks"
+      },
+      {
+        "left": "AzureLoadBalancer",
+        "right": "Azure's infrastructure load balancer"
+      },
+      {
+        "left": "Storage",
+        "right": "Azure Storage's addresses"
+      }
+    ],
+    "explanation": "Microsoft keeps the addresses behind each tag up to date."
+  },
+  {
+    "id": "vn-11",
+    "topic": "virtual-networks",
+    "lesson": "network-security-groups",
+    "type": "single-choice",
+    "prompt": "You run az network nsg rule create without --destination-port-ranges. Which port does the rule cover?",
+    "options": [
+      {
+        "id": "a",
+        "text": "All ports"
+      },
+      {
+        "id": "b",
+        "text": "80"
+      },
+      {
+        "id": "c",
+        "text": "443"
+      },
+      {
+        "id": "d",
+        "text": "None"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The CLI defaults to port 80, so always give the port."
+  },
+  {
+    "id": "vn-12",
+    "topic": "virtual-networks",
+    "lesson": "network-security-groups",
+    "type": "single-choice",
+    "prompt": "What does an application security group let a rule do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Name a role, such as asg-api, instead of IP addresses"
+      },
+      {
+        "id": "b",
+        "text": "Apply to several regions"
+      },
+      {
+        "id": "c",
+        "text": "Allow traffic from the internet"
+      },
+      {
+        "id": "d",
+        "text": "Replace NSGs"
+      }
+    ],
+    "answer": "a",
+    "explanation": "VMs' network interfaces join the group; rules refer to the group."
+  },
+  {
+    "id": "vn-13",
+    "topic": "virtual-networks",
+    "lesson": "traffic-that-doesnt-arrive",
+    "type": "single-choice",
+    "prompt": "A call from the web VM to the API times out, although the subnet NSG allows it. What's the likely cause?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The API is down"
+      },
+      {
+        "id": "b",
+        "text": "An NSG on the API VM's network interface denies it"
+      },
+      {
+        "id": "c",
+        "text": "DNS is wrong"
+      },
+      {
+        "id": "d",
+        "text": "The NAT gateway is missing"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Inbound traffic must pass the subnet's NSG and then the network interface's; az vm create adds one that only allows SSH."
+  },
+  {
+    "id": "vn-14",
+    "topic": "virtual-networks",
+    "lesson": "traffic-that-doesnt-arrive",
+    "type": "single-choice",
+    "prompt": "What does IP flow verify return?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The route a packet takes"
+      },
+      {
+        "id": "b",
+        "text": "Allow or deny, and the rule that decided"
+      },
+      {
+        "id": "c",
+        "text": "The VM's logs"
+      },
+      {
+        "id": "d",
+        "text": "A list of open ports"
+      }
+    ],
+    "answer": "b",
+    "explanation": "It tests a packet against the NSGs applied to a VM's network interface; TCP and UDP only."
+  },
+  {
+    "id": "vn-15",
+    "topic": "virtual-networks",
+    "lesson": "traffic-that-doesnt-arrive",
+    "type": "single-choice",
+    "prompt": "Which command shows the subnet's and the network interface's rules together?",
+    "options": [
+      {
+        "id": "a",
+        "text": "az network nic list-effective-nsg"
+      },
+      {
+        "id": "b",
+        "text": "az network nsg list"
+      },
+      {
+        "id": "c",
+        "text": "az vm show"
+      },
+      {
+        "id": "d",
+        "text": "az network watcher test-ip-flow"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Effective security rules aggregate every NSG that applies to a network interface."
+  },
+  {
+    "id": "vn-16",
+    "topic": "virtual-networks",
+    "lesson": "traffic-that-doesnt-arrive",
+    "type": "ordering",
+    "prompt": "For inbound traffic to a VM, put the checks in Azure's order.",
+    "items": [
+      {
+        "id": "s2",
+        "text": "The network interface's NSG"
+      },
+      {
+        "id": "s1",
+        "text": "The subnet's NSG"
+      },
+      {
+        "id": "s3",
+        "text": "The app listening on the port"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "explanation": "Both NSGs must allow the traffic before it reaches the app."
+  },
+  {
+    "id": "vn-17",
+    "topic": "virtual-networks",
+    "lesson": "private-endpoints",
+    "type": "single-choice",
+    "prompt": "What is a private endpoint?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A public IP for a service"
+      },
+      {
+        "id": "b",
+        "text": "A network interface in your subnet connected to one Azure resource"
+      },
+      {
+        "id": "c",
+        "text": "A firewall rule"
+      },
+      {
+        "id": "d",
+        "text": "A DNS record"
+      }
+    ],
+    "answer": "b",
+    "explanation": "It uses Azure Private Link and gets a private address from your subnet."
+  },
+  {
+    "id": "vn-18",
+    "topic": "virtual-networks",
+    "lesson": "private-endpoints",
+    "type": "single-choice",
+    "prompt": "After you create a private endpoint for the PostgreSQL server, is its public access closed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, automatically"
+      },
+      {
+        "id": "b",
+        "text": "No, you must disable public access separately"
+      },
+      {
+        "id": "c",
+        "text": "Only for storage"
+      },
+      {
+        "id": "d",
+        "text": "Only after 24 hours"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft notes private endpoints don't necessarily restrict public access."
+  },
+  {
+    "id": "vn-19",
+    "topic": "virtual-networks",
+    "lesson": "private-endpoints",
+    "type": "single-choice",
+    "prompt": "Why does the café need the zone privatelink.postgres.database.azure.com?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To buy a domain"
+      },
+      {
+        "id": "b",
+        "text": "So the server's usual name resolves to the private address inside the VNet"
+      },
+      {
+        "id": "c",
+        "text": "To issue a certificate"
+      },
+      {
+        "id": "d",
+        "text": "To open port 5432"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The app keeps using the same name; private DNS answers with the private IP."
+  },
+  {
+    "id": "vn-20",
+    "topic": "virtual-networks",
+    "lesson": "private-endpoints",
+    "type": "single-choice",
+    "prompt": "By default, do NSG rules on a subnet filter traffic to a private endpoint in it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes"
+      },
+      {
+        "id": "b",
+        "text": "No, private endpoint network policies are disabled by default"
+      },
+      {
+        "id": "c",
+        "text": "Only outbound"
+      },
+      {
+        "id": "d",
+        "text": "Only for storage"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Enable them with --private-endpoint-network-policies NetworkSecurityGroupEnabled."
+  },
+  {
+    "id": "vn-21",
+    "topic": "virtual-networks",
+    "lesson": "private-endpoints",
+    "type": "multiple-choice",
+    "prompt": "Which statements are true of service endpoints? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The service keeps its public address"
+      },
+      {
+        "id": "b",
+        "text": "There's no extra charge for them"
+      },
+      {
+        "id": "c",
+        "text": "They can't be used for traffic from on-premises"
+      },
+      {
+        "id": "d",
+        "text": "The resource gets a private IP in your subnet"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "A private IP in your subnet is what a private endpoint gives you."
   }
 ]

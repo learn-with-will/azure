@@ -101,6 +101,14 @@
     "definedIn": "web-apps"
   },
   {
+    "term": "application security group",
+    "aliases": [
+      "ASG"
+    ],
+    "definition": "A label on network interfaces that NSG rules can use instead of addresses.",
+    "definedIn": "network-security-groups"
+  },
+  {
     "term": "archive tier",
     "aliases": [
       "archive"
@@ -272,6 +280,14 @@
     "definedIn": "azure-portal-and-cloud-shell"
   },
   {
+    "term": "Azure Network Watcher",
+    "aliases": [
+      "Network Watcher"
+    ],
+    "definition": "Azure's set of tools for monitoring and diagnosing networks.",
+    "definedIn": "traffic-that-doesnt-arrive"
+  },
+  {
     "term": "Azure portal",
     "aliases": [
       "the portal",
@@ -287,6 +303,14 @@
     ],
     "definition": "A set of PowerShell modules for managing Azure, with commands such as Get-AzSubscription.",
     "definedIn": "azure-portal-and-cloud-shell"
+  },
+  {
+    "term": "Azure Private Link",
+    "aliases": [
+      "Private Link"
+    ],
+    "definition": "The technology for reaching Azure services over a private connection from your network.",
+    "definedIn": "private-endpoints"
   },
   {
     "term": "Azure Resource Manager",
@@ -402,6 +426,15 @@
     ],
     "definition": "Capital expenditure: money spent up front on things you own, such as servers and network equipment.",
     "definedIn": "cloud-computing"
+  },
+  {
+    "term": "CIDR",
+    "aliases": [
+      "CIDR notation",
+      "address range"
+    ],
+    "definition": "Notation for an address range: an address, a slash and the number of fixed bits, such as 10.10.0.0/16.",
+    "definedIn": "virtual-networks"
   },
   {
     "term": "Cloud Adoption Framework",
@@ -573,6 +606,15 @@
     "definedIn": "virtual-machines"
   },
   {
+    "term": "default security rules",
+    "aliases": [
+      "AllowVNetInBound",
+      "DenyAllInbound"
+    ],
+    "definition": "The six rules Azure adds to every NSG, such as AllowVNetInBound and DenyAllInbound.",
+    "definedIn": "network-security-groups"
+  },
+  {
     "term": "deployment slot",
     "aliases": [
       "deployment slots",
@@ -606,6 +648,14 @@
     ],
     "definition": "A charge for the remaining days when a blob leaves cool, cold or archive before the minimum period.",
     "definedIn": "access-tiers-and-lifecycle"
+  },
+  {
+    "term": "effective security rules",
+    "aliases": [
+      "effective rules"
+    ],
+    "definition": "All NSG rules that apply to a network interface, from its subnet and its own NSG, in one list.",
+    "definedIn": "traffic-that-doesnt-arrive"
   },
   {
     "term": "elastic pool",
@@ -767,6 +817,12 @@
     "definedIn": "cloud-service-models"
   },
   {
+    "term": "IP flow verify",
+    "aliases": [],
+    "definition": "A Network Watcher tool that tests whether a packet is allowed or denied, and by which rule.",
+    "definedIn": "traffic-that-doesnt-arrive"
+  },
+  {
     "term": "JMESPath",
     "aliases": [],
     "definition": "A query language for JSON, used by the --query parameter of the Azure CLI.",
@@ -915,6 +971,12 @@
     "definedIn": "names-and-tags"
   },
   {
+    "term": "NAT gateway",
+    "aliases": [],
+    "definition": "A resource that gives a subnet outbound internet access through public IPs, with no unsolicited inbound connections.",
+    "definedIn": "virtual-networks"
+  },
+  {
     "term": "NCRONTAB expression",
     "aliases": [
       "NCRONTAB"
@@ -930,6 +992,15 @@
     ],
     "definition": "A VM's virtual network card, which connects it to a subnet of a virtual network.",
     "definedIn": "virtual-machines"
+  },
+  {
+    "term": "network security group",
+    "aliases": [
+      "NSG",
+      "NSGs"
+    ],
+    "definition": "A set of prioritized rules that allow or deny traffic to and from subnets and network interfaces.",
+    "definedIn": "network-security-groups"
   },
   {
     "term": "nonregional service",
@@ -1049,6 +1120,38 @@
     "definedIn": "cloud-deployment-models"
   },
   {
+    "term": "private DNS zone",
+    "aliases": [
+      "Azure Private DNS"
+    ],
+    "definition": "A DNS zone visible only to linked virtual networks, such as privatelink.postgres.database.azure.com.",
+    "definedIn": "private-endpoints"
+  },
+  {
+    "term": "private endpoint",
+    "aliases": [
+      "private endpoints"
+    ],
+    "definition": "A network interface with a private IP in your subnet, connected to one Azure resource through Private Link.",
+    "definedIn": "private-endpoints"
+  },
+  {
+    "term": "private IP address",
+    "aliases": [
+      "private IP"
+    ],
+    "definition": "An address from a private range, reachable only inside the network.",
+    "definedIn": "virtual-networks"
+  },
+  {
+    "term": "private subnet",
+    "aliases": [
+      "default outbound access"
+    ],
+    "definition": "A subnet with no default outbound internet access; the default in new VNets.",
+    "definedIn": "virtual-networks"
+  },
+  {
     "term": "psql",
     "aliases": [],
     "definition": "PostgreSQL's command-line client.",
@@ -1059,6 +1162,14 @@
     "aliases": [],
     "definition": "Cloud services built and run by a provider and available to anyone who pays.",
     "definedIn": "cloud-deployment-models"
+  },
+  {
+    "term": "public IP address",
+    "aliases": [
+      "public IP"
+    ],
+    "definition": "An address reachable from the internet, created as an Azure resource.",
+    "definedIn": "virtual-networks"
   },
   {
     "term": "RA-GRS",
@@ -1214,6 +1325,15 @@
     "definedIn": "resource-hierarchy"
   },
   {
+    "term": "security rule",
+    "aliases": [
+      "security rules",
+      "NSG rule"
+    ],
+    "definition": "One NSG rule: priority, source, destination, ports, protocol, direction and allow or deny.",
+    "definedIn": "network-security-groups"
+  },
+  {
     "term": "serverless",
     "aliases": [],
     "definition": "Running small pieces of code when something happens, without managing or keeping servers running yourself.",
@@ -1226,6 +1346,23 @@
     ],
     "definition": "Azure SQL Database compute that scales automatically and pauses when idle.",
     "definedIn": "azure-sql-database"
+  },
+  {
+    "term": "service endpoint",
+    "aliases": [
+      "service endpoints",
+      "virtual network service endpoint"
+    ],
+    "definition": "A subnet setting that sends traffic to an Azure service with the subnet's identity, so the service can allow that subnet.",
+    "definedIn": "private-endpoints"
+  },
+  {
+    "term": "service tag",
+    "aliases": [
+      "service tags"
+    ],
+    "definition": "A name for a group of Azure addresses, such as Internet or VirtualNetwork, kept up to date by Microsoft.",
+    "definedIn": "network-security-groups"
   },
   {
     "term": "shared access signature",
@@ -1325,6 +1462,12 @@
     "definedIn": "web-app-that-wont-start"
   },
   {
+    "term": "stateful",
+    "aliases": [],
+    "definition": "Remembering connections, so replies to allowed traffic are allowed automatically.",
+    "definedIn": "network-security-groups"
+  },
+  {
     "term": "static website",
     "aliases": [
       "static website hosting"
@@ -1368,6 +1511,14 @@
     "aliases": [],
     "definition": "Someone claiming your subdomain because its DNS still points at a deleted resource.",
     "definedIn": "custom-domains-and-certificates"
+  },
+  {
+    "term": "subnet",
+    "aliases": [
+      "subnets"
+    ],
+    "definition": "A slice of a virtual network's address range, used to group resources by job.",
+    "definedIn": "virtual-networks"
   },
   {
     "term": "subscription",
@@ -1493,6 +1644,16 @@
     ],
     "definition": "A computer made in software on a provider's hardware, used like your own server.",
     "definedIn": "cloud-service-models"
+  },
+  {
+    "term": "virtual network",
+    "aliases": [
+      "VNet",
+      "VNets",
+      "Azure Virtual Network"
+    ],
+    "definition": "A private network in one Azure region; resources in it get private IP addresses.",
+    "definedIn": "virtual-networks"
   },
   {
     "term": "VM size",

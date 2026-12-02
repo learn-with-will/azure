@@ -124,10 +124,10 @@ _Private networks, security rules and keeping services off the internet._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 11.1 | **Virtual networks** | `virtual-networks` | How-to | Address ranges in plain words (CIDR), subnets and the five addresses Azure keeps; the café's network (web, app, data subnets); create it with the CLI; outbound internet from private subnets (NAT gateway). | `virtual-networks-and-subnet-design`, `creating-vnets-and-subnets-with-azure-cli` | L7, L15 | ⬜ |
-| 11.2 | **Network security groups** | `network-security-groups` | How-to | Rules (priority, source, port, allow/deny), the default rules, service tags; only the web tier open to the internet; application security groups in brief. | `network-security-groups-and-security-rules` | L7 | ⬜ |
-| 11.3 | **Traffic that doesn't arrive** | `traffic-that-doesnt-arrive` | Fix it | The API can't reach the database: rule priority, subnet vs. network-card groups, effective security rules, IP flow verify in Network Watcher. | `nsg-troubleshooting-and-effective-security-rules` | L15 | ⬜ |
-| 11.4 | **Private endpoints** | `private-endpoints` | How-to | Take the database and storage off the internet: a private endpoint, Private Link, the private DNS zone; service endpoints compared. | `private-endpoints-and-private-link` | L15 | ⬜ |
+| 11.1 | **Virtual networks** | `virtual-networks` | How-to | Address ranges in plain words (CIDR), subnets and the five addresses Azure keeps; the café's network (web, app, data subnets); create it with the CLI; outbound internet from private subnets (NAT gateway). | `virtual-networks-and-subnet-design`, `creating-vnets-and-subnets-with-azure-cli` | L7, L15 | ✅ |
+| 11.2 | **Network security groups** | `network-security-groups` | How-to | Rules (priority, source, port, allow/deny), the default rules, service tags; only the web tier open to the internet; application security groups in brief. | `network-security-groups-and-security-rules` | L7 | ✅ |
+| 11.3 | **Traffic that doesn't arrive** | `traffic-that-doesnt-arrive` | Fix it | The API can't reach the database: rule priority, subnet vs. network-card groups, effective security rules, IP flow verify in Network Watcher. | `nsg-troubleshooting-and-effective-security-rules` | L15 | ✅ |
+| 11.4 | **Private endpoints** | `private-endpoints` | How-to | Take the database and storage off the internet: a private endpoint, Private Link, the private DNS zone; service endpoints compared. | `private-endpoints-and-private-link` | L15 | ✅ |
 
 ### 12. Connectivity
 
@@ -289,4 +289,4 @@ _Reviewing the design, and the final project._
 | L23 | `reliability-and-scaling` | slas-and-composite-availability, autoscaling, backup-and-disaster-recovery |
 | L24 | `well-architected-and-capstone` | azure-well-architected-framework, cloud-adoption-framework, project-cafe-in-production |
 
-**23 chapters, 84 lessons**, 37 written.
+**23 chapters, 84 lessons**, 41 written.
