@@ -1,0 +1,91 @@
+[
+  {
+    "term": "continuous integration",
+    "aliases": [
+      "CI"
+    ],
+    "definition": "Building and testing every change pushed to a repository.",
+    "definedIn": "delivery-pipelines-on-azure"
+  },
+  {
+    "term": "continuous delivery",
+    "aliases": [
+      "CD",
+      "CI/CD"
+    ],
+    "definition": "Deploying each tested build to its environments, often with approvals.",
+    "definedIn": "delivery-pipelines-on-azure"
+  },
+  {
+    "term": "GitHub Actions",
+    "aliases": [
+      "workflow",
+      "workflows"
+    ],
+    "definition": "GitHub's automation service, which runs YAML workflows stored in the repository.",
+    "definedIn": "delivery-pipelines-on-azure"
+  },
+  {
+    "term": "Azure Pipelines",
+    "aliases": [
+      "Azure DevOps"
+    ],
+    "definition": "The pipeline service in Azure DevOps.",
+    "definedIn": "delivery-pipelines-on-azure"
+  },
+  {
+    "term": "service connection",
+    "aliases": [
+      "service connections"
+    ],
+    "definition": "Azure Pipelines' stored connection to Azure or another service.",
+    "definedIn": "delivery-pipelines-on-azure"
+  },
+  {
+    "term": "workload identity federation",
+    "aliases": [
+      "OIDC",
+      "OpenID Connect"
+    ],
+    "definition": "Letting an Entra identity trust tokens from an external provider, such as GitHub, instead of a secret.",
+    "definedIn": "workload-identity-federation"
+  },
+  {
+    "term": "federated identity credential",
+    "aliases": [
+      "federated credential"
+    ],
+    "definition": "The trust setting on an identity that names the issuer, audience and subject of accepted tokens.",
+    "definedIn": "workload-identity-federation"
+  },
+  {
+    "term": "subject claim",
+    "aliases": [
+      "subject"
+    ],
+    "definition": "The part of GitHub's token that names the repository and the branch, tag or environment.",
+    "definedIn": "workload-identity-federation"
+  },
+  {
+    "term": "GitHub environment",
+    "aliases": [
+      "environment secret"
+    ],
+    "definition": "A deployment target in a GitHub repository with its own secrets and protection rules.",
+    "definedIn": "deployment-workflows"
+  },
+  {
+    "term": "required reviewers",
+    "aliases": [],
+    "definition": "An environment protection rule that waits for a listed person's approval.",
+    "definedIn": "deployment-workflows"
+  },
+  {
+    "term": "reusable workflow",
+    "aliases": [
+      "workflow_call"
+    ],
+    "definition": "A GitHub workflow with a workflow_call trigger that other workflows call like a job.",
+    "definedIn": "deployment-workflows"
+  }
+]

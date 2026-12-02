@@ -1,0 +1,321 @@
+[
+  {
+    "id": "cd-01",
+    "topic": "ci-cd",
+    "lesson": "delivery-pipelines-on-azure",
+    "type": "match-pair",
+    "prompt": "Match each term to what it does.",
+    "pairs": [
+      {
+        "left": "Continuous integration",
+        "right": "Builds and tests every change"
+      },
+      {
+        "left": "Continuous delivery",
+        "right": "Deploys a tested build to each environment"
+      },
+      {
+        "left": "Approval",
+        "right": "A person's yes before production"
+      }
+    ],
+    "explanation": "CI catches mistakes early; CD delivers the result."
+  },
+  {
+    "id": "cd-02",
+    "topic": "ci-cd",
+    "lesson": "delivery-pipelines-on-azure",
+    "type": "single-choice",
+    "prompt": "How does an Azure Pipelines pipeline usually sign in to Azure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "With the azure/login action"
+      },
+      {
+        "id": "b",
+        "text": "Through a service connection, preferably using workload identity federation"
+      },
+      {
+        "id": "c",
+        "text": "With the owner's password"
+      },
+      {
+        "id": "d",
+        "text": "It can't"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft recommends workload identity federation for new service connections."
+  },
+  {
+    "id": "cd-03",
+    "topic": "ci-cd",
+    "lesson": "delivery-pipelines-on-azure",
+    "type": "single-choice",
+    "prompt": "Why does the café deploy its Bicep files and its API in the same pipeline?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's faster to type"
+      },
+      {
+        "id": "b",
+        "text": "They change together, so a new app setting exists before the app needs it"
+      },
+      {
+        "id": "c",
+        "text": "GitHub requires it"
+      },
+      {
+        "id": "d",
+        "text": "Bicep can't run alone"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Infrastructure first, then the app, for each environment."
+  },
+  {
+    "id": "cd-04",
+    "topic": "ci-cd",
+    "lesson": "workload-identity-federation",
+    "type": "single-choice",
+    "prompt": "What does a federated identity credential do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stores a client secret"
+      },
+      {
+        "id": "b",
+        "text": "Tells Entra ID which external tokens to trust, by issuer, audience and subject"
+      },
+      {
+        "id": "c",
+        "text": "Creates a GitHub account"
+      },
+      {
+        "id": "d",
+        "text": "Assigns a role"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A matching token from GitHub can be exchanged for an Azure access token."
+  },
+  {
+    "id": "cd-05",
+    "topic": "ci-cd",
+    "lesson": "workload-identity-federation",
+    "type": "single-choice",
+    "prompt": "What subject does a job on the main branch, with no environment, present?",
+    "options": [
+      {
+        "id": "a",
+        "text": "repo:cornercafe/cafe:environment:main"
+      },
+      {
+        "id": "b",
+        "text": "repo:cornercafe/cafe:ref:refs/heads/main"
+      },
+      {
+        "id": "c",
+        "text": "cornercafe/cafe"
+      },
+      {
+        "id": "d",
+        "text": "main"
+      }
+    ],
+    "answer": "b",
+    "explanation": "With an environment, the subject names the environment instead."
+  },
+  {
+    "id": "cd-06",
+    "topic": "ci-cd",
+    "lesson": "workload-identity-federation",
+    "type": "single-choice",
+    "prompt": "Which workflow permission lets a job request GitHub's OIDC token?",
+    "options": [
+      {
+        "id": "a",
+        "text": "contents: write"
+      },
+      {
+        "id": "b",
+        "text": "id-token: write"
+      },
+      {
+        "id": "c",
+        "text": "actions: read"
+      },
+      {
+        "id": "d",
+        "text": "deployments: write"
+      }
+    ],
+    "answer": "b",
+    "explanation": "GitHub notes it grants nothing beyond fetching the token."
+  },
+  {
+    "id": "cd-07",
+    "topic": "ci-cd",
+    "lesson": "workload-identity-federation",
+    "type": "single-choice",
+    "prompt": "The café's Bicep creates a role assignment. Why isn't Contributor enough for the pipeline's identity?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Contributor can't create resources"
+      },
+      {
+        "id": "b",
+        "text": "Contributor can't write role assignments"
+      },
+      {
+        "id": "c",
+        "text": "Contributor is for users only"
+      },
+      {
+        "id": "d",
+        "text": "Role assignments need Global Administrator"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The café adds Role Based Access Control Administrator on the same group."
+  },
+  {
+    "id": "cd-08",
+    "topic": "ci-cd",
+    "lesson": "workload-identity-federation",
+    "type": "single-choice",
+    "prompt": "Sign-in fails with AADSTS700213, no matching federated identity record. What's the likely fix?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Create a client secret"
+      },
+      {
+        "id": "b",
+        "text": "Make the credential's subject match the token's subject exactly, including case"
+      },
+      {
+        "id": "c",
+        "text": "Use Owner"
+      },
+      {
+        "id": "d",
+        "text": "Remove id-token: write"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The run log shows the real subject under Federated token details."
+  },
+  {
+    "id": "cd-09",
+    "topic": "ci-cd",
+    "lesson": "deployment-workflows",
+    "type": "single-choice",
+    "prompt": "What happens when a job references an environment with required reviewers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It runs, then asks for review"
+      },
+      {
+        "id": "b",
+        "text": "It waits until one reviewer approves, before running or reading the environment's secrets"
+      },
+      {
+        "id": "c",
+        "text": "It skips the environment"
+      },
+      {
+        "id": "d",
+        "text": "It deploys to dev instead"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Up to six people or teams can be listed; one approval is enough."
+  },
+  {
+    "id": "cd-10",
+    "topic": "ci-cd",
+    "lesson": "deployment-workflows",
+    "type": "single-choice",
+    "prompt": "Where does `environment:` go when deployment happens in a reusable workflow?",
+    "options": [
+      {
+        "id": "a",
+        "text": "On the calling job"
+      },
+      {
+        "id": "b",
+        "text": "On the job inside the reusable workflow"
+      },
+      {
+        "id": "c",
+        "text": "In the trigger"
+      },
+      {
+        "id": "d",
+        "text": "In a secret"
+      }
+    ],
+    "answer": "b",
+    "explanation": "GitHub doesn't allow the environment keyword on a job that calls a reusable workflow."
+  },
+  {
+    "id": "cd-11",
+    "topic": "ci-cd",
+    "lesson": "deployment-workflows",
+    "type": "single-choice",
+    "prompt": "An environment secret and a repository secret are both called AZURE_CLIENT_ID. Which does a job in that environment get?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The repository secret"
+      },
+      {
+        "id": "b",
+        "text": "The environment secret"
+      },
+      {
+        "id": "c",
+        "text": "Neither; it's an error"
+      },
+      {
+        "id": "d",
+        "text": "Whichever was created last"
+      }
+    ],
+    "answer": "b",
+    "explanation": "That's how each environment gets its own identity's client ID."
+  },
+  {
+    "id": "cd-12",
+    "topic": "ci-cd",
+    "lesson": "deployment-workflows",
+    "type": "single-choice",
+    "prompt": "Why does the café give dev and production separate identities?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Identities are free"
+      },
+      {
+        "id": "b",
+        "text": "So a development workflow can't get a token that changes production"
+      },
+      {
+        "id": "c",
+        "text": "GitHub requires it"
+      },
+      {
+        "id": "d",
+        "text": "To use different regions"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Each identity has roles only on its own resource group."
+  }
+]
