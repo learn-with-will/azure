@@ -1,0 +1,116 @@
+[
+  {
+    "term": "infrastructure as code",
+    "aliases": [
+      "IaC"
+    ],
+    "definition": "Keeping the description of infrastructure in versioned files that a tool deploys.",
+    "definedIn": "infrastructure-as-code"
+  },
+  {
+    "term": "declarative",
+    "aliases": [
+      "imperative"
+    ],
+    "definition": "Describing the end state you want and letting a tool work out the steps.",
+    "definedIn": "infrastructure-as-code"
+  },
+  {
+    "term": "Bicep",
+    "aliases": [
+      "Bicep file",
+      "Bicep files"
+    ],
+    "definition": "Microsoft's language for Azure deployments, converted into ARM JSON templates when deployed.",
+    "definedIn": "infrastructure-as-code"
+  },
+  {
+    "term": "idempotent",
+    "aliases": [
+      "idempotence",
+      "idempotency"
+    ],
+    "definition": "Giving the same result however many times it's applied.",
+    "definedIn": "infrastructure-as-code"
+  },
+  {
+    "term": "Terraform",
+    "aliases": [
+      "HCL"
+    ],
+    "definition": "HashiCorp's open-source infrastructure-as-code tool, which keeps a state file and works across clouds.",
+    "definedIn": "infrastructure-as-code"
+  },
+  {
+    "term": "decorator",
+    "aliases": [
+      "decorators"
+    ],
+    "definition": "An annotation such as @allowed or @secure that adds rules or documentation to a Bicep element.",
+    "definedIn": "bicep-files"
+  },
+  {
+    "term": "Bicep linter",
+    "aliases": [
+      "linter"
+    ],
+    "definition": "Best-practice checks that az bicep lint and the editor run on Bicep files.",
+    "definedIn": "bicep-files"
+  },
+  {
+    "term": "Bicep parameters file",
+    "aliases": [
+      ".bicepparam"
+    ],
+    "definition": "A .bicepparam file that names its Bicep file with using and sets parameter values.",
+    "definedIn": "bicep-deployments"
+  },
+  {
+    "term": "what-if",
+    "aliases": [
+      "what-if operation"
+    ],
+    "definition": "A Resource Manager operation that predicts a deployment's changes without making them.",
+    "definedIn": "bicep-deployments"
+  },
+  {
+    "term": "incremental mode",
+    "aliases": [
+      "complete mode"
+    ],
+    "definition": "The default deployment mode, which leaves resources that aren't in the template alone.",
+    "definedIn": "bicep-deployments"
+  },
+  {
+    "term": "deployment stack",
+    "aliases": [
+      "deployment stacks"
+    ],
+    "definition": "A resource that manages a set of resources as one unit and can delete those removed from the template.",
+    "definedIn": "bicep-deployments"
+  },
+  {
+    "term": "Bicep module",
+    "aliases": [
+      "Bicep modules"
+    ],
+    "definition": "A Bicep file called from another with the module keyword, taking parameters and returning outputs.",
+    "definedIn": "bicep-modules"
+  },
+  {
+    "term": "Azure Verified Modules",
+    "aliases": [
+      "AVM"
+    ],
+    "definition": "Microsoft-owned Bicep modules in the public registry, referenced as br/public:avm/...",
+    "definedIn": "bicep-modules"
+  },
+  {
+    "term": "template spec",
+    "aliases": [
+      "template specs"
+    ],
+    "definition": "An Azure resource that stores a template for others in the organization to deploy.",
+    "definedIn": "bicep-modules"
+  }
+]
