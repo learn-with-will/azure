@@ -5696,5 +5696,425 @@
       "s4"
     ],
     "explanation": "Who, what they have, what's missing, then let it take effect."
+  },
+  {
+    "id": "sc-01",
+    "topic": "secrets-and-configuration",
+    "lesson": "azure-key-vault",
+    "type": "match-pair",
+    "prompt": "Match each Key Vault object to the café's example.",
+    "pairs": [
+      {
+        "left": "Secret",
+        "right": "The database password"
+      },
+      {
+        "left": "Key",
+        "right": "An encryption key"
+      },
+      {
+        "left": "Certificate",
+        "right": "The café's TLS certificate"
+      }
+    ],
+    "explanation": "The café's app only needs secrets."
+  },
+  {
+    "id": "sc-02",
+    "topic": "secrets-and-configuration",
+    "lesson": "azure-key-vault",
+    "type": "single-choice",
+    "prompt": "Which role lets the web app's managed identity read a secret's value, and nothing more?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Key Vault Contributor"
+      },
+      {
+        "id": "b",
+        "text": "Key Vault Reader"
+      },
+      {
+        "id": "c",
+        "text": "Key Vault Secrets User"
+      },
+      {
+        "id": "d",
+        "text": "Key Vault Secrets Officer"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Key Vault Reader sees metadata only; Key Vault Contributor manages the vault but not its contents."
+  },
+  {
+    "id": "sc-03",
+    "topic": "secrets-and-configuration",
+    "lesson": "azure-key-vault",
+    "type": "single-choice",
+    "prompt": "The café's owner has Owner on the subscription. Can they read the password in the vault?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, Owner can do everything"
+      },
+      {
+        "id": "b",
+        "text": "Not without a data role such as Key Vault Secrets User or Officer"
+      },
+      {
+        "id": "c",
+        "text": "Only in the portal"
+      },
+      {
+        "id": "d",
+        "text": "Only after purge protection is on"
+      }
+    ],
+    "answer": "b",
+    "explanation": "As with Blob Storage, managing a resource and reading its data are separate permissions."
+  },
+  {
+    "id": "sc-04",
+    "topic": "secrets-and-configuration",
+    "lesson": "azure-key-vault",
+    "type": "single-choice",
+    "prompt": "How does App Service fetch a secret for a Key Vault reference?",
+    "options": [
+      {
+        "id": "a",
+        "text": "With the storage account key"
+      },
+      {
+        "id": "b",
+        "text": "With the app's managed identity"
+      },
+      {
+        "id": "c",
+        "text": "With the owner's sign-in"
+      },
+      {
+        "id": "d",
+        "text": "With a SAS token"
+      }
+    ],
+    "answer": "b",
+    "explanation": "References use the system-assigned identity by default; a user-assigned one can be specified."
+  },
+  {
+    "id": "sc-05",
+    "topic": "secrets-and-configuration",
+    "lesson": "azure-key-vault",
+    "type": "single-choice",
+    "prompt": "The secret is rotated in the vault. When does the web app see the new value?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Never, until redeployed"
+      },
+      {
+        "id": "b",
+        "text": "Within 24 hours, or at once after a configuration change"
+      },
+      {
+        "id": "c",
+        "text": "Exactly at midnight UTC"
+      },
+      {
+        "id": "d",
+        "text": "Only after purge"
+      }
+    ],
+    "answer": "b",
+    "explanation": "App Service caches reference values and fetches them again every 24 hours."
+  },
+  {
+    "id": "sc-06",
+    "topic": "secrets-and-configuration",
+    "lesson": "azure-key-vault",
+    "type": "single-choice",
+    "prompt": "What happens if a Key Vault reference can't be resolved?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The app won't start"
+      },
+      {
+        "id": "b",
+        "text": "The app gets the reference text itself as the value"
+      },
+      {
+        "id": "c",
+        "text": "The setting is deleted"
+      },
+      {
+        "id": "d",
+        "text": "Key Vault sends an e-mail"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The database sign-in then fails, because the password is wrong."
+  },
+  {
+    "id": "sc-07",
+    "topic": "secrets-and-configuration",
+    "lesson": "azure-key-vault",
+    "type": "multiple-choice",
+    "prompt": "Which are true of soft delete in a new key vault?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's on by default"
+      },
+      {
+        "id": "b",
+        "text": "It can't be turned off"
+      },
+      {
+        "id": "c",
+        "text": "Deleted items stay recoverable for 7 to 90 days"
+      },
+      {
+        "id": "d",
+        "text": "It's optional and off by default"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Purge protection, not soft delete, is the optional setting."
+  },
+  {
+    "id": "sc-08",
+    "topic": "secrets-and-configuration",
+    "lesson": "azure-key-vault",
+    "type": "single-choice",
+    "prompt": "Why turn on purge protection only for production vaults?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's expensive"
+      },
+      {
+        "id": "b",
+        "text": "Enabling it is irreversible"
+      },
+      {
+        "id": "c",
+        "text": "It slows the vault down"
+      },
+      {
+        "id": "d",
+        "text": "It disables RBAC"
+      }
+    ],
+    "answer": "b",
+    "explanation": "With it on, nobody can purge deleted items before the retention period ends."
+  },
+  {
+    "id": "sc-09",
+    "topic": "secrets-and-configuration",
+    "lesson": "azure-key-vault",
+    "type": "single-choice",
+    "prompt": "Where should the shop name and a \"show the new menu\" feature flag go?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Key Vault"
+      },
+      {
+        "id": "b",
+        "text": "App Configuration or app settings"
+      },
+      {
+        "id": "c",
+        "text": "A blob"
+      },
+      {
+        "id": "d",
+        "text": "The database password"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft describes App Configuration as complementing Key Vault, which holds secrets."
+  },
+  {
+    "id": "sc-10",
+    "topic": "secrets-and-configuration",
+    "lesson": "a-leaked-secret",
+    "type": "single-choice",
+    "prompt": "A storage key was pushed to GitHub. What's the first thing to do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rewrite the repository history"
+      },
+      {
+        "id": "b",
+        "text": "Rotate the key"
+      },
+      {
+        "id": "c",
+        "text": "Make the repository private"
+      },
+      {
+        "id": "d",
+        "text": "Delete the commit"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Once the key no longer works, GitHub says you generally don't need to rewrite history."
+  },
+  {
+    "id": "sc-11",
+    "topic": "secrets-and-configuration",
+    "lesson": "a-leaked-secret",
+    "type": "ordering",
+    "prompt": "Put the response to a leaked database password in order.",
+    "items": [
+      {
+        "id": "s2",
+        "text": "Store the new value in Key Vault"
+      },
+      {
+        "id": "s4",
+        "text": "Remove the file and ignore .env"
+      },
+      {
+        "id": "s1",
+        "text": "Change the database password"
+      },
+      {
+        "id": "s3",
+        "text": "Refresh the app's Key Vault references"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "explanation": "Rotate first, update what uses it, then clean up."
+  },
+  {
+    "id": "sc-12",
+    "topic": "secrets-and-configuration",
+    "lesson": "a-leaked-secret",
+    "type": "single-choice",
+    "prompt": "Why isn't deleting the file in a new commit enough?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Git keeps it in history, clones and forks"
+      },
+      {
+        "id": "b",
+        "text": "GitHub restores it"
+      },
+      {
+        "id": "c",
+        "text": "The file is cached by Azure"
+      },
+      {
+        "id": "d",
+        "text": "It is enough"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Anything pushed should be treated as known to others."
+  },
+  {
+    "id": "sc-13",
+    "topic": "secrets-and-configuration",
+    "lesson": "a-leaked-secret",
+    "type": "single-choice",
+    "prompt": "What does GitHub push protection do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Encrypts pushes"
+      },
+      {
+        "id": "b",
+        "text": "Blocks pushes that contain secrets before they reach the repository"
+      },
+      {
+        "id": "c",
+        "text": "Rotates secrets"
+      },
+      {
+        "id": "d",
+        "text": "Scans Azure for leaks"
+      }
+    ],
+    "answer": "b",
+    "explanation": "For your own account it's on by default for public repositories."
+  },
+  {
+    "id": "sc-14",
+    "topic": "secrets-and-configuration",
+    "lesson": "project-ordering-app",
+    "type": "single-choice",
+    "prompt": "In the project, how does the nightly report get the orders?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It connects to PostgreSQL directly"
+      },
+      {
+        "id": "b",
+        "text": "It calls the API's GET /orders"
+      },
+      {
+        "id": "c",
+        "text": "It reads a blob"
+      },
+      {
+        "id": "d",
+        "text": "It reads Key Vault"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Going through the API keeps the database firewall limited to the web app."
+  },
+  {
+    "id": "sc-15",
+    "topic": "secrets-and-configuration",
+    "lesson": "project-ordering-app",
+    "type": "single-choice",
+    "prompt": "Why does the project purge the key vault after deleting the resource group?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To stop billing"
+      },
+      {
+        "id": "b",
+        "text": "The deleted vault keeps its name until purged or the period ends"
+      },
+      {
+        "id": "c",
+        "text": "Purging deletes the database"
+      },
+      {
+        "id": "d",
+        "text": "It's required by RBAC"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Soft delete keeps a deleted vault recoverable, and its name taken."
+  },
+  {
+    "id": "sc-16",
+    "topic": "secrets-and-configuration",
+    "lesson": "project-ordering-app",
+    "type": "fill-blank",
+    "prompt": "The web app's identity gets Key Vault Secrets User on the vault and Storage Blob Data ____ on the storage account.",
+    "answer": [
+      "Reader"
+    ],
+    "explanation": "Each role sits on one resource, with only the access needed."
   }
 ]

@@ -1,22 +1,5 @@
 [
   {
-    "term": "user",
-    "aliases": [
-      "users",
-      "user account"
-    ],
-    "definition": "A person's account in a Microsoft Entra tenant.",
-    "definedIn": "microsoft-entra-id"
-  },
-  {
-    "term": "security group",
-    "aliases": [
-      "security groups"
-    ],
-    "definition": "An Entra ID group used to give access to its members.",
-    "definedIn": "microsoft-entra-id"
-  },
-  {
     "term": "service principal",
     "aliases": [
       "service principals"
@@ -130,19 +113,19 @@
     "definedIn": "azure-rbac"
   },
   {
-    "term": "Owner",
+    "term": "Owner role",
     "aliases": [],
     "definition": "A built-in Azure role that manages everything and can assign roles.",
     "definedIn": "azure-rbac"
   },
   {
-    "term": "Contributor",
+    "term": "Contributor role",
     "aliases": [],
     "definition": "A built-in Azure role that manages everything except access.",
     "definedIn": "azure-rbac"
   },
   {
-    "term": "Reader",
+    "term": "Reader role",
     "aliases": [],
     "definition": "A built-in Azure role that can view resources but not change them.",
     "definedIn": "azure-rbac"

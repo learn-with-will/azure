@@ -156,9 +156,9 @@ _Passwords and settings kept out of code, then the whole app together._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 14.1 | **Azure Key Vault** | `azure-key-vault` | How-to | Secrets, keys and certificates; the RBAC permission model; soft delete and purge protection; the database password as a Key Vault reference in the web app's settings; App Configuration for settings that aren't secret. | `azure-key-vault-secrets-keys-certificates`, `app-service-key-vault-references`, `azure-app-configuration-centralized-settings` | L16 | ⬜ |
-| 14.2 | **A leaked secret** | `a-leaked-secret` | Fix it | A connection string pushed to GitHub: what to do first (rotate), removing it, moving to Key Vault or a managed identity, secret scanning. | `avoiding-hardcoded-credentials` | L16 | ⬜ |
-| 14.3 | **Project: the café's ordering app on Azure** | `project-ordering-app` | Project | Web app for the API with a managed identity, PostgreSQL flexible server, the password in Key Vault, menu photos in Blob storage, the nightly report as a function, tags and a budget; delete it all at the end. | *(new)* |  | ⬜ |
+| 14.1 | **Azure Key Vault** | `azure-key-vault` | How-to | Secrets, keys and certificates; the RBAC permission model; soft delete and purge protection; the database password as a Key Vault reference in the web app's settings; App Configuration for settings that aren't secret. | `azure-key-vault-secrets-keys-certificates`, `app-service-key-vault-references`, `azure-app-configuration-centralized-settings` | L16 | ✅ |
+| 14.2 | **A leaked secret** | `a-leaked-secret` | Fix it | A connection string pushed to GitHub: what to do first (rotate), removing it, moving to Key Vault or a managed identity, secret scanning. | `avoiding-hardcoded-credentials` | L16 | ✅ |
+| 14.3 | **Project: the café's ordering app on Azure** | `project-ordering-app` | Project | Web app for the API with a managed identity, PostgreSQL flexible server, the password in Key Vault, menu photos in Blob storage, the nightly report as a function, tags and a budget; delete it all at the end. | *(new)* |  | ✅ |
 
 ## Track: Azure in production (advanced)
 
@@ -289,4 +289,4 @@ _Reviewing the design, and the final project._
 | L23 | `reliability-and-scaling` | slas-and-composite-availability, autoscaling, backup-and-disaster-recovery |
 | L24 | `well-architected-and-capstone` | azure-well-architected-framework, cloud-adoption-framework, project-cafe-in-production |
 
-**23 chapters, 84 lessons**, 48 written.
+**23 chapters, 84 lessons**, 51 written.

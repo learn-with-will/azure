@@ -182,6 +182,14 @@
     "definedIn": "storage-accounts"
   },
   {
+    "term": "Azure App Configuration",
+    "aliases": [
+      "App Configuration"
+    ],
+    "definition": "A service for managing application settings and feature flags centrally.",
+    "definedIn": "azure-key-vault"
+  },
+  {
     "term": "Azure Application Gateway",
     "aliases": [
       "Application Gateway"
@@ -322,6 +330,16 @@
     "aliases": [],
     "definition": "Using existing on-premises licences, such as SQL Server's, to save on Azure costs.",
     "definedIn": "azure-sql-database"
+  },
+  {
+    "term": "Azure Key Vault",
+    "aliases": [
+      "Key Vault",
+      "key vault",
+      "vault"
+    ],
+    "definition": "A service for storing and controlling access to secrets, keys and certificates.",
+    "definedIn": "azure-key-vault"
   },
   {
     "term": "Azure Load Balancer",
@@ -634,7 +652,7 @@
     "definedIn": "blob-storage"
   },
   {
-    "term": "Contributor",
+    "term": "Contributor role",
     "aliases": [],
     "definition": "A built-in Azure role that manages everything except access.",
     "definedIn": "azure-rbac"
@@ -831,6 +849,14 @@
     "definedIn": "storage-redundancy"
   },
   {
+    "term": "feature flag",
+    "aliases": [
+      "feature flags"
+    ],
+    "definition": "A setting that turns a feature of an app on or off without a deployment.",
+    "definedIn": "azure-key-vault"
+  },
+  {
     "term": "firewall rule",
     "aliases": [
       "firewall rules",
@@ -971,6 +997,26 @@
     "aliases": [],
     "definition": "A query language for JSON, used by the --query parameter of the Azure CLI.",
     "definedIn": "azure-cli"
+  },
+  {
+    "term": "Key Vault reference",
+    "aliases": [
+      "Key Vault references"
+    ],
+    "definition": "An app setting of the form @Microsoft.KeyVault(...) that App Service resolves with the app's identity.",
+    "definedIn": "azure-key-vault"
+  },
+  {
+    "term": "Key Vault Secrets Officer",
+    "aliases": [],
+    "definition": "A role that can do anything with a key vault's secrets except manage permissions.",
+    "definedIn": "azure-key-vault"
+  },
+  {
+    "term": "Key Vault Secrets User",
+    "aliases": [],
+    "definition": "A role that can read the contents of secrets in a key vault.",
+    "definedIn": "azure-key-vault"
   },
   {
     "term": "latency",
@@ -1262,7 +1308,7 @@
     "definedIn": "azure-database-for-postgresql"
   },
   {
-    "term": "Owner",
+    "term": "Owner role",
     "aliases": [],
     "definition": "A built-in Azure role that manages everything and can assign roles.",
     "definedIn": "azure-rbac"
@@ -1398,6 +1444,20 @@
     "definedIn": "virtual-networks"
   },
   {
+    "term": "purge protection",
+    "aliases": [
+      "purge"
+    ],
+    "definition": "An irreversible Key Vault setting that stops anyone purging deleted items early.",
+    "definedIn": "azure-key-vault"
+  },
+  {
+    "term": "push protection",
+    "aliases": [],
+    "definition": "A GitHub feature that blocks pushes containing secrets.",
+    "definedIn": "a-leaked-secret"
+  },
+  {
     "term": "RA-GRS",
     "aliases": [
       "RA-GZRS",
@@ -1407,7 +1467,7 @@
     "definedIn": "storage-redundancy"
   },
   {
-    "term": "Reader",
+    "term": "Reader role",
     "aliases": [],
     "definition": "A built-in Azure role that can view resources but not change them.",
     "definedIn": "azure-rbac"
@@ -1574,18 +1634,22 @@
     "definedIn": "resource-hierarchy"
   },
   {
+    "term": "secret rotation",
+    "aliases": [],
+    "definition": "Replacing a secret with a new value so the old one stops working.",
+    "definedIn": "a-leaked-secret"
+  },
+  {
+    "term": "secret scanning",
+    "aliases": [],
+    "definition": "A GitHub feature that finds known secret formats in repositories.",
+    "definedIn": "a-leaked-secret"
+  },
+  {
     "term": "security defaults",
     "aliases": [],
     "definition": "A fixed set of protections, including MFA, that free Entra tenants can turn on.",
     "definedIn": "sign-in-security"
-  },
-  {
-    "term": "security group",
-    "aliases": [
-      "security groups"
-    ],
-    "definition": "An Entra ID group used to give access to its members.",
-    "definedIn": "microsoft-entra-id"
   },
   {
     "term": "security principal",
@@ -1698,6 +1762,14 @@
     ],
     "definition": "Server Name Indication: a TLS feature that lets many certificates share one IP address.",
     "definedIn": "custom-domains-and-certificates"
+  },
+  {
+    "term": "soft delete",
+    "aliases": [
+      "soft-delete"
+    ],
+    "definition": "Keeping deleted Key Vault items recoverable for 7 to 90 days.",
+    "definedIn": "azure-key-vault"
   },
   {
     "term": "sovereign cloud",
@@ -1888,15 +1960,6 @@
     "definedIn": "custom-domains-and-certificates"
   },
   {
-    "term": "user",
-    "aliases": [
-      "users",
-      "user account"
-    ],
-    "definition": "A person's account in a Microsoft Entra tenant.",
-    "definedIn": "microsoft-entra-id"
-  },
-  {
     "term": "user delegation SAS",
     "aliases": [
       "user delegation key"
@@ -1911,6 +1974,14 @@
     ],
     "definition": "The current Node.js model for Azure Functions, where each function is registered in code with app.http, app.timer and so on.",
     "definedIn": "azure-functions"
+  },
+  {
+    "term": "vault access policy",
+    "aliases": [
+      "access policies"
+    ],
+    "definition": "Key Vault's legacy permission model, replaced by Azure RBAC.",
+    "definedIn": "azure-key-vault"
   },
   {
     "term": "vCore",
