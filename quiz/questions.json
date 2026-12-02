@@ -5173,5 +5173,528 @@
       "two"
     ],
     "explanation": "Create a peering in each VNet, pointing at the other."
+  },
+  {
+    "id": "ia-01",
+    "topic": "identity-and-access",
+    "lesson": "microsoft-entra-id",
+    "type": "single-choice",
+    "prompt": "Why does the café give access to groups rather than to each person?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Groups are cheaper"
+      },
+      {
+        "id": "b",
+        "text": "One membership change grants or removes everything the group has"
+      },
+      {
+        "id": "c",
+        "text": "Users can't hold roles"
+      },
+      {
+        "id": "d",
+        "text": "Groups sign in faster"
+      }
+    ],
+    "answer": "b",
+    "explanation": "When a developer leaves, removing them from the group removes their access everywhere."
+  },
+  {
+    "id": "ia-02",
+    "topic": "identity-and-access",
+    "lesson": "microsoft-entra-id",
+    "type": "single-choice",
+    "prompt": "The café's accountant has a work account at another firm. How should they get access?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Share the owner's password"
+      },
+      {
+        "id": "b",
+        "text": "Create a new café account for them"
+      },
+      {
+        "id": "c",
+        "text": "Invite them as a B2B guest"
+      },
+      {
+        "id": "d",
+        "text": "Give them the storage key"
+      }
+    ],
+    "answer": "c",
+    "explanation": "B2B guests sign in with their own organization's credentials."
+  },
+  {
+    "id": "ia-03",
+    "topic": "identity-and-access",
+    "lesson": "microsoft-entra-id",
+    "type": "single-choice",
+    "prompt": "An old app needs Kerberos and group policy. Which service provides them?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Microsoft Entra ID"
+      },
+      {
+        "id": "b",
+        "text": "Microsoft Entra Domain Services"
+      },
+      {
+        "id": "c",
+        "text": "Conditional Access"
+      },
+      {
+        "id": "d",
+        "text": "Azure RBAC"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Entra ID works with web protocols; Domain Services provides managed classic domain features."
+  },
+  {
+    "id": "ia-04",
+    "topic": "identity-and-access",
+    "lesson": "sign-in-security",
+    "type": "match-pair",
+    "prompt": "Match each term to what it decides.",
+    "pairs": [
+      {
+        "left": "Authentication",
+        "right": "Who you are"
+      },
+      {
+        "left": "Authorization",
+        "right": "What you may do"
+      },
+      {
+        "left": "Conditional Access",
+        "right": "Under which conditions you may sign in"
+      }
+    ],
+    "explanation": "Azure authenticates you first, then authorizes each action."
+  },
+  {
+    "id": "ia-05",
+    "topic": "identity-and-access",
+    "lesson": "sign-in-security",
+    "type": "multiple-choice",
+    "prompt": "Which are factors that MFA can combine?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Something you know"
+      },
+      {
+        "id": "b",
+        "text": "Something you have"
+      },
+      {
+        "id": "c",
+        "text": "Something you are"
+      },
+      {
+        "id": "d",
+        "text": "Something you bought"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "A password, a phone or key, and biometrics."
+  },
+  {
+    "id": "ia-06",
+    "topic": "identity-and-access",
+    "lesson": "sign-in-security",
+    "type": "single-choice",
+    "prompt": "Why are passkeys called phishing-resistant?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They're longer than passwords"
+      },
+      {
+        "id": "b",
+        "text": "A fake sign-in page can't capture and reuse them"
+      },
+      {
+        "id": "c",
+        "text": "They expire hourly"
+      },
+      {
+        "id": "d",
+        "text": "They're sent by SMS"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Codes and push approvals can still be phished; passkeys can't be replayed by a fake site."
+  },
+  {
+    "id": "ia-07",
+    "topic": "identity-and-access",
+    "lesson": "sign-in-security",
+    "type": "single-choice",
+    "prompt": "The café's tenant is on the free edition of Entra ID. What can it use instead of Conditional Access?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Security defaults"
+      },
+      {
+        "id": "b",
+        "text": "Dynamic groups"
+      },
+      {
+        "id": "c",
+        "text": "Risk-based policies"
+      },
+      {
+        "id": "d",
+        "text": "Nothing"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Conditional Access needs P1; security defaults are a fixed set of protections, including MFA."
+  },
+  {
+    "id": "ia-08",
+    "topic": "identity-and-access",
+    "lesson": "sign-in-security",
+    "type": "single-choice",
+    "prompt": "Which sign-ins does Azure's mandatory MFA not apply to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Portal sign-ins"
+      },
+      {
+        "id": "b",
+        "text": "Azure CLI sign-ins by users"
+      },
+      {
+        "id": "c",
+        "text": "Managed identities and service principals"
+      },
+      {
+        "id": "d",
+        "text": "Guest users"
+      }
+    ],
+    "answer": "c",
+    "explanation": "It applies to user accounts; Microsoft recommends workload identities for automation."
+  },
+  {
+    "id": "ia-09",
+    "topic": "identity-and-access",
+    "lesson": "azure-rbac",
+    "type": "match-pair",
+    "prompt": "Match each part of a role assignment to the café's example.",
+    "pairs": [
+      {
+        "left": "Security principal",
+        "right": "The Cafe Developers group"
+      },
+      {
+        "left": "Role definition",
+        "right": "Contributor"
+      },
+      {
+        "left": "Scope",
+        "right": "The rg-cafe-dev resource group"
+      }
+    ],
+    "explanation": "Who, what and where."
+  },
+  {
+    "id": "ia-10",
+    "topic": "identity-and-access",
+    "lesson": "azure-rbac",
+    "type": "single-choice",
+    "prompt": "A user has Contributor on a subscription and Reader on one resource group in it. What can they do in that group?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only read"
+      },
+      {
+        "id": "b",
+        "text": "Contribute: permissions add up"
+      },
+      {
+        "id": "c",
+        "text": "Nothing: the roles conflict"
+      },
+      {
+        "id": "d",
+        "text": "It depends on which was assigned first"
+      }
+    ],
+    "answer": "b",
+    "explanation": "RBAC is additive; only deny assignments can block what a role allows."
+  },
+  {
+    "id": "ia-11",
+    "topic": "identity-and-access",
+    "lesson": "azure-rbac",
+    "type": "single-choice",
+    "prompt": "Why can't a Contributor assign roles?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It has no actions"
+      },
+      {
+        "id": "b",
+        "text": "Its notActions exclude Microsoft.Authorization writes and deletes"
+      },
+      {
+        "id": "c",
+        "text": "Only Global Administrators can"
+      },
+      {
+        "id": "d",
+        "text": "Roles are assigned in Entra ID"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Owner and User Access Administrator can assign roles."
+  },
+  {
+    "id": "ia-12",
+    "topic": "identity-and-access",
+    "lesson": "azure-rbac",
+    "type": "single-choice",
+    "prompt": "A Global Administrator opens the Azure portal and sees no subscriptions. Why?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The tenant is broken"
+      },
+      {
+        "id": "b",
+        "text": "Entra roles don't grant Azure resource access until they elevate"
+      },
+      {
+        "id": "c",
+        "text": "They need Reader on the tenant"
+      },
+      {
+        "id": "d",
+        "text": "MFA failed"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Entra roles govern the directory; Azure roles govern resources."
+  },
+  {
+    "id": "ia-13",
+    "topic": "identity-and-access",
+    "lesson": "azure-rbac",
+    "type": "fill-blank",
+    "prompt": "Least ____ means giving only the access needed to get the work done.",
+    "answer": [
+      "privilege"
+    ],
+    "explanation": "Start small and add; RBAC can't take away with another role."
+  },
+  {
+    "id": "ia-14",
+    "topic": "identity-and-access",
+    "lesson": "managed-identities",
+    "type": "single-choice",
+    "prompt": "What does a managed identity remove from the café's API?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The need for a role"
+      },
+      {
+        "id": "b",
+        "text": "The need to store a key or password"
+      },
+      {
+        "id": "c",
+        "text": "The need for Entra ID"
+      },
+      {
+        "id": "d",
+        "text": "The need for HTTPS"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Azure issues the app tokens for its identity; there's no secret to leak."
+  },
+  {
+    "id": "ia-15",
+    "topic": "identity-and-access",
+    "lesson": "managed-identities",
+    "type": "single-choice",
+    "prompt": "Which role lets the API read menu photos and nothing more?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Contributor"
+      },
+      {
+        "id": "b",
+        "text": "Owner"
+      },
+      {
+        "id": "c",
+        "text": "Storage Blob Data Reader"
+      },
+      {
+        "id": "d",
+        "text": "Reader"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Contributor and Reader have no data actions; a data role at the account's scope is least privilege."
+  },
+  {
+    "id": "ia-16",
+    "topic": "identity-and-access",
+    "lesson": "managed-identities",
+    "type": "single-choice",
+    "prompt": "Three web apps need the same access to the same storage account. Which identity fits?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A system-assigned identity on each"
+      },
+      {
+        "id": "b",
+        "text": "One user-assigned identity attached to all three"
+      },
+      {
+        "id": "c",
+        "text": "The owner's account"
+      },
+      {
+        "id": "d",
+        "text": "A shared account key"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A user-assigned identity is its own resource and can be shared, with one set of role assignments."
+  },
+  {
+    "id": "ia-17",
+    "topic": "identity-and-access",
+    "lesson": "managed-identities",
+    "type": "single-choice",
+    "prompt": "The same code using DefaultAzureCredential runs on a developer's laptop. Which identity does it use?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The web app's managed identity"
+      },
+      {
+        "id": "b",
+        "text": "The developer's sign-in, such as az login"
+      },
+      {
+        "id": "c",
+        "text": "None; it only works in Azure"
+      },
+      {
+        "id": "d",
+        "text": "The storage account key"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The chain tries deployed credentials first, then developer tools such as the Azure CLI."
+  },
+  {
+    "id": "ia-18",
+    "topic": "identity-and-access",
+    "lesson": "access-denied",
+    "type": "single-choice",
+    "prompt": "The owner has Owner on the subscription, yet az storage blob list --auth-mode login is refused. Why?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Owner is a management role with no data actions"
+      },
+      {
+        "id": "b",
+        "text": "The account is deleted"
+      },
+      {
+        "id": "c",
+        "text": "Owners need MFA twice"
+      },
+      {
+        "id": "d",
+        "text": "The CLI is out of date"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Reading blobs with an Entra sign-in needs a data role such as Storage Blob Data Reader."
+  },
+  {
+    "id": "ia-19",
+    "topic": "identity-and-access",
+    "lesson": "access-denied",
+    "type": "single-choice",
+    "prompt": "A role was assigned two minutes ago and still fails. What does Microsoft advise?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Delete and recreate the resource"
+      },
+      {
+        "id": "b",
+        "text": "Wait up to 10 minutes, then sign out and in again"
+      },
+      {
+        "id": "c",
+        "text": "Assign Owner instead"
+      },
+      {
+        "id": "d",
+        "text": "Open a support request"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Azure Resource Manager caches role assignments; changes can take up to 10 minutes."
+  },
+  {
+    "id": "ia-20",
+    "topic": "identity-and-access",
+    "lesson": "access-denied",
+    "type": "ordering",
+    "prompt": "Put the steps for fixing an AuthorizationFailed error in order.",
+    "items": [
+      {
+        "id": "s2",
+        "text": "List their role assignments, including inherited ones"
+      },
+      {
+        "id": "s4",
+        "text": "Wait, then sign in again or restart the app"
+      },
+      {
+        "id": "s1",
+        "text": "Find the caller's object ID"
+      },
+      {
+        "id": "s3",
+        "text": "Assign the missing role at the narrowest scope"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "explanation": "Who, what they have, what's missing, then let it take effect."
   }
 ]

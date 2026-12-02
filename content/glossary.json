@@ -19,6 +19,12 @@
     "definedIn": "access-tiers-and-lifecycle"
   },
   {
+    "term": "access token",
+    "aliases": [],
+    "definition": "A short-lived proof of identity an app presents to an Azure service.",
+    "definedIn": "managed-identities"
+  },
+  {
     "term": "account access key",
     "aliases": [
       "access key",
@@ -123,6 +129,34 @@
     ],
     "definition": "A JSON file that describes resources for Azure Resource Manager to deploy.",
     "definedIn": "azure-resource-manager"
+  },
+  {
+    "term": "authentication",
+    "aliases": [
+      "AuthN"
+    ],
+    "definition": "Proving that you are who you say you are.",
+    "definedIn": "sign-in-security"
+  },
+  {
+    "term": "authorization",
+    "aliases": [
+      "AuthZ"
+    ],
+    "definition": "Granting an authenticated party permission to do something.",
+    "definedIn": "sign-in-security"
+  },
+  {
+    "term": "AuthorizationFailed",
+    "aliases": [],
+    "definition": "Azure's error when the caller has no role allowing the action at that scope.",
+    "definedIn": "access-denied"
+  },
+  {
+    "term": "AuthorizationPermissionMismatch",
+    "aliases": [],
+    "definition": "Azure Storage's 403 error when the caller lacks the needed data permission.",
+    "definedIn": "access-denied"
   },
   {
     "term": "auto-shutdown",
@@ -354,6 +388,15 @@
     "definedIn": "azure-resource-manager"
   },
   {
+    "term": "Azure role-based access control",
+    "aliases": [
+      "Azure RBAC",
+      "RBAC"
+    ],
+    "definition": "Azure's authorization system: roles, assigned to principals, at a scope.",
+    "definedIn": "azure-rbac"
+  },
+  {
     "term": "Azure savings plan for compute",
     "aliases": [
       "savings plan",
@@ -408,6 +451,15 @@
     "aliases": [],
     "definition": "Microsoft's local emulator for Azure Blob, Queue and Table storage.",
     "definedIn": "function-apps"
+  },
+  {
+    "term": "B2B collaboration",
+    "aliases": [
+      "B2B",
+      "guest user"
+    ],
+    "definition": "Inviting people from other organizations as guests who sign in with their own accounts.",
+    "definedIn": "microsoft-entra-id"
   },
   {
     "term": "backend pool",
@@ -550,6 +602,14 @@
     "definedIn": "compute-options"
   },
   {
+    "term": "Conditional Access",
+    "aliases": [
+      "Conditional Access policy"
+    ],
+    "definition": "Entra ID if-then policies that turn sign-in signals into block or grant decisions; needs P1.",
+    "definedIn": "sign-in-security"
+  },
+  {
     "term": "Consumption plan",
     "aliases": [
       "Linux Consumption"
@@ -572,6 +632,12 @@
     ],
     "definition": "A group of blobs inside a storage account, like a folder; its name is part of each blob's URL.",
     "definedIn": "blob-storage"
+  },
+  {
+    "term": "Contributor",
+    "aliases": [],
+    "definition": "A built-in Azure role that manages everything except access.",
+    "definedIn": "azure-rbac"
   },
   {
     "term": "control plane",
@@ -668,6 +734,12 @@
     ],
     "definition": "The six rules Azure adds to every NSG, such as AllowVNetInBound and DenyAllInbound.",
     "definedIn": "network-security-groups"
+  },
+  {
+    "term": "DefaultAzureCredential",
+    "aliases": [],
+    "definition": "An Azure SDK credential that tries deployed and developer credentials in turn and uses the first that works.",
+    "definedIn": "managed-identities"
   },
   {
     "term": "deployment slot",
@@ -915,6 +987,12 @@
     "definedIn": "load-balancing"
   },
   {
+    "term": "least privilege",
+    "aliases": [],
+    "definition": "Giving only the access needed to get the work done.",
+    "definedIn": "azure-rbac"
+  },
+  {
     "term": "lifecycle",
     "aliases": [],
     "definition": "When resources are created, changed and deleted. Resources with the same lifecycle belong in one resource group.",
@@ -1007,6 +1085,16 @@
     "definedIn": "vm-sizes-and-disks"
   },
   {
+    "term": "managed identity",
+    "aliases": [
+      "managed identities",
+      "system-assigned identity",
+      "user-assigned identity"
+    ],
+    "definition": "An Entra identity Azure creates and manages for a resource, so code gets tokens without a secret.",
+    "definedIn": "managed-identities"
+  },
+  {
     "term": "management group",
     "aliases": [
       "management groups"
@@ -1029,6 +1117,15 @@
     "definedIn": "microsoft-azure"
   },
   {
+    "term": "Microsoft Entra Domain Services",
+    "aliases": [
+      "Entra Domain Services",
+      "Domain Services"
+    ],
+    "definition": "Managed classic domain services, such as Kerberos, LDAP and group policy, for legacy apps.",
+    "definedIn": "microsoft-entra-id"
+  },
+  {
     "term": "Microsoft Entra ID",
     "aliases": [
       "Entra ID",
@@ -1037,6 +1134,15 @@
     ],
     "definition": "Microsoft's cloud-based identity and access management service, formerly called Azure Active Directory (Azure AD).",
     "definedIn": "microsoft-azure"
+  },
+  {
+    "term": "Microsoft Entra role",
+    "aliases": [
+      "Entra roles",
+      "Global Administrator"
+    ],
+    "definition": "A role that controls the directory, such as Global Administrator.",
+    "definedIn": "azure-rbac"
   },
   {
     "term": "multicloud",
@@ -1156,12 +1262,35 @@
     "definedIn": "azure-database-for-postgresql"
   },
   {
+    "term": "Owner",
+    "aliases": [],
+    "definition": "A built-in Azure role that manages everything and can assign roles.",
+    "definedIn": "azure-rbac"
+  },
+  {
     "term": "PaaS",
     "aliases": [
       "platform as a service"
     ],
     "definition": "Platform as a service: a platform that runs your app while the provider manages the virtual machines and operating systems.",
     "definedIn": "cloud-service-models"
+  },
+  {
+    "term": "passkey",
+    "aliases": [
+      "passkeys",
+      "FIDO2"
+    ],
+    "definition": "A phishing-resistant sign-in credential stored on a security key or in Microsoft Authenticator.",
+    "definedIn": "sign-in-security"
+  },
+  {
+    "term": "passwordless",
+    "aliases": [
+      "passwordless sign-in"
+    ],
+    "definition": "Sign-in methods without a password, such as passkeys and Windows Hello for Business.",
+    "definedIn": "sign-in-security"
   },
   {
     "term": "pay-as-you-go",
@@ -1278,6 +1407,12 @@
     "definedIn": "storage-redundancy"
   },
   {
+    "term": "Reader",
+    "aliases": [],
+    "definition": "A built-in Azure role that can view resources but not change them.",
+    "definedIn": "azure-rbac"
+  },
+  {
     "term": "recovery point objective",
     "aliases": [
       "RPO"
@@ -1378,6 +1513,23 @@
     "definedIn": "azure-resource-manager"
   },
   {
+    "term": "role assignment",
+    "aliases": [
+      "role assignments"
+    ],
+    "definition": "A security principal, a role definition and a scope joined together to grant access.",
+    "definedIn": "azure-rbac"
+  },
+  {
+    "term": "role definition",
+    "aliases": [
+      "built-in role",
+      "custom role"
+    ],
+    "definition": "A named list of allowed actions and data actions, such as Contributor.",
+    "definedIn": "azure-rbac"
+  },
+  {
     "term": "root management group",
     "aliases": [
       "Tenant Root Group"
@@ -1422,6 +1574,26 @@
     "definedIn": "resource-hierarchy"
   },
   {
+    "term": "security defaults",
+    "aliases": [],
+    "definition": "A fixed set of protections, including MFA, that free Entra tenants can turn on.",
+    "definedIn": "sign-in-security"
+  },
+  {
+    "term": "security group",
+    "aliases": [
+      "security groups"
+    ],
+    "definition": "An Entra ID group used to give access to its members.",
+    "definedIn": "microsoft-entra-id"
+  },
+  {
+    "term": "security principal",
+    "aliases": [],
+    "definition": "A user, group, service principal or managed identity that can be given a role.",
+    "definedIn": "azure-rbac"
+  },
+  {
     "term": "security rule",
     "aliases": [
       "security rules",
@@ -1454,6 +1626,14 @@
     "definedIn": "private-endpoints"
   },
   {
+    "term": "service principal",
+    "aliases": [
+      "service principals"
+    ],
+    "definition": "An application's or managed identity's identity in a tenant, which can be given access like a user.",
+    "definedIn": "microsoft-entra-id"
+  },
+  {
     "term": "service tag",
     "aliases": [
       "service tags"
@@ -1477,6 +1657,14 @@
     ],
     "definition": "Microsoft's table of which layers you look after and which Microsoft looks after, for each service model.",
     "definedIn": "cloud-service-models"
+  },
+  {
+    "term": "single sign-on",
+    "aliases": [
+      "SSO"
+    ],
+    "definition": "Signing in once to reach every assigned app without signing in again.",
+    "definedIn": "microsoft-entra-id"
   },
   {
     "term": "site-to-site VPN",
@@ -1698,6 +1886,15 @@
     ],
     "definition": "A DNS record that holds text; App Service reads asuid TXT records to verify domain ownership.",
     "definedIn": "custom-domains-and-certificates"
+  },
+  {
+    "term": "user",
+    "aliases": [
+      "users",
+      "user account"
+    ],
+    "definition": "A person's account in a Microsoft Entra tenant.",
+    "definedIn": "microsoft-entra-id"
   },
   {
     "term": "user delegation SAS",

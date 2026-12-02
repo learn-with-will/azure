@@ -144,11 +144,11 @@ _Who someone is, what they may do, and identities for apps._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 13.1 | **Microsoft Entra ID** | `microsoft-entra-id` | Concept | Users, groups and applications in a tenant; single sign-on; guests from other organisations (B2B); Microsoft Entra Domain Services in one line. | `microsoft-entra-id-fundamentals` | L8 | ⬜ |
-| 13.2 | **Sign-in security** | `sign-in-security` | Concept | Authentication vs. authorization; multifactor authentication and passwordless sign-in; Conditional Access (and the licence it needs); Azure's mandatory MFA. | `authentication-vs-authorization-in-cloud`, `mfa-and-conditional-access-policies` | L8 | ⬜ |
-| 13.3 | **Azure RBAC** | `azure-rbac` | How-to | Role definitions, assignments and scope; Reader for the café's manager, Contributor for developers; `az role assignment create`; least privilege; RBAC vs. Entra roles. | `azure-role-based-access-control-rbac` | L8 | ⬜ |
-| 13.4 | **Managed identities** | `managed-identities` | How-to | The API reads menu photos without a key: a system-assigned identity, a role on the storage account; user-assigned identities; how the code gets a token (`DefaultAzureCredential`). | `managed-identities-for-azure-resources` | L16 | ⬜ |
-| 13.5 | **Access denied** | `access-denied` | Fix it | `AuthorizationFailed` and 403 errors: no role, the wrong scope, a management role used for data (an Owner who can't read blobs), a new assignment that hasn't taken effect yet. | *(new)* |  | ⬜ |
+| 13.1 | **Microsoft Entra ID** | `microsoft-entra-id` | Concept | Users, groups and applications in a tenant; single sign-on; guests from other organisations (B2B); Microsoft Entra Domain Services in one line. | `microsoft-entra-id-fundamentals` | L8 | ✅ |
+| 13.2 | **Sign-in security** | `sign-in-security` | Concept | Authentication vs. authorization; multifactor authentication and passwordless sign-in; Conditional Access (and the licence it needs); Azure's mandatory MFA. | `authentication-vs-authorization-in-cloud`, `mfa-and-conditional-access-policies` | L8 | ✅ |
+| 13.3 | **Azure RBAC** | `azure-rbac` | How-to | Role definitions, assignments and scope; Reader for the café's manager, Contributor for developers; `az role assignment create`; least privilege; RBAC vs. Entra roles. | `azure-role-based-access-control-rbac` | L8 | ✅ |
+| 13.4 | **Managed identities** | `managed-identities` | How-to | The API reads menu photos without a key: a system-assigned identity, a role on the storage account; user-assigned identities; how the code gets a token (`DefaultAzureCredential`). | `managed-identities-for-azure-resources` | L16 | ✅ |
+| 13.5 | **Access denied** | `access-denied` | Fix it | `AuthorizationFailed` and 403 errors: no role, the wrong scope, a management role used for data (an Owner who can't read blobs), a new assignment that hasn't taken effect yet. | *(new)* |  | ✅ |
 
 ### 14. Secrets and configuration
 
@@ -289,4 +289,4 @@ _Reviewing the design, and the final project._
 | L23 | `reliability-and-scaling` | slas-and-composite-availability, autoscaling, backup-and-disaster-recovery |
 | L24 | `well-architected-and-capstone` | azure-well-architected-framework, cloud-adoption-framework, project-cafe-in-production |
 
-**23 chapters, 84 lessons**, 43 written.
+**23 chapters, 84 lessons**, 48 written.
