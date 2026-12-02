@@ -1,0 +1,120 @@
+[
+  {
+    "term": "Zero Trust",
+    "aliases": [],
+    "definition": "A security model that verifies every request explicitly, grants least privilege and assumes compromise.",
+    "definedIn": "zero-trust"
+  },
+  {
+    "term": "assume compromise",
+    "aliases": [
+      "assume breach"
+    ],
+    "definition": "The Zero Trust principle of designing as if an attacker already has a foothold; formerly \"assume breach\".",
+    "definedIn": "zero-trust"
+  },
+  {
+    "term": "defense in depth",
+    "aliases": [
+      "defence in depth"
+    ],
+    "definition": "Layers of security controls around data, so a breach of one layer doesn't expose it.",
+    "definedIn": "zero-trust"
+  },
+  {
+    "term": "Azure DDoS Protection",
+    "aliases": [
+      "DDoS Protection",
+      "distributed denial of service",
+      "DDoS"
+    ],
+    "definition": "A paid service with tuned protection against distributed denial-of-service attacks on your public addresses.",
+    "definedIn": "zero-trust"
+  },
+  {
+    "term": "Azure Firewall",
+    "aliases": [],
+    "definition": "A managed, stateful network firewall service for Azure virtual networks.",
+    "definedIn": "zero-trust"
+  },
+  {
+    "term": "encryption at rest",
+    "aliases": [],
+    "definition": "Encrypting stored data so it's unreadable without the key.",
+    "definedIn": "encryption"
+  },
+  {
+    "term": "encryption in transit",
+    "aliases": [],
+    "definition": "Encrypting data while it moves across a network, for example with TLS.",
+    "definedIn": "encryption"
+  },
+  {
+    "term": "platform-managed key",
+    "aliases": [
+      "platform-managed keys",
+      "service-managed key"
+    ],
+    "definition": "An encryption key that Azure creates, stores and rotates for you; the default.",
+    "definedIn": "encryption"
+  },
+  {
+    "term": "customer-managed key",
+    "aliases": [
+      "customer-managed keys",
+      "CMK"
+    ],
+    "definition": "An encryption key you control in Key Vault or Managed HSM, which wraps a service's data keys.",
+    "definedIn": "encryption"
+  },
+  {
+    "term": "Transport Layer Security",
+    "aliases": [
+      "TLS"
+    ],
+    "definition": "The protocol that encrypts traffic for HTTPS and other connections.",
+    "definedIn": "encryption"
+  },
+  {
+    "term": "Transparent Data Encryption",
+    "aliases": [
+      "TDE"
+    ],
+    "definition": "Azure SQL's encryption of database files at rest, on by default for new databases.",
+    "definedIn": "encryption"
+  },
+  {
+    "term": "Microsoft Defender for Cloud",
+    "aliases": [
+      "Defender for Cloud"
+    ],
+    "definition": "Azure's cloud security service for posture management, workload protection and DevSecOps.",
+    "definedIn": "microsoft-defender-for-cloud"
+  },
+  {
+    "term": "secure score",
+    "aliases": [],
+    "definition": "Defender for Cloud's summary of security posture: higher means less identified risk.",
+    "definedIn": "microsoft-defender-for-cloud"
+  },
+  {
+    "term": "Microsoft cloud security benchmark",
+    "aliases": [],
+    "definition": "Microsoft's built-in set of security recommendations that Defender for Cloud checks resources against.",
+    "definedIn": "microsoft-defender-for-cloud"
+  },
+  {
+    "term": "Microsoft Sentinel",
+    "aliases": [
+      "Sentinel"
+    ],
+    "definition": "Microsoft's cloud SIEM, which gathers and correlates security data into incidents.",
+    "definedIn": "microsoft-defender-for-cloud"
+  },
+  {
+    "term": "SIEM",
+    "aliases": [],
+    "definition": "Security information and event management: collecting and analysing security events from many sources.",
+    "definedIn": "microsoft-defender-for-cloud"
+  }
+]

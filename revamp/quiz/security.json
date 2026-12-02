@@ -1,0 +1,334 @@
+[
+  {
+    "id": "se-01",
+    "topic": "security",
+    "lesson": "zero-trust",
+    "type": "multiple-choice",
+    "prompt": "Which are the three Zero Trust principles?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Verify explicitly"
+      },
+      {
+        "id": "b",
+        "text": "Use least privilege access"
+      },
+      {
+        "id": "c",
+        "text": "Assume compromise"
+      },
+      {
+        "id": "d",
+        "text": "Trust the internal network"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Microsoft previously called the third one \"assume breach\"."
+  },
+  {
+    "id": "se-02",
+    "topic": "security",
+    "lesson": "zero-trust",
+    "type": "single-choice",
+    "prompt": "The café's API calls Key Vault with a token for its own managed identity, not a shared key. Which principle does that apply most directly?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Verify explicitly"
+      },
+      {
+        "id": "b",
+        "text": "Assume compromise"
+      },
+      {
+        "id": "c",
+        "text": "Physical security"
+      },
+      {
+        "id": "d",
+        "text": "Perimeter defense"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Each request is authenticated from the caller's identity, not trusted because of where it comes from."
+  },
+  {
+    "id": "se-03",
+    "topic": "security",
+    "lesson": "zero-trust",
+    "type": "ordering",
+    "prompt": "Put the defense-in-depth layers in order, from the outside in.",
+    "items": [
+      {
+        "id": "s2",
+        "text": "Identity and access"
+      },
+      {
+        "id": "s4",
+        "text": "Network"
+      },
+      {
+        "id": "s6",
+        "text": "Application"
+      },
+      {
+        "id": "s1",
+        "text": "Physical"
+      },
+      {
+        "id": "s3",
+        "text": "Perimeter"
+      },
+      {
+        "id": "s5",
+        "text": "Compute"
+      },
+      {
+        "id": "s7",
+        "text": "Data"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7"
+    ],
+    "explanation": "Data sits at the centre; every other layer protects it."
+  },
+  {
+    "id": "se-04",
+    "topic": "security",
+    "lesson": "zero-trust",
+    "type": "match-pair",
+    "prompt": "Match each café control to its defense-in-depth layer.",
+    "pairs": [
+      {
+        "left": "MFA and RBAC",
+        "right": "Identity and access"
+      },
+      {
+        "left": "NSGs and private endpoints",
+        "right": "Network"
+      },
+      {
+        "left": "Key Vault and managed identities",
+        "right": "Application"
+      },
+      {
+        "left": "DDoS protection",
+        "right": "Perimeter"
+      }
+    ],
+    "explanation": "Several layers, so one failure doesn't expose the data."
+  },
+  {
+    "id": "se-05",
+    "topic": "security",
+    "lesson": "encryption",
+    "type": "single-choice",
+    "prompt": "What does a new Azure Storage account need for encryption at rest?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing: it's always on and can't be turned off"
+      },
+      {
+        "id": "b",
+        "text": "A customer-managed key"
+      },
+      {
+        "id": "c",
+        "text": "TDE turned on"
+      },
+      {
+        "id": "d",
+        "text": "A Premium Key Vault"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Azure Storage encrypts with 256-bit AES by default, using platform-managed keys."
+  },
+  {
+    "id": "se-06",
+    "topic": "security",
+    "lesson": "encryption",
+    "type": "single-choice",
+    "prompt": "What happens if the key encryption key behind a storage account's customer-managed keys is disabled?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing; Azure falls back to its own key"
+      },
+      {
+        "id": "b",
+        "text": "The account's data becomes inaccessible"
+      },
+      {
+        "id": "c",
+        "text": "Only new data is affected"
+      },
+      {
+        "id": "d",
+        "text": "The account is deleted"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The KEK wraps the data keys; without it, the service can't decrypt the data."
+  },
+  {
+    "id": "se-07",
+    "topic": "security",
+    "lesson": "encryption",
+    "type": "single-choice",
+    "prompt": "A storage account was created with the Azure CLI. What should the café do about TLS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing: the CLI sets TLS 1.2"
+      },
+      {
+        "id": "b",
+        "text": "Set --min-tls-version TLS1_2 explicitly"
+      },
+      {
+        "id": "c",
+        "text": "Turn off HTTPS"
+      },
+      {
+        "id": "d",
+        "text": "Use TLS 1.0 for old tills"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft documents that the CLI doesn't set the property until you do."
+  },
+  {
+    "id": "se-08",
+    "topic": "security",
+    "lesson": "encryption",
+    "type": "single-choice",
+    "prompt": "How does Microsoft protect traffic between its datacenters on links it doesn't physically control?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It doesn't"
+      },
+      {
+        "id": "b",
+        "text": "MACsec encryption at the network hardware"
+      },
+      {
+        "id": "c",
+        "text": "Only with your VPN"
+      },
+      {
+        "id": "d",
+        "text": "With customer-managed keys"
+      }
+    ],
+    "answer": "b",
+    "explanation": "MACsec (IEEE 802.1AE) is on by default for Azure traffic within and between regions."
+  },
+  {
+    "id": "se-09",
+    "topic": "security",
+    "lesson": "microsoft-defender-for-cloud",
+    "type": "single-choice",
+    "prompt": "What does the free Foundational CSPM tier give the café?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Threat detection on every resource"
+      },
+      {
+        "id": "b",
+        "text": "Recommendations and a secure score"
+      },
+      {
+        "id": "c",
+        "text": "A SIEM"
+      },
+      {
+        "id": "d",
+        "text": "Automatic patching"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Threat detection needs paid Defender plans."
+  },
+  {
+    "id": "se-10",
+    "topic": "security",
+    "lesson": "microsoft-defender-for-cloud",
+    "type": "single-choice",
+    "prompt": "The secure score reaches 100%. What does that mean?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The café can't be attacked"
+      },
+      {
+        "id": "b",
+        "text": "The built-in recommendations are met"
+      },
+      {
+        "id": "c",
+        "text": "All Defender plans are on"
+      },
+      {
+        "id": "d",
+        "text": "Sentinel is configured"
+      }
+    ],
+    "answer": "b",
+    "explanation": "It doesn't cover the café's own code, a phished password, or anything the benchmark doesn't check."
+  },
+  {
+    "id": "se-11",
+    "topic": "security",
+    "lesson": "microsoft-defender-for-cloud",
+    "type": "single-choice",
+    "prompt": "Which service is a SIEM that correlates signals from many sources into incidents?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Microsoft Sentinel"
+      },
+      {
+        "id": "b",
+        "text": "Azure Policy"
+      },
+      {
+        "id": "c",
+        "text": "Azure Advisor"
+      },
+      {
+        "id": "d",
+        "text": "Key Vault"
+      }
+    ],
+    "answer": "a",
+    "explanation": "After 31 March 2027, Sentinel is available only in the Microsoft Defender portal."
+  },
+  {
+    "id": "se-12",
+    "topic": "security",
+    "lesson": "microsoft-defender-for-cloud",
+    "type": "fill-blank",
+    "prompt": "Paid ____ plans, such as the one for Storage, add threat detection and security alerts.",
+    "answer": [
+      "Defender",
+      "Microsoft Defender"
+    ],
+    "explanation": "Each plan covers a kind of resource and is billed per resource."
+  }
+]
