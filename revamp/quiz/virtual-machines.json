@@ -1,0 +1,520 @@
+[
+  {
+    "id": "vm-01",
+    "topic": "virtual-machines",
+    "lesson": "compute-options",
+    "type": "match-pair",
+    "prompt": "Match each compute service to the job it suits best.",
+    "pairs": [
+      {
+        "left": "Virtual Machines",
+        "right": "A whole server with any OS or software"
+      },
+      {
+        "left": "App Service",
+        "right": "A web app or API from your code"
+      },
+      {
+        "left": "Azure Functions",
+        "right": "Code that runs on a timer or event"
+      },
+      {
+        "left": "AKS",
+        "right": "Full access to the Kubernetes API"
+      }
+    ],
+    "explanation": "Microsoft's guide: VMs for full control, App Service for web apps and APIs, Functions for event-driven code, AKS when you need Kubernetes itself."
+  },
+  {
+    "id": "vm-02",
+    "topic": "virtual-machines",
+    "lesson": "compute-options",
+    "type": "single-choice",
+    "prompt": "A company wants to move an old app to Azure without changing its code. Which strategy and starting service fit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cloud optimized, on Azure Functions"
+      },
+      {
+        "id": "b",
+        "text": "Lift and shift, usually on virtual machines"
+      },
+      {
+        "id": "c",
+        "text": "Lift and shift, on Azure Container Apps only"
+      },
+      {
+        "id": "d",
+        "text": "Cloud optimized, on AKS"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Lift and shift (rehosting) moves a workload without redesigning it; a VM is the usual landing place."
+  },
+  {
+    "id": "vm-03",
+    "topic": "virtual-machines",
+    "lesson": "compute-options",
+    "type": "single-choice",
+    "prompt": "Which statement about control and management is right?",
+    "options": [
+      {
+        "id": "a",
+        "text": "FaaS gives the most control"
+      },
+      {
+        "id": "b",
+        "text": "IaaS gives the most control and needs the most management"
+      },
+      {
+        "id": "c",
+        "text": "PaaS and IaaS need the same management"
+      },
+      {
+        "id": "d",
+        "text": "Only FaaS can scale automatically"
+      }
+    ],
+    "answer": "b",
+    "explanation": "More control means more management. VMs can scale automatically too, with scale sets."
+  },
+  {
+    "id": "vm-04",
+    "topic": "virtual-machines",
+    "lesson": "virtual-machines",
+    "type": "multiple-choice",
+    "prompt": "Besides the VM itself, which resources does az vm create make when you don't name existing ones? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "An OS disk"
+      },
+      {
+        "id": "b",
+        "text": "A network interface"
+      },
+      {
+        "id": "c",
+        "text": "A public IP address"
+      },
+      {
+        "id": "d",
+        "text": "A storage account for logs"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "It also creates a virtual network and a network security group. It doesn't create a storage account."
+  },
+  {
+    "id": "vm-05",
+    "topic": "virtual-machines",
+    "lesson": "virtual-machines",
+    "type": "single-choice",
+    "prompt": "How does cloud-init get its instructions on an Azure VM created with the CLI?",
+    "options": [
+      {
+        "id": "a",
+        "text": "From a file passed with --custom-data"
+      },
+      {
+        "id": "b",
+        "text": "From the VM's tags"
+      },
+      {
+        "id": "c",
+        "text": "From an SSH session after creation"
+      },
+      {
+        "id": "d",
+        "text": "From the resource group's description"
+      }
+    ],
+    "answer": "a",
+    "explanation": "cloud-init runs on first boot and reads the configuration passed with --custom-data."
+  },
+  {
+    "id": "vm-06",
+    "topic": "virtual-machines",
+    "lesson": "virtual-machines",
+    "type": "single-choice",
+    "prompt": "Right after az vm create returns, curl to the VM's /menu fails. What's the most likely reason?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The VM has no public IP"
+      },
+      {
+        "id": "b",
+        "text": "cloud-init is still installing packages"
+      },
+      {
+        "id": "c",
+        "text": "SSH keys were generated"
+      },
+      {
+        "id": "d",
+        "text": "The region is wrong"
+      }
+    ],
+    "answer": "b",
+    "explanation": "cloud-init keeps working after the CLI returns. Wait, or run cloud-init status --wait on the VM."
+  },
+  {
+    "id": "vm-07",
+    "topic": "virtual-machines",
+    "lesson": "virtual-machines",
+    "type": "single-choice",
+    "prompt": "Which rule does the CLI's new network security group allow by default on a Linux VM?",
+    "options": [
+      {
+        "id": "a",
+        "text": "HTTP on port 80"
+      },
+      {
+        "id": "b",
+        "text": "SSH"
+      },
+      {
+        "id": "c",
+        "text": "All inbound ports"
+      },
+      {
+        "id": "d",
+        "text": "None"
+      }
+    ],
+    "answer": "b",
+    "explanation": "On Linux the default rule allows SSH; on Windows, RDP. Port 80 needs az vm open-port."
+  },
+  {
+    "id": "vm-08",
+    "topic": "virtual-machines",
+    "lesson": "virtual-machines",
+    "type": "single-choice",
+    "prompt": "A VM in a subnet of a new virtual network has no public IP and can't download packages. Why?",
+    "options": [
+      {
+        "id": "a",
+        "text": "VMs can never reach the internet"
+      },
+      {
+        "id": "b",
+        "text": "New virtual networks have private subnets by default, so the VM needs an explicit outbound method"
+      },
+      {
+        "id": "c",
+        "text": "cloud-init is blocked by Azure"
+      },
+      {
+        "id": "d",
+        "text": "The VM is too small"
+      }
+    ],
+    "answer": "b",
+    "explanation": "For API versions after 31 March 2026, new virtual networks default to private subnets. A public IP or NAT gateway gives explicit outbound access."
+  },
+  {
+    "id": "vm-09",
+    "topic": "virtual-machines",
+    "lesson": "virtual-machines",
+    "type": "single-choice",
+    "prompt": "What does Azure Bastion do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Backs up VMs"
+      },
+      {
+        "id": "b",
+        "text": "Connects you to VMs over TLS on port 443, without a public IP on the VM"
+      },
+      {
+        "id": "c",
+        "text": "Scales VMs automatically"
+      },
+      {
+        "id": "d",
+        "text": "Encrypts disks"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Bastion is a managed service for RDP and SSH from the portal or your own client."
+  },
+  {
+    "id": "vm-10",
+    "topic": "virtual-machines",
+    "lesson": "vm-sizes-and-disks",
+    "type": "fill-blank",
+    "prompt": "In the size name Standard_D2s_v5, the number ____ is the count of vCPUs.",
+    "answer": [
+      "2",
+      "two"
+    ],
+    "explanation": "Family D, 2 vCPUs, s for Premium SSD capable, version 5."
+  },
+  {
+    "id": "vm-11",
+    "topic": "virtual-machines",
+    "lesson": "vm-sizes-and-disks",
+    "type": "match-pair",
+    "prompt": "Match each size family to what it's designed for.",
+    "pairs": [
+      {
+        "left": "B",
+        "right": "Burstable, mostly idle apps"
+      },
+      {
+        "left": "D",
+        "right": "Balanced general purpose"
+      },
+      {
+        "left": "F",
+        "right": "High CPU-to-memory ratio"
+      },
+      {
+        "left": "E",
+        "right": "High memory-to-CPU ratio"
+      }
+    ],
+    "explanation": "B is burstable, D general purpose, F compute optimized, E memory optimized."
+  },
+  {
+    "id": "vm-12",
+    "topic": "virtual-machines",
+    "lesson": "vm-sizes-and-disks",
+    "type": "single-choice",
+    "prompt": "What happens when you resize a running VM?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing; it keeps running"
+      },
+      {
+        "id": "b",
+        "text": "It restarts"
+      },
+      {
+        "id": "c",
+        "text": "It's deleted and recreated with a new disk"
+      },
+      {
+        "id": "d",
+        "text": "It moves to another region"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Microsoft: changing the size of a running VM causes it to restart, so plan for it."
+  },
+  {
+    "id": "vm-13",
+    "topic": "virtual-machines",
+    "lesson": "vm-sizes-and-disks",
+    "type": "multiple-choice",
+    "prompt": "Which statements about the temporary disk are true? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "It isn't a managed disk"
+      },
+      {
+        "id": "b",
+        "text": "Its data can be lost when the VM is stopped or redeployed"
+      },
+      {
+        "id": "c",
+        "text": "It survives a normal restart"
+      },
+      {
+        "id": "d",
+        "text": "It's the best place for the café's orders"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Use the temporary disk only for scratch data like swap files; keep real data on data disks or a database."
+  },
+  {
+    "id": "vm-14",
+    "topic": "virtual-machines",
+    "lesson": "vm-sizes-and-disks",
+    "type": "single-choice",
+    "prompt": "Which disk types can't be used as an OS disk?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Premium SSD and Standard SSD"
+      },
+      {
+        "id": "b",
+        "text": "Ultra Disk and Premium SSD v2"
+      },
+      {
+        "id": "c",
+        "text": "Standard HDD only"
+      },
+      {
+        "id": "d",
+        "text": "All SSD types"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Ultra Disk and Premium SSD v2 are data-disk only. Standard HDD OS disks are retired from 8 September 2028."
+  },
+  {
+    "id": "vm-15",
+    "topic": "virtual-machines",
+    "lesson": "vm-costs",
+    "type": "single-choice",
+    "prompt": "The café's developer runs sudo shutdown on the VM at night. What does Azure bill?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing"
+      },
+      {
+        "id": "b",
+        "text": "Compute, because the VM is Stopped (Allocated), plus disks"
+      },
+      {
+        "id": "c",
+        "text": "Only the public IP"
+      },
+      {
+        "id": "d",
+        "text": "Only the network interface"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Shutting down from inside leaves the VM allocated. Only deallocating stops the compute charge."
+  },
+  {
+    "id": "vm-16",
+    "topic": "virtual-machines",
+    "lesson": "vm-costs",
+    "type": "single-choice",
+    "prompt": "Which command stops a VM's compute charges?",
+    "options": [
+      {
+        "id": "a",
+        "text": "az vm stop"
+      },
+      {
+        "id": "b",
+        "text": "az vm deallocate"
+      },
+      {
+        "id": "c",
+        "text": "az vm auto-shutdown --off"
+      },
+      {
+        "id": "d",
+        "text": "az vm restart"
+      }
+    ],
+    "answer": "b",
+    "explanation": "az vm stop leaves the VM billed; az vm deallocate releases the hardware."
+  },
+  {
+    "id": "vm-17",
+    "topic": "virtual-machines",
+    "lesson": "vm-costs",
+    "type": "single-choice",
+    "prompt": "az vm auto-shutdown --time 1900 shuts the VM down at what time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "19:00 in the VM's region"
+      },
+      {
+        "id": "b",
+        "text": "19:00 UTC"
+      },
+      {
+        "id": "c",
+        "text": "19:00 on your computer's clock"
+      },
+      {
+        "id": "d",
+        "text": "After 19 hours of running"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The CLI's --time is hhmm in UTC."
+  },
+  {
+    "id": "vm-18",
+    "topic": "virtual-machines",
+    "lesson": "vm-costs",
+    "type": "multiple-choice",
+    "prompt": "Which are true for Spot VMs? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Azure can evict them when it needs the capacity"
+      },
+      {
+        "id": "b",
+        "text": "They have no SLA"
+      },
+      {
+        "id": "c",
+        "text": "The default eviction policy is Deallocate"
+      },
+      {
+        "id": "d",
+        "text": "B-series sizes are a good fit"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "B-series sizes aren't supported for Spot."
+  },
+  {
+    "id": "vm-19",
+    "topic": "virtual-machines",
+    "lesson": "vm-costs",
+    "type": "ordering",
+    "prompt": "Order what happens to a busy B-series VM.",
+    "items": [
+      {
+        "id": "s2",
+        "text": "Traffic rises above the base"
+      },
+      {
+        "id": "s4",
+        "text": "Credits run out"
+      },
+      {
+        "id": "s1",
+        "text": "It earns credits while below its base performance"
+      },
+      {
+        "id": "s3",
+        "text": "It spends banked credits to burst"
+      },
+      {
+        "id": "s5",
+        "text": "It's held at base performance"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "explanation": "B-series VMs bank credits when quiet and spend them when busy; with none left they run at base performance."
+  }
+]

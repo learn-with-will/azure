@@ -1,0 +1,180 @@
+[
+  {
+    "term": "compute",
+    "aliases": [],
+    "definition": "The hosting model your application code runs on, such as virtual machines, App Service or Functions.",
+    "definedIn": "compute-options"
+  },
+  {
+    "term": "lift and shift",
+    "aliases": [
+      "rehosting"
+    ],
+    "definition": "Moving a workload to the cloud without redesigning it or changing its code. Also called rehosting.",
+    "definedIn": "compute-options"
+  },
+  {
+    "term": "cloud optimized",
+    "aliases": [],
+    "definition": "Changing an application, or designing a new one, to use cloud-native features such as managed hosting.",
+    "definedIn": "compute-options"
+  },
+  {
+    "term": "FaaS",
+    "aliases": [
+      "functions as a service"
+    ],
+    "definition": "Functions as a service: you deploy code and the service runs it, managing nearly everything else.",
+    "definedIn": "compute-options"
+  },
+  {
+    "term": "Azure Virtual Desktop",
+    "aliases": [
+      "AVD"
+    ],
+    "definition": "A service that runs Windows desktops and apps in Azure for people to use remotely.",
+    "definedIn": "compute-options"
+  },
+  {
+    "term": "virtual machine",
+    "aliases": [
+      "VM",
+      "VMs",
+      "virtual machines"
+    ],
+    "definition": "A computer that runs as software on Azure's hardware, with an operating system you choose and manage.",
+    "definedIn": "virtual-machines"
+  },
+  {
+    "term": "SSH",
+    "aliases": [
+      "Secure Shell"
+    ],
+    "definition": "Secure Shell: an encrypted way to open a terminal on a remote computer, usually signed in with a key pair.",
+    "definedIn": "virtual-machines"
+  },
+  {
+    "term": "SSH key pair",
+    "aliases": [
+      "key pair"
+    ],
+    "definition": "A private key kept on your computer and a public key stored on the VM, used to sign in without a password.",
+    "definedIn": "virtual-machines"
+  },
+  {
+    "term": "cloud-init",
+    "aliases": [],
+    "definition": "A tool in many Linux images that sets up a VM on first boot from a #cloud-config file passed with --custom-data.",
+    "definedIn": "virtual-machines"
+  },
+  {
+    "term": "network interface",
+    "aliases": [
+      "NIC",
+      "network card"
+    ],
+    "definition": "A VM's virtual network card, which connects it to a subnet of a virtual network.",
+    "definedIn": "virtual-machines"
+  },
+  {
+    "term": "default outbound access",
+    "aliases": [],
+    "definition": "An implicit internet address Azure gives VMs without an explicit outbound method. New virtual networks don't provide it.",
+    "definedIn": "virtual-machines"
+  },
+  {
+    "term": "Azure Bastion",
+    "aliases": [
+      "Bastion"
+    ],
+    "definition": "A managed service that connects you to VMs over RDP or SSH through TLS on port 443, without a public IP on the VM.",
+    "definedIn": "virtual-machines"
+  },
+  {
+    "term": "VM size",
+    "aliases": [
+      "VM sizes",
+      "size"
+    ],
+    "definition": "A named combination of vCPUs, memory and features, such as Standard_D2s_v5.",
+    "definedIn": "vm-sizes-and-disks"
+  },
+  {
+    "term": "vCPU",
+    "aliases": [
+      "vCPUs"
+    ],
+    "definition": "A virtual processor allocated to a VM.",
+    "definedIn": "vm-sizes-and-disks"
+  },
+  {
+    "term": "managed disk",
+    "aliases": [
+      "managed disks"
+    ],
+    "definition": "A virtual disk Azure looks after, with three replicas; you choose its type and size.",
+    "definedIn": "vm-sizes-and-disks"
+  },
+  {
+    "term": "OS disk",
+    "aliases": [],
+    "definition": "The managed disk that holds a VM's operating system.",
+    "definedIn": "vm-sizes-and-disks"
+  },
+  {
+    "term": "data disk",
+    "aliases": [
+      "data disks"
+    ],
+    "definition": "A managed disk attached to a VM for applications and data.",
+    "definedIn": "vm-sizes-and-disks"
+  },
+  {
+    "term": "temporary disk",
+    "aliases": [
+      "temp disk"
+    ],
+    "definition": "Local short-term storage on most VM sizes; not a managed disk, and its data can be lost when the VM stops.",
+    "definedIn": "vm-sizes-and-disks"
+  },
+  {
+    "term": "deallocated",
+    "aliases": [
+      "Stopped (Deallocated)",
+      "deallocate"
+    ],
+    "definition": "A VM power state where the VM has released its hardware; compute isn't billed, disks still are.",
+    "definedIn": "vm-costs"
+  },
+  {
+    "term": "Stopped (Allocated)",
+    "aliases": [
+      "stopped"
+    ],
+    "definition": "A VM power state where the OS is off but the VM still holds its host; compute is still billed.",
+    "definedIn": "vm-costs"
+  },
+  {
+    "term": "auto-shutdown",
+    "aliases": [],
+    "definition": "A daily schedule that shuts a VM down at a set time to save costs.",
+    "definedIn": "vm-costs"
+  },
+  {
+    "term": "eviction",
+    "aliases": [
+      "evicted"
+    ],
+    "definition": "Azure removing a Spot VM because it needs the capacity back or the price exceeds your maximum.",
+    "definedIn": "vm-costs"
+  },
+  {
+    "term": "CPU credits",
+    "aliases": [
+      "CPU credit",
+      "B-series credits"
+    ],
+    "definition": "The B-series model: a VM earns credits below its base performance and spends them to burst above it.",
+    "definedIn": "vm-costs"
+  }
+]

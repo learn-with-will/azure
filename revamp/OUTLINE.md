@@ -68,10 +68,10 @@ _Choosing where code runs, and running it on your own virtual machine._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 6.1 | **Compute options** | `compute-options` | Concept | Where the café's API could run: virtual machines, App Service, Azure Functions, Container Apps, Container Instances, AKS (Azure Virtual Desktop in one line); a decision flow; the path this track takes. | `azure-compute-decision-matrix` | L5 | ⬜ |
-| 6.2 | **Virtual machines** | `virtual-machines` | How-to | `az vm create` for the café API: image, size, SSH keys, what else it creates (disk, network card, network, security group, public address); connect with SSH; install with cloud-init (`--custom-data`); outbound access in new networks; Azure Bastion in brief. | `deploying-vms-with-azure-cli`, `connecting-via-ssh-and-bastion` | L9 | ⬜ |
-| 6.3 | **VM sizes and disks** | `vm-sizes-and-disks` | Concept | How to read a size name (family, vCPUs, version); the B, D, E and F families; resizing; managed disk types and OS vs. data disks. | `vm-sizing-and-series-selection`, `vm-managed-disks-and-storage-types` | L9 | ⬜ |
-| 6.4 | **VM costs** | `vm-costs` | Concept | Stopped vs. deallocated (what you still pay for); auto-shutdown; Spot VMs and eviction; burstable B-series credits; reservations later (21.3). | `vm-lifecycle-and-cost-deallocation`, `spot-vms-and-burstable-instances` | L5, L9 | ⬜ |
+| 6.1 | **Compute options** | `compute-options` | Concept | Where the café's API could run: virtual machines, App Service, Azure Functions, Container Apps, Container Instances, AKS (Azure Virtual Desktop in one line); a decision flow; the path this track takes. | `azure-compute-decision-matrix` | L5 | ✅ |
+| 6.2 | **Virtual machines** | `virtual-machines` | How-to | `az vm create` for the café API: image, size, SSH keys, what else it creates (disk, network card, network, security group, public address); connect with SSH; install with cloud-init (`--custom-data`); outbound access in new networks; Azure Bastion in brief. | `deploying-vms-with-azure-cli`, `connecting-via-ssh-and-bastion` | L9 | ✅ |
+| 6.3 | **VM sizes and disks** | `vm-sizes-and-disks` | Concept | How to read a size name (family, vCPUs, version); the B, D, E and F families; resizing; managed disk types and OS vs. data disks. | `vm-sizing-and-series-selection`, `vm-managed-disks-and-storage-types` | L9 | ✅ |
+| 6.4 | **VM costs** | `vm-costs` | Concept | Stopped vs. deallocated (what you still pay for); auto-shutdown; Spot VMs and eviction; burstable B-series credits; reservations later (21.3). | `vm-lifecycle-and-cost-deallocation`, `spot-vms-and-burstable-instances` | L5, L9 | ✅ |
 
 ### 7. App Service
 
@@ -289,4 +289,4 @@ _Reviewing the design, and the final project._
 | L23 | `reliability-and-scaling` | slas-and-composite-availability, autoscaling, backup-and-disaster-recovery |
 | L24 | `well-architected-and-capstone` | azure-well-architected-framework, cloud-adoption-framework, project-cafe-in-production |
 
-**23 chapters, 84 lessons**, 17 written.
+**23 chapters, 84 lessons**, 21 written.

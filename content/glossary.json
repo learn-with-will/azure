@@ -30,6 +30,12 @@
     "definedIn": "azure-resource-manager"
   },
   {
+    "term": "auto-shutdown",
+    "aliases": [],
+    "definition": "A daily schedule that shuts a VM down at a set time to save costs.",
+    "definedIn": "vm-costs"
+  },
+  {
     "term": "availability zone",
     "aliases": [
       "availability zones",
@@ -45,6 +51,14 @@
     "aliases": [],
     "definition": "A set of Microsoft technologies for managing servers and services outside Azure with Azure's tools.",
     "definedIn": "cloud-deployment-models"
+  },
+  {
+    "term": "Azure Bastion",
+    "aliases": [
+      "Bastion"
+    ],
+    "definition": "A managed service that connects you to VMs over RDP or SSH through TLS on port 443, without a public IP on the VM.",
+    "definedIn": "virtual-machines"
   },
   {
     "term": "Azure CLI",
@@ -126,6 +140,14 @@
     "definedIn": "azure-pricing"
   },
   {
+    "term": "Azure Virtual Desktop",
+    "aliases": [
+      "AVD"
+    ],
+    "definition": "A service that runs Windows desktops and apps in Azure for people to use remotely.",
+    "definedIn": "compute-options"
+  },
+  {
     "term": "billing zone",
     "aliases": [
       "billing zones"
@@ -166,12 +188,30 @@
     "definedIn": "cloud-computing"
   },
   {
+    "term": "cloud optimized",
+    "aliases": [],
+    "definition": "Changing an application, or designing a new one, to use cloud-native features such as managed hosting.",
+    "definedIn": "compute-options"
+  },
+  {
     "term": "cloud provider",
     "aliases": [
       "cloud providers"
     ],
     "definition": "A company that runs datacenters and rents computing services from them, such as Microsoft with Azure.",
     "definedIn": "cloud-computing"
+  },
+  {
+    "term": "cloud-init",
+    "aliases": [],
+    "definition": "A tool in many Linux images that sets up a VM on first boot from a #cloud-config file passed with --custom-data.",
+    "definedIn": "virtual-machines"
+  },
+  {
+    "term": "compute",
+    "aliases": [],
+    "definition": "The hosting model your application code runs on, such as virtual machines, App Service or Functions.",
+    "definedIn": "compute-options"
   },
   {
     "term": "consumption-based model",
@@ -202,6 +242,23 @@
     "definedIn": "budgets-and-cost-alerts"
   },
   {
+    "term": "CPU credits",
+    "aliases": [
+      "CPU credit",
+      "B-series credits"
+    ],
+    "definition": "The B-series model: a VM earns credits below its base performance and spends them to burst above it.",
+    "definedIn": "vm-costs"
+  },
+  {
+    "term": "data disk",
+    "aliases": [
+      "data disks"
+    ],
+    "definition": "A managed disk attached to a VM for applications and data.",
+    "definedIn": "vm-sizes-and-disks"
+  },
+  {
     "term": "data plane",
     "aliases": [],
     "definition": "Operations that use what a resource offers, such as reading files or querying data, sent to the resource's own address.",
@@ -223,6 +280,21 @@
     "definedIn": "cloud-computing"
   },
   {
+    "term": "deallocated",
+    "aliases": [
+      "Stopped (Deallocated)",
+      "deallocate"
+    ],
+    "definition": "A VM power state where the VM has released its hardware; compute isn't billed, disks still are.",
+    "definedIn": "vm-costs"
+  },
+  {
+    "term": "default outbound access",
+    "aliases": [],
+    "definition": "An implicit internet address Azure gives VMs without an explicit outbound method. New virtual networks don't provide it.",
+    "definedIn": "virtual-machines"
+  },
+  {
     "term": "elasticity",
     "aliases": [
       "rapid elasticity"
@@ -235,6 +307,22 @@
     "aliases": [],
     "definition": "A Cloud Shell session without a storage account; its files are deleted when it ends.",
     "definedIn": "azure-portal-and-cloud-shell"
+  },
+  {
+    "term": "eviction",
+    "aliases": [
+      "evicted"
+    ],
+    "definition": "Azure removing a Spot VM because it needs the capacity back or the price exceeds your maximum.",
+    "definedIn": "vm-costs"
+  },
+  {
+    "term": "FaaS",
+    "aliases": [
+      "functions as a service"
+    ],
+    "definition": "Functions as a service: you deploy code and the service runs it, managing nearly everything else.",
+    "definedIn": "compute-options"
   },
   {
     "term": "forecasted alert",
@@ -296,6 +384,14 @@
     "definedIn": "resource-groups"
   },
   {
+    "term": "lift and shift",
+    "aliases": [
+      "rehosting"
+    ],
+    "definition": "Moving a workload to the cloud without redesigning it or changing its code. Also called rehosting.",
+    "definedIn": "compute-options"
+  },
+  {
     "term": "logical zone",
     "aliases": [
       "logical zones"
@@ -311,6 +407,14 @@
     ],
     "definition": "Locally redundant storage: three copies of the data in one datacenter, the cheapest redundancy option.",
     "definedIn": "project-menu-page"
+  },
+  {
+    "term": "managed disk",
+    "aliases": [
+      "managed disks"
+    ],
+    "definition": "A virtual disk Azure looks after, with three replicas; you choose its type and size.",
+    "definedIn": "vm-sizes-and-disks"
   },
   {
     "term": "management group",
@@ -365,6 +469,15 @@
     "definedIn": "names-and-tags"
   },
   {
+    "term": "network interface",
+    "aliases": [
+      "NIC",
+      "network card"
+    ],
+    "definition": "A VM's virtual network card, which connects it to a subnet of a virtual network.",
+    "definedIn": "virtual-machines"
+  },
+  {
     "term": "nonregional service",
     "aliases": [
       "nonregional services",
@@ -396,6 +509,12 @@
     ],
     "definition": "Operational expenditure: money spent over time on services as you use them. Cloud spending is OpEx.",
     "definedIn": "cloud-computing"
+  },
+  {
+    "term": "OS disk",
+    "aliases": [],
+    "definition": "The managed disk that holds a VM's operating system.",
+    "definedIn": "vm-sizes-and-disks"
   },
   {
     "term": "outbound data transfer",
@@ -575,12 +694,36 @@
     "definedIn": "azure-pricing"
   },
   {
+    "term": "SSH",
+    "aliases": [
+      "Secure Shell"
+    ],
+    "definition": "Secure Shell: an encrypted way to open a terminal on a remote computer, usually signed in with a key pair.",
+    "definedIn": "virtual-machines"
+  },
+  {
+    "term": "SSH key pair",
+    "aliases": [
+      "key pair"
+    ],
+    "definition": "A private key kept on your computer and a public key stored on the VM, used to sign in without a password.",
+    "definedIn": "virtual-machines"
+  },
+  {
     "term": "static website",
     "aliases": [
       "static website hosting"
     ],
     "definition": "A feature of Azure Storage that serves the files in the $web container as a website, with no server to run.",
     "definedIn": "project-menu-page"
+  },
+  {
+    "term": "Stopped (Allocated)",
+    "aliases": [
+      "stopped"
+    ],
+    "definition": "A VM power state where the OS is off but the VM still holds its host; compute is still billed.",
+    "definedIn": "vm-costs"
   },
   {
     "term": "subscription",
@@ -600,6 +743,14 @@
     "definedIn": "names-and-tags"
   },
   {
+    "term": "temporary disk",
+    "aliases": [
+      "temp disk"
+    ],
+    "definition": "Local short-term storage on most VM sizes; not a managed disk, and its data can be lost when the VM stops.",
+    "definedIn": "vm-sizes-and-disks"
+  },
+  {
     "term": "tenant",
     "aliases": [
       "tenants",
@@ -607,6 +758,14 @@
     ],
     "definition": "A dedicated instance of Microsoft Entra ID that holds one organization's accounts and groups. The portal also calls it a directory.",
     "definedIn": "accounts-tenants-and-subscriptions"
+  },
+  {
+    "term": "vCPU",
+    "aliases": [
+      "vCPUs"
+    ],
+    "definition": "A virtual processor allocated to a VM.",
+    "definedIn": "vm-sizes-and-disks"
   },
   {
     "term": "vertical scaling",
@@ -626,6 +785,25 @@
     ],
     "definition": "A computer made in software on a provider's hardware, used like your own server.",
     "definedIn": "cloud-service-models"
+  },
+  {
+    "term": "virtual machine",
+    "aliases": [
+      "VM",
+      "VMs",
+      "virtual machines"
+    ],
+    "definition": "A computer that runs as software on Azure's hardware, with an operating system you choose and manage.",
+    "definedIn": "virtual-machines"
+  },
+  {
+    "term": "VM size",
+    "aliases": [
+      "VM sizes",
+      "size"
+    ],
+    "definition": "A named combination of vCPUs, memory and features, such as Standard_D2s_v5.",
+    "definedIn": "vm-sizes-and-disks"
   },
   {
     "term": "zonal",
